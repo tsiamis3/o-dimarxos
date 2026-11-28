@@ -12,6 +12,7 @@
 
     python scripts/football/espn_soccer.py                  # οι 5 τελευταίες σεζόν
     python scripts/football/espn_soccer.py --from 2010      # από το 2010-11
+    python scripts/football/espn_soccer.py --current        # μόνο η τρέχουσα σεζόν (καθημερινή ενημέρωση)
 """
 import sys
 import time
@@ -136,7 +137,7 @@ def season_job(lg, season):
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     cur = current_season()
-    first = int(sys.argv[sys.argv.index("--from") + 1]) if "--from" in sys.argv else cur - 4
+    first = cur if "--current" in sys.argv else int(sys.argv[sys.argv.index("--from") + 1]) if "--from" in sys.argv else cur - 4
     jobs = [(lg, s) for s in range(cur, first - 1, -1) for lg in LEAGUES]
     with ThreadPoolExecutor(max_workers=4) as ex:
         total = sum(ex.map(lambda j: season_job(*j), jobs))
