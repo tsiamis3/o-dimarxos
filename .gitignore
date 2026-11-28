@@ -12,3 +12,4 @@ data/raw/.demo
 data/gnn/
 data/hist/
 data/ml/*.csv
+data/football/football.sqlite
