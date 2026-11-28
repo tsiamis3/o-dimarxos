@@ -180,3 +180,46 @@ details.tree { border: 1px solid var(--line); border-radius: var(--r); backgroun
 .st-chart line.st-a { stroke: var(--st-a); } .st-chart line.st-b { stroke: var(--st-b); }
 .ml-coef { display: grid; grid-template-columns: 130px 1fr 48px; gap: 8px; align-items: center; font-size: 12px; min-height: 20px; }
 .ml-coef svg { width: 100%; height: 14px; } .ml-coef b { text-align: right; font-size: 12px; }
+
+/* ---- Ποδόσφαιρο (#/football): χρώματα μοντέλων από τις κατηγορικές μεταβλητές του θέματος */
+.fb-c1 { --k: var(--c1); } .fb-c2 { --k: var(--c2); } .fb-c3 { --k: var(--c3); } .fb-c4 { --k: var(--c4); } .fb-cm { --k: var(--muted); }
+.st-chart :is(.fb-c1, .fb-c2, .fb-c3, .fb-c4, .fb-cm) { fill: var(--k); }
+.st-chart circle.dot:is(.fb-c1, .fb-c2, .fb-c3, .fb-c4, .fb-cm) { stroke: var(--surface); stroke-width: 1.5; }
+.st-chart .fb-l1 { stroke: var(--c1); } .st-chart .fb-l2 { stroke: var(--c2); } .st-chart .fb-l3 { stroke: var(--c3); } .st-chart .fb-lm { stroke: var(--muted); stroke-dasharray: 4 3; }
+.st-legend i.fb-lg { border-color: var(--k); }
+i.fb-dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: var(--k); margin-right: 6px; vertical-align: 0; }
+h3 i.fb-dot { width: 11px; height: 11px; }
+.st-legend i.fb-sw, i.fb-sw { display: inline-block; width: 14px; height: 10px; border: 0; border-radius: 2px; background: var(--k); vertical-align: middle; margin-right: 6px; }
+.fb-sp.tr, i.fb-sw.tr { fill: var(--accent-soft); background: var(--accent-soft); }
+.fb-sp.va, i.fb-sw.va { fill: var(--surface-2); background: var(--surface-2); stroke: var(--line); }
+.fb-sp.te, i.fb-sw.te { fill: var(--st-a); background: var(--st-a); }
+.st-chart .fb-act { fill: var(--muted); fill-opacity: .28; } i.fb-sw.fb-act { background: var(--muted); opacity: .4; }
+.fb-ct { font: 10px var(--font-num); fill: var(--fg); pointer-events: none; } .fb-ct.on { fill: #fff; }
+.fb-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.fb-chips .btn { padding: 4px 11px; }
+.fb-list { margin-top: 10px; border: 1px solid var(--line); border-radius: var(--r); overflow: hidden; }
+.fb-row { display: grid; grid-template-columns: 96px minmax(0, 1fr) 216px 40px 150px; align-items: center; gap: 10px; width: 100%; padding: 8px 12px; border: 0; border-bottom: 1px solid var(--line); background: var(--surface); color: var(--fg); font: inherit; text-align: left; cursor: pointer; }
+.fb-row:hover, .fb-row.open { background: var(--accent-soft); }
+.fb-row .d { font-size: 12px; color: var(--muted); }
+.fb-row .pr { display: flex; align-items: center; gap: 8px; }
+.fb-row .sc { font-weight: 700; text-align: center; }
+.fb-row .od { font-size: 12px; text-align: right; white-space: nowrap; }
+.fb-row .pr .num { white-space: nowrap; }
+.fb-val { font-size: 11px; font-weight: 700; color: var(--good); border: 1px solid var(--good); border-radius: 999px; padding: 0 6px; white-space: nowrap; }
+.bar3 { display: inline-flex; width: 96px; height: 8px; border-radius: 4px; overflow: hidden; background: var(--line); flex: none; }
+.bar3 i { display: block; height: 100%; } .bar3 .h { background: var(--accent); } .bar3 .x { background: var(--muted); opacity: .45; } .bar3 .a { background: var(--st-b); }
+.fb-detail { padding: 12px; border-bottom: 1px solid var(--line); background: var(--bg); }
+.fb-dgrid { display: grid; grid-template-columns: minmax(260px, 340px) minmax(0, 1fr); gap: 16px; align-items: start; }
+.fb-tops { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 13px; margin-top: 6px; }
+th.fb-sel, td.fb-sel { background: var(--accent-soft); }
+.fb-eq { font: 12px/1.9 var(--font-num); background: var(--surface-2); border-radius: var(--r); padding: 8px 12px; margin: 6px 0 8px; }
+.fb-ul { margin: 0 0 8px; padding-left: 18px; font-size: 14px; line-height: 1.6; }
+.fb-cal { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
+.fb-hb { display: block; height: 8px; border-radius: 4px; background: var(--surface-2); overflow: hidden; min-width: 60px; }
+.fb-hb i { display: block; height: 100%; background: var(--k); }
+@media (max-width: 760px) {
+  .fb-row { grid-template-columns: 64px minmax(0, 1fr) 34px; gap: 4px 8px; }
+  .fb-row .pr { grid-column: 2 / 4; grid-row: 2; }
+  .fb-row .od { display: none; }
+  .fb-dgrid { grid-template-columns: minmax(0, 1fr); }
+}

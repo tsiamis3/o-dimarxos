@@ -49,9 +49,11 @@ COLS = {
     "avgh": ["AvgH", "BbAvH"], "avgd": ["AvgD", "BbAvD"], "avga": ["AvgA", "BbAvA"],
     "maxh": ["MaxH", "BbMxH"], "maxd": ["MaxD", "BbMxD"], "maxa": ["MaxA", "BbMxA"],
     "psch": ["PSCH"], "pscd": ["PSCD"], "psca": ["PSCA"], "avgch": ["AvgCH"], "avgcd": ["AvgCD"], "avgca": ["AvgCA"],
+    "maxch": ["MaxCH"], "maxcd": ["MaxCD"], "maxca": ["MaxCA"],
     # σύνολο γκολ 2.5 και ασιατικό χάντικαπ
     "avg_o25": ["Avg>2.5", "BbAv>2.5"], "avg_u25": ["Avg<2.5", "BbAv<2.5"], "ps_o25": ["P>2.5"], "ps_u25": ["P<2.5"],
     "avgc_o25": ["AvgC>2.5"], "avgc_u25": ["AvgC<2.5"],
+    "max_o25": ["Max>2.5", "BbMx>2.5"], "max_u25": ["Max<2.5", "BbMx<2.5"], "maxc_o25": ["MaxC>2.5"], "maxc_u25": ["MaxC<2.5"],
     "ah_line": ["AHh", "BbAHh"], "avg_ahh": ["AvgAHH", "BbAvAHH"], "avg_aha": ["AvgAHA", "BbAvAHA"], "ah_cline": ["AHCh"],
     "avgc_ahh": ["AvgCAHH"], "avgc_aha": ["AvgCAHA"],
 }
