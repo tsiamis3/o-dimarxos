@@ -1,0 +1,17 @@
+{
+ "matches": 135568,
+ "seasons": [
+  1993,
+  2026
+ ],
+ "divisions": 11,
+ "teams": 489,
+ "elo_rows": 271130,
+ "espn_matches": 0,
+ "espn_players_rows": 0,
+ "espn_events": 0,
+ "espn_linked": 0,
+ "espn_linkable": 0,
+ "teams_mapped": 0,
+ "db_mb": 63.1
+}
