@@ -1,13 +1,13 @@
 pid,name,height,weight,birth_date,country,position,dorsal,club,headshot
-P015557,"ONYEMA, ZE'RIK",206,107.0,2001-10-31,USA,Center,12,MIL,
-P003527,"ABASS, AWUDU",200,100.0,1993-01-27,ITA,Forward,50,VIR,
-P012113,"LONATI, ACHILLE",195,85.0,2007-01-22,ITA,Guard,22,VIR,
-P015550,"SISSOKO, MADY",206,113.0,2000-12-20,MLI,Center,44,BES,
+P015557,"ONYEMA, ZE'RIK",206,107.0,2001-10-31,USA,Center,12,MIL,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjHIVrs2/50764464-21a2-4a07-9aae-cf3613720401.png
+P003527,"ABASS, AWUDU",200,100.0,1993-01-27,ITA,Forward,50,VIR,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjHIVrs2/7e5420d8-b446-4af9-97d2-3562a938a213.png
+P012113,"LONATI, ACHILLE",195,85.0,2007-01-22,ITA,Guard,22,VIR,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjHIVrs2/4b7372cd-3ce5-42d6-9c45-a0ded31e7d05.png
+P015550,"SISSOKO, MADY",206,113.0,2000-12-20,MLI,Center,44,BES,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjHHNTY8/514fb5ad-7d2b-4755-8933-efe0b08c5c76.png
 P011579,"PERRIN, ZACHARIE",208,109.0,2004-08-30,FRA,Center,52,BAS,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjHHNTU4/70152639-87b2-45fe-a276-a47e1c6e057a.png
 P009661,"HAYES, KILLIAN",196,98.0,2001-07-27,FRA,Guard,9,BAR,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjHHNTU0/6df933e7-e6fa-4582-ac5a-dc9cffb52a86.png
 P009213,"NDIAYE, ELI",204,95.0,2004-06-26,ESP,Forward,44,MAD,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjHHNTQ0/d199f116-07ec-4941-8a8d-d6db8e909923.png
 PJUJ,"HUERTAS, MARCELINHO",190,84.0,1983-05-25,ITA,Guard,9,DUB,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjHHNTQ0/8a0fd79c-23d2-4ee9-a2aa-cfaf0dc88956.png
-P014423,"POZA, NIL",172,69.0,2009-02-16,ESP,Guard,43,BAR,
+P014423,"POZA, NIL",175,69.0,2009-02-16,ESP,Guard,43,BAR,
 P014220,"SILVA, CHRIS",206,106.0,1996-09-19,GAB,Center,30,PAR,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjHHNTQ0/548b5d5b-0386-4b1f-82a4-b9de2834a1c9.png
 P012597,"BALDWIN, KAMAR",185,86.0,1997-09-15,USA,Guard,44,TEL,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjHHNTPy/9f6079be-1bf1-4606-9461-ef254a4021dd.png
 P008325,"KAMENJAS, KENAN",207,110.0,2000-01-17,BIH,Center,34,BAS,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjHHNTPy/44aeb33b-6719-402b-b6e7-ac8316b5507f.png
@@ -215,7 +215,7 @@ P013278,"WILEY, AUSTIN",211,116.0,1999-01-08,USA,Center,50,MUN,https://media-cdn
 P012838,"SUSIC, ANDRIJA",195,86.0,2008-04-09,SRB,Guard,42,MUN,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjHHNTLm/47d4d8fc-2158-4e14-8724-cabaed68a79f.png
 P012158,"JERKIC, NIKO",203,92.0,2007-09-13,GER,Guard,39,MUN,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjHGF4tl/226923ab-b47c-4196-bc20-17dd373ce38b.png
 P003958,"THIEMANN, JOHANNES",205,110.0,1994-02-09,GER,Center,32,MUN,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCjnONy/433d3d49-72bc-4d2e-b2e4-7e0af18677d6.png
-P013579,"FISCHER, KILIAN",205,96.0,2007-02-08,GER,Center,17,MUN,
+P013579,"FISCHER, KILIAN",205,96.0,2007-02-08,GER,Center,17,MUN,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjHIVrs2/c3202d3c-e724-4e6f-aca0-29e8eac168cf.png
 P004508,"OBST, ANDREAS",191,81.0,1996-07-13,GER,Guard,13,MUN,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCjnONy/735bad25-9548-4914-ab3b-81729ee9d61c.png
 P010726,"JENSEN, TOBIAS",197,81.0,2004-05-08,DEN,Guard,8,MUN,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCjnONy/12c30d98-fd4e-4849-a6c5-425a19a3c546.png
 P013370,"WASHINGTON, DUANE",191,89.0,2000-03-24,USA,Guard,4,MUN,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCjnONy/928b8246-2d1b-49f1-8f9f-47233a53d91d.png
