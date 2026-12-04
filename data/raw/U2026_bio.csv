@@ -1,4 +1,5 @@
 pid,name,height,weight,birth_date,country,position,dorsal,club,headshot
+P008038,"RANDLE, CHASSON",188.0,83.0,1993-02-05,USA,Guard,25,BUR,
 P014362,"ZYMANTAS, AIRONAS",202.0,87.0,2008-06-17,LTU,Forward,24,KLA,
 P010677,"EVANS, SHANNON",185.0,80.0,1994-07-19,GUI,Guard,2,BGS,
 P014035,"MASON, NATE",186.0,84.0,1995-07-25,USA,Guard,2,BUD,
@@ -13,7 +14,7 @@ P013457,"MBENGUE, CODE",208.0,98.0,2008-03-04,SEN,Center,0,BGS,https://media-cdn
 P014237,"MUNCUNILL, ALEX",192.0,77.0,2008-07-09,ESP,Guard,18,MAN,
 P015411,"SANGARE , MOHAMED",201.0,102.0,2007-04-07,MLI,Forward,24,TNF,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjHHNTPy/e72cf004-7412-47ae-b3da-1d0dee6c01ac.png
 P015410,"SEGUI, JAUME",202.0,75.0,2008-04-16,ESP,Forward,17,TNF,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjHHNTPy/1556178d-818f-4d23-9c6b-d9f9c464b606.png
-P015409,"VITAL, CHRISTIAN",,,1997-03-21,USA,Guard,1,TRT,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjHHNTPs/a39fb19d-cbb6-4a45-988c-4f0a3f68506d.png
+P015409,"VITAL, CHRISTIAN",191.0,90.0,1997-03-21,USA,Guard,1,TRT,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjHHNTPs/a39fb19d-cbb6-4a45-988c-4f0a3f68506d.png
 P013925,"COLEMAN -JONES, JARED",208.0,103.0,2000-09-13,USA,Center,31,WRO,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjHHNTPy/723b7a6e-9216-4000-8cdc-e82fd4410bb7.png
 P014206,"MOBLEY, ISAIAH",204.0,,1999-09-24,BAH,Forward,33,MAN,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjHHNTPs/7e86bdbc-02fc-4021-a8ce-e82d709bad5c.png
 P009299,"RUBSTAVICIUS, MANTAS",200.0,93.0,2002-05-06,LTU,Forward,17,BUR,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjHHNTPy/c24bd13f-6486-4d7d-8696-fa782b95aab0.png
@@ -421,7 +422,7 @@ P007595,"FITIPALDO , BRUNO",184.0,86.0,1991-08-02,ITA,Guard,6,TNF,https://media-
 P014864,"VAN BECK , WESLEY",192.0,90.0,1996-01-22,AZE,Forward,4,TNF,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCjnOS4/5c5ba7d6-3433-4727-bfbc-ac1056644a6e.png
 P002364,"FERNANDEZ, JAIME",186.0,79.0,1993-06-04,ESP,Guard,3,TNF,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCjnOS4/79b7636a-fa28-4e26-8b32-41a43ae6fa8e.png
 P011826,"GUY, KYLE",188.0,76.0,1997-08-11,USA,Forward,2,TNF,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCjnOS4/c1c0b55a-8e07-4187-a4da-a9c915b34eb7.png
-P014863,"TIJANI, BAMBA",,,2001-01-06,SEN,Forward,1,TNF,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCjnOS4/bd2f93eb-6762-47c5-b9d5-3820c19078df.png
+P014863,"TJ , BAMBA",194.0,97.0,2001-01-06,SEN,Forward,1,TNF,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCjnOS4/bd2f93eb-6762-47c5-b9d5-3820c19078df.png
 P007423,"MINCHEV, YORDAN",205.0,206.0,1998-10-17,BUL,Forward,91,MAN,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCjnOS4/efb72d38-0a47-4c86-a84f-99c792ad6c9a.png
 P010035,"VILLAR, RAFA",191.0,86.0,2004-08-09,ESP,Guard,44,MAN,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCjnOS4/e4d41089-6f39-49fe-976d-3a613d66a6d2.png
 P005917,"ORIOLA, PIERRE",208.0,104.0,1992-09-25,ESP,Center,29,MAN,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCjnOS4/ac123249-b2d8-46a7-a93c-30d8e8d944bc.png
@@ -498,4 +499,3 @@ P008250,"GRANT, SASHA",201.0,105.0,2002-02-15,ITA,Forward,44,VNC,https://media-c
 P008052,"WILTJER, KYLE",208.0,103.0,1992-10-20,USA,Forward,33,VNC,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCjnOS5/efcf8757-6a9d-4422-9c8a-22eb2ffd87ee.png
 P014013,"WATSON, GLYNN",183.0,82.0,1997-03-09,USA,Guard,30,VNC,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCjnOS5/1f10e4e3-d4b0-400a-b769-29a7db572467.png
 P011909,"PARKS, JORDAN",201.0,95.0,1994-04-06,USA,Forward,22,VNC,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCjnOS5/9eadd729-cdd0-4ef5-b7d3-b9a47e1de658.png
-P006919,"OLINDE, LOUIS",205.0,92.0,1998-03-19,GER,Forward,19,VNC,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCjnOS5/56f35891-a75b-4451-a1e4-fd064b796576.png
