@@ -1,5 +1,6 @@
 pid,name,height,weight,birth_date,country,position,dorsal,club,headshot
-P008038,"RANDLE, CHASSON",188.0,83.0,1993-02-05,USA,Guard,25,BUR,
+P013269,"CALE, MYLES",198.0,95.0,1999-03-05,USA,Guard,20,BCR,
+P008038,"RANDLE, CHASSON",188.0,83.0,1993-02-05,USA,Guard,25,BUR,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjHIVrs4/1b5d8cea-d9f2-4613-b6b5-2cbb9a54db9a.png
 P014362,"ZYMANTAS, AIRONAS",202.0,87.0,2008-06-17,LTU,Forward,24,KLA,
 P010677,"EVANS, SHANNON",185.0,80.0,1994-07-19,GUI,Guard,2,BGS,
 P014035,"MASON, NATE",186.0,84.0,1995-07-25,USA,Guard,2,BUD,
@@ -498,4 +499,3 @@ P014838,"LIVINGSTON II, OTIS",177.0,79.0,1996-10-12,USA,Guard,0,CLU,https://medi
 P008250,"GRANT, SASHA",201.0,105.0,2002-02-15,ITA,Forward,44,VNC,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCjnOS5/870401e0-92dd-4c5a-b43d-db1cb1161daa.png
 P008052,"WILTJER, KYLE",208.0,103.0,1992-10-20,USA,Forward,33,VNC,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCjnOS5/efcf8757-6a9d-4422-9c8a-22eb2ffd87ee.png
 P014013,"WATSON, GLYNN",183.0,82.0,1997-03-09,USA,Guard,30,VNC,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCjnOS5/1f10e4e3-d4b0-400a-b769-29a7db572467.png
-P011909,"PARKS, JORDAN",201.0,95.0,1994-04-06,USA,Forward,22,VNC,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCjnOS5/9eadd729-cdd0-4ef5-b7d3-b9a47e1de658.png
