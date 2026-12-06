@@ -326,8 +326,8 @@ gameCode,Round,date,time,homecode,hometeam,awaycode,awayteam,homescore,awayscore
 401910089,7,2026-12-03,22:00,POR,Portland Trail Blazers,UTAH,Utah Jazz,118.0,109.0,True
 401909450,7,2026-12-04,19:00,ATL,Atlanta Hawks,PHI,Philadelphia 76ers,107.0,98.0,True
 401909451,7,2026-12-04,21:30,DAL,Dallas Mavericks,SA,San Antonio Spurs,122.0,129.0,True
-401909452,7,2026-12-05,19:30,DET,Detroit Pistons,BOS,Boston Celtics,,,False
-401909453,7,2026-12-05,22:00,POR,Portland Trail Blazers,MEM,Memphis Grizzlies,,,False
+401909452,7,2026-12-05,19:30,DET,Detroit Pistons,BOS,Boston Celtics,103.0,117.0,True
+401909453,7,2026-12-05,22:00,POR,Portland Trail Blazers,MEM,Memphis Grizzlies,88.0,102.0,True
 401937096,7,2026-12-06,15:30,HOU,Houston Rockets,PHX,Phoenix Suns,,,False
 401937097,7,2026-12-06,17:00,UTAH,Utah Jazz,MIL,Milwaukee Bucks,,,False
 401937098,7,2026-12-06,18:00,CLE,Cleveland Cavaliers,ORL,Orlando Magic,,,False
@@ -340,8 +340,8 @@ gameCode,Round,date,time,homecode,hometeam,awaycode,awayteam,homescore,awayscore
 401937105,7,2026-12-07,20:00,CHI,Chicago Bulls,BKN,Brooklyn Nets,,,False
 401937106,7,2026-12-07,20:00,NO,New Orleans Pelicans,GS,Golden State Warriors,,,False
 401909454,8,2026-12-08,00:00,TBD,TBD,TBD,TBD,,,False
-401937079,8,2026-12-08,00:00,TBD,TBD,TBD,TBD,,,False
-401937080,8,2026-12-08,00:00,TBD,TBD,TBD,TBD,,,False
+401937079,8,2026-12-08,19:00,ATL,Atlanta Hawks,BOS,Boston Celtics,,,False
+401937080,8,2026-12-08,21:30,MEM,Memphis Grizzlies,SA,San Antonio Spurs,,,False
 401937107,8,2026-12-10,19:00,CHA,Charlotte Hornets,NY,New York Knicks,,,False
 401937108,8,2026-12-10,19:00,ORL,Orlando Magic,CHI,Chicago Bulls,,,False
 401937109,8,2026-12-10,19:00,WSH,Washington Wizards,IND,Indiana Pacers,,,False
@@ -353,6 +353,8 @@ gameCode,Round,date,time,homecode,hometeam,awaycode,awayteam,homescore,awayscore
 401937115,8,2026-12-10,22:00,LAL,Los Angeles Lakers,UTAH,Utah Jazz,,,False
 401937116,8,2026-12-10,22:00,SAC,Sacramento Kings,MIN,Minnesota Timberwolves,,,False
 401937117,8,2026-12-10,22:30,LAC,LA Clippers,HOU,Houston Rockets,,,False
+401938680,8,2026-12-10,19:00,PHI,Philadelphia 76ers,DET,Detroit Pistons,,,False
+401938765,8,2026-12-10,20:00,DAL,Dallas Mavericks,POR,Portland Trail Blazers,,,False
 401909456,8,2026-12-11,20:00,TBD,TBD,TBD,TBD,,,False
 401910090,8,2026-12-12,17:00,MEM,Memphis Grizzlies,MIL,Milwaukee Bucks,,,False
 401910091,8,2026-12-12,19:00,WSH,Washington Wizards,CHA,Charlotte Hornets,,,False
@@ -413,3 +415,13 @@ gameCode,Round,date,time,homecode,hometeam,awaycode,awayteam,homescore,awayscore
 401910146,9,2026-12-19,19:00,ATL,Atlanta Hawks,ORL,Orlando Magic,,,False
 401910147,9,2026-12-19,20:00,DAL,Dallas Mavericks,CHI,Chicago Bulls,,,False
 401910148,9,2026-12-19,21:00,DEN,Denver Nuggets,LAL,Los Angeles Lakers,,,False
+401910149,9,2026-12-20,15:00,BKN,Brooklyn Nets,WSH,Washington Wizards,,,False
+401910150,9,2026-12-20,15:30,TOR,Toronto Raptors,HOU,Houston Rockets,,,False
+401910151,9,2026-12-20,16:00,MEM,Memphis Grizzlies,PHX,Phoenix Suns,,,False
+401910152,9,2026-12-20,18:00,CLE,Cleveland Cavaliers,UTAH,Utah Jazz,,,False
+401910153,9,2026-12-20,18:00,MIA,Miami Heat,SAC,Sacramento Kings,,,False
+401910154,9,2026-12-20,19:00,ATL,Atlanta Hawks,OKC,Oklahoma City Thunder,,,False
+401910155,9,2026-12-20,19:00,NO,New Orleans Pelicans,SA,San Antonio Spurs,,,False
+401910156,9,2026-12-20,20:00,BOS,Boston Celtics,DET,Detroit Pistons,,,False
+401910157,9,2026-12-20,20:00,MIL,Milwaukee Bucks,GS,Golden State Warriors,,,False
+401910158,9,2026-12-20,22:00,LAC,LA Clippers,IND,Indiana Pacers,,,False
