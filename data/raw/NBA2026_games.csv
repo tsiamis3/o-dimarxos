@@ -335,10 +335,10 @@ gameCode,Round,date,time,homecode,hometeam,awaycode,awayteam,homescore,awayscore
 401937100,7,2026-12-06,19:00,MIN,Minnesota Timberwolves,LAC,LA Clippers,105.0,104.0,True
 401937101,7,2026-12-06,19:00,OKC,Oklahoma City Thunder,LAL,Los Angeles Lakers,113.0,117.0,True
 401937102,7,2026-12-06,21:00,DEN,Denver Nuggets,SAC,Sacramento Kings,115.0,102.0,True
-401937103,7,2026-12-07,19:00,IND,Indiana Pacers,MIA,Miami Heat,,,False
-401937104,7,2026-12-07,19:30,TOR,Toronto Raptors,CHA,Charlotte Hornets,,,False
-401937105,7,2026-12-07,20:00,CHI,Chicago Bulls,BKN,Brooklyn Nets,,,False
-401937106,7,2026-12-07,20:00,NO,New Orleans Pelicans,GS,Golden State Warriors,,,False
+401937103,7,2026-12-07,19:00,IND,Indiana Pacers,MIA,Miami Heat,138.0,110.0,True
+401937104,7,2026-12-07,19:30,TOR,Toronto Raptors,CHA,Charlotte Hornets,117.0,111.0,True
+401937105,7,2026-12-07,20:00,CHI,Chicago Bulls,BKN,Brooklyn Nets,91.0,118.0,True
+401937106,7,2026-12-07,20:00,NO,New Orleans Pelicans,GS,Golden State Warriors,119.0,120.0,True
 401909454,8,2026-12-08,00:00,TBD,TBD,TBD,TBD,,,False
 401937079,8,2026-12-08,19:00,ATL,Atlanta Hawks,BOS,Boston Celtics,,,False
 401937080,8,2026-12-08,21:30,MEM,Memphis Grizzlies,SA,San Antonio Spurs,,,False
@@ -435,3 +435,6 @@ gameCode,Round,date,time,homecode,hometeam,awaycode,awayteam,homescore,awayscore
 401910166,9,2026-12-21,20:00,SA,San Antonio Spurs,MIL,Milwaukee Bucks,,,False
 401910167,9,2026-12-21,22:00,LAL,Los Angeles Lakers,IND,Indiana Pacers,,,False
 401910168,9,2026-12-21,22:30,LAC,LA Clippers,DEN,Denver Nuggets,,,False
+401910169,10,2026-12-22,19:00,WSH,Washington Wizards,TOR,Toronto Raptors,,,False
+401910170,10,2026-12-22,20:00,OKC,Oklahoma City Thunder,DET,Detroit Pistons,,,False
+401910171,10,2026-12-22,22:30,GS,Golden State Warriors,DAL,Dallas Mavericks,,,False
