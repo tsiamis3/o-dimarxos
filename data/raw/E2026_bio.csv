@@ -1,4 +1,5 @@
 pid,name,height,weight,birth_date,country,position,dorsal,club,headshot
+P006590,"BEAUBOIS, RODRIGUE",188,84.0,1988-02-24,FRA,Guard,22,PRS,
 P015557,"ONYEMA, ZE'RIK",206,107.0,2001-10-31,USA,Center,12,MIL,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjHIVrs2/50764464-21a2-4a07-9aae-cf3613720401.png
 P003527,"ABASS, AWUDU",200,100.0,1993-01-27,ITA,Forward,50,VIR,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjHIVrs2/7e5420d8-b446-4af9-97d2-3562a938a213.png
 P012113,"LONATI, ACHILLE",195,85.0,2007-01-22,ITA,Guard,22,VIR,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjHIVrs2/4b7372cd-3ce5-42d6-9c45-a0ded31e7d05.png
@@ -322,7 +323,6 @@ P007464,"PARRA, JOEL",201,102.0,2000-04-04,ESP,Forward,44,BAR,https://media-cdn.
 P010106,"NUNEZ, JUAN",193,87.0,2004-06-04,ESP,Guard,17,BAR,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCjnONz/4332f615-51df-4097-9082-c358043303ae.png
 P009992,"BRIZUELA, DARIO",188,82.0,1994-11-08,ESP,Guard,8,BAR,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCjnONz/ce0ebb86-2c93-4aa6-8892-9ef1334d2d45.png
 P009862,"PUNTER, KEVIN",193,86.0,1993-06-25,SRB,Guard,0,BAR,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCjnONz/675c5bac-7d19-44f6-944d-3c7373e09f3d.png
-P008325,"KAMENJAS, KENAN",207,110.0,2000-01-17,BIH,Center,34,DUB,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCjnONx/5b0bd75f-af22-4996-84a9-d0d648f79bf3.png
 P011194,"PETRUSEV, FILIP",211,104.0,2000-04-15,SRB,Center,30,DUB,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCjnONx/646836ea-3fdd-498b-ab6c-ccbea13061b0.png
 P012796,"KABENGELE, MFIONDU",208,120.0,1997-08-14,CAN,Center,17,DUB,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCjnONx/0bbbab43-98f1-4296-a58b-20f841bb5133.png
 P006540,"MUSA, DZANAN",206,102.0,1999-05-08,BIH,Guard,13,DUB,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCjnONx/23d74c36-1398-44c2-bde6-1a14ba013993.png
@@ -330,7 +330,6 @@ P014031,"KONDIC, KOSTA",193,89.0,2001-08-05,SRB,Guard,11,DUB,https://media-cdn.c
 P012795,"ANDERSON, JUSTIN",198,104.0,1993-11-19,USA,Forward,1,DUB,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCjnONx/549694d6-9e5b-4c11-b9fc-a06f8207a271.png
 P003458,"BERTANS, DAVIS",210,100.0,1992-11-12,LAT,Forward,8,DUB,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCjnONx/a8eba30d-2ec0-4169-9b31-a393345480c5.png
 P002661,"PREPELIC, KLEMEN",192,92.0,1992-10-20,SLO,Guard,7,DUB,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCjnONx/2b6e8cc2-c349-437c-9512-d5cd7f2eca04.png
-P003527,"ABASS, AWUDU",200,100.0,1993-01-27,ITA,Forward,5,DUB,
 P011286,"BACON, DWAYNE",204,104.0,1995-08-30,USA,Forward,3,DUB,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCjnONx/7fb63419-56e1-48f8-ab5b-e5a6a3042215.png
 P005942,"DANGUBIC, NEMANJA",204,99.0,1993-04-13,SRB,Forward,2,DUB,
 P012201,"MONEKE, CHIMA",196,101.0,1995-12-24,NGR,Forward,95,RED,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCjnONz/08270e7f-2a17-43ae-a234-5b83ebc80a63.png
