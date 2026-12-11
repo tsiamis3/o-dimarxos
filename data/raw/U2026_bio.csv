@@ -1,4 +1,6 @@
 pid,name,height,weight,birth_date,country,position,dorsal,club,headshot
+P015567,"HENDERSON, JAYLIN",191.0,80.0,2002-06-14,USA,Guard,23,TRN,
+P009051,"NNOKO, LANDRY",208.0,111.0,1994-04-09,CMR,Center,35,KLA,
 P015566,"CHEEKS, ENOCH",188.0,88.0,2001-04-15,USA,Guard,5,ARI,
 P012777,"URBANIAK, JAKUB",206.0,110.0,2003-01-12,POL,Forward,7,WRO,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjHIVrs9/2b2a887b-d93a-4e69-9927-173f06166225.png
 P010268,"KOBZYSTYI, OLEKSANDR",201.0,97.0,2003-05-23,UKR,Forward,66,RIG,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjHIVrs8/a10efc94-8079-4ef3-b991-7bdee525d62c.png
@@ -497,5 +499,3 @@ P006240,"PLAVSIC, UROS",215.0,108.0,1998-12-22,SRB,Center,22,CLU,https://media-c
 P014844,"HILL, MALCOLM",197.0,99.0,1995-10-26,USA,Guard,21,CLU,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCjnOS3/e92a56bd-0aaf-42fb-9af6-e6a0c356d9d5.png
 P013300,"BESS, JAVON",195.0,96.0,1996-04-01,USA,Forward,20,CLU,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCjnOS3/be0c63b4-ba7c-47b0-9b05-f71da836cc9b.png
 P014843,"BISHOP, CHRISTIAN",200.0,109.0,2000-06-13,USA,Center,13,CLU,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCjnOS3/51e5c911-1136-4594-8df1-12a3fa110e29.png
-P014842,"CAMPEAN, ALEXANDRU",192.0,79.0,2009-05-08,ROU,Forward,11,CLU,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCjnOS3/99e8d961-6e9a-4aaf-90c4-a0b65160fa73.png
-P014841,"MC CREARY, JALYN",202.0,96.0,2000-09-19,USA,Forward,8,CLU,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCjnOS3/3cc11210-c73a-4624-a28f-0516f25c8ba0.png
