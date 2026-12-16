@@ -381,8 +381,8 @@ gameCode,Round,date,time,homecode,hometeam,awaycode,awayteam,homescore,awayscore
 401910112,8,2026-12-14,21:00,PHX,Phoenix Suns,ATL,Atlanta Hawks,124.0,106.0,True
 401910113,8,2026-12-14,21:00,UTAH,Utah Jazz,MIN,Minnesota Timberwolves,115.0,119.0,True
 401910114,8,2026-12-14,22:00,LAL,Los Angeles Lakers,NO,New Orleans Pelicans,111.0,103.0,True
-401910115,9,2026-12-15,20:00,CLE,Cleveland Cavaliers,SA,San Antonio Spurs,,,False
-401910116,9,2026-12-15,23:00,POR,Portland Trail Blazers,DEN,Denver Nuggets,,,False
+401910115,9,2026-12-15,20:00,CLE,Cleveland Cavaliers,SA,San Antonio Spurs,113.0,117.0,True
+401910116,9,2026-12-15,23:00,POR,Portland Trail Blazers,DEN,Denver Nuggets,111.0,120.0,True
 401910117,9,2026-12-16,19:00,BOS,Boston Celtics,WSH,Washington Wizards,,,False
 401910118,9,2026-12-16,19:00,CHA,Charlotte Hornets,LAC,LA Clippers,,,False
 401910119,9,2026-12-16,19:00,DET,Detroit Pistons,PHX,Phoenix Suns,,,False
