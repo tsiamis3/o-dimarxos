@@ -383,19 +383,19 @@ gameCode,Round,date,time,homecode,hometeam,awaycode,awayteam,homescore,awayscore
 401910114,8,2026-12-14,22:00,LAL,Los Angeles Lakers,NO,New Orleans Pelicans,111.0,103.0,True
 401910115,9,2026-12-15,20:00,CLE,Cleveland Cavaliers,SA,San Antonio Spurs,113.0,117.0,True
 401910116,9,2026-12-15,23:00,POR,Portland Trail Blazers,DEN,Denver Nuggets,111.0,120.0,True
-401910117,9,2026-12-16,19:00,BOS,Boston Celtics,WSH,Washington Wizards,,,False
-401910118,9,2026-12-16,19:00,CHA,Charlotte Hornets,LAC,LA Clippers,,,False
-401910119,9,2026-12-16,19:00,DET,Detroit Pistons,PHX,Phoenix Suns,,,False
-401910120,9,2026-12-16,19:00,IND,Indiana Pacers,GS,Golden State Warriors,,,False
-401910121,9,2026-12-16,19:00,ORL,Orlando Magic,CLE,Cleveland Cavaliers,,,False
-401910122,9,2026-12-16,19:30,BKN,Brooklyn Nets,DAL,Dallas Mavericks,,,False
-401910123,9,2026-12-16,19:30,TOR,Toronto Raptors,SA,San Antonio Spurs,,,False
-401910124,9,2026-12-16,20:00,CHI,Chicago Bulls,UTAH,Utah Jazz,,,False
-401910125,9,2026-12-16,20:00,MEM,Memphis Grizzlies,MIA,Miami Heat,,,False
-401910126,9,2026-12-16,20:00,NO,New Orleans Pelicans,NY,New York Knicks,,,False
-401910127,9,2026-12-16,20:00,OKC,Oklahoma City Thunder,SAC,Sacramento Kings,,,False
-401910128,9,2026-12-16,20:30,HOU,Houston Rockets,MIL,Milwaukee Bucks,,,False
-401910129,9,2026-12-16,21:30,MIN,Minnesota Timberwolves,LAL,Los Angeles Lakers,,,False
+401910117,9,2026-12-16,19:00,BOS,Boston Celtics,WSH,Washington Wizards,119.0,114.0,True
+401910118,9,2026-12-16,19:00,CHA,Charlotte Hornets,LAC,LA Clippers,109.0,86.0,True
+401910119,9,2026-12-16,19:00,DET,Detroit Pistons,PHX,Phoenix Suns,108.0,120.0,True
+401910120,9,2026-12-16,19:00,IND,Indiana Pacers,GS,Golden State Warriors,129.0,106.0,True
+401910121,9,2026-12-16,19:00,ORL,Orlando Magic,CLE,Cleveland Cavaliers,112.0,130.0,True
+401910122,9,2026-12-16,19:30,BKN,Brooklyn Nets,DAL,Dallas Mavericks,118.0,124.0,True
+401910123,9,2026-12-16,19:30,TOR,Toronto Raptors,SA,San Antonio Spurs,93.0,106.0,True
+401910124,9,2026-12-16,20:00,CHI,Chicago Bulls,UTAH,Utah Jazz,131.0,96.0,True
+401910125,9,2026-12-16,20:00,MEM,Memphis Grizzlies,MIA,Miami Heat,113.0,106.0,True
+401910126,9,2026-12-16,20:00,NO,New Orleans Pelicans,NY,New York Knicks,113.0,114.0,True
+401910127,9,2026-12-16,20:00,OKC,Oklahoma City Thunder,SAC,Sacramento Kings,113.0,102.0,True
+401910128,9,2026-12-16,20:30,HOU,Houston Rockets,MIL,Milwaukee Bucks,122.0,111.0,True
+401910129,9,2026-12-16,21:47,MIN,Minnesota Timberwolves,LAL,Los Angeles Lakers,118.0,121.0,True
 401910130,9,2026-12-17,19:00,IND,Indiana Pacers,POR,Portland Trail Blazers,,,False
 401910131,9,2026-12-17,19:00,PHI,Philadelphia 76ers,DAL,Dallas Mavericks,,,False
 401910132,9,2026-12-17,21:00,DEN,Denver Nuggets,ATL,Atlanta Hawks,,,False
@@ -497,3 +497,12 @@ gameCode,Round,date,time,homecode,hometeam,awaycode,awayteam,homescore,awayscore
 401910223,11,2026-12-30,21:00,PHX,Phoenix Suns,PHI,Philadelphia 76ers,,,False
 401910224,11,2026-12-30,21:00,UTAH,Utah Jazz,NY,New York Knicks,,,False
 401910225,11,2026-12-30,22:00,GS,Golden State Warriors,HOU,Houston Rockets,,,False
+401910226,11,2026-12-31,13:00,CHA,Charlotte Hornets,SA,San Antonio Spurs,,,False
+401910227,11,2026-12-31,15:00,ATL,Atlanta Hawks,MIL,Milwaukee Bucks,,,False
+401910228,11,2026-12-31,15:00,CLE,Cleveland Cavaliers,LAC,LA Clippers,,,False
+401910229,11,2026-12-31,15:00,IND,Indiana Pacers,ORL,Orlando Magic,,,False
+401910230,11,2026-12-31,16:00,MIN,Minnesota Timberwolves,DEN,Denver Nuggets,,,False
+401910231,11,2026-12-31,18:00,SAC,Sacramento Kings,BKN,Brooklyn Nets,,,False
+401910232,11,2026-12-31,20:00,NO,New Orleans Pelicans,LAL,Los Angeles Lakers,,,False
+401910233,11,2026-12-31,20:00,OKC,Oklahoma City Thunder,MIA,Miami Heat,,,False
+401910234,11,2026-12-31,21:00,PHX,Phoenix Suns,NY,New York Knicks,,,False
