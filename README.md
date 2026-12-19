@@ -33,6 +33,7 @@ scripts/
   edge_model.py      σελίδα «Στοίχημα»: μοντέλο vs αγορά -> site/data/edge_*.json
   scrapers/odds_espn.py, injuries_espn.py   αποδόσεις και τραυματίες NBA (ESPN)
   scrapers/odds_api.py                      αποδόσεις The Odds API (προαιρετικό secret ODDS_API_KEY)
+  football/tipsters.py   tips tipsters (OLBG), στιγμιότυπα συναίνεσης -> data/football/tips/, site/tips.json (σελίδα #/tips)
 docs/REVIEW.md       αξιολόγηση του project και πρόταση σχεδιασμού
   build_site.py      JSON βάση για το site -> site/data/
   make_demo_data.py  συνθετικά δεδομένα για τοπικό test χωρίς internet
