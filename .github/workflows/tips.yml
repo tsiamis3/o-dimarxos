@@ -6,6 +6,10 @@ on:
   schedule:
     - cron: "41 */6 * * *"
   workflow_dispatch:
+    inputs:
+      archive:
+        description: "Betarades: σελίδες ιστορικού για backfill (0 = μόνο η 1η)"
+        default: "0"
 
 permissions:
   contents: write
@@ -26,7 +30,7 @@ jobs:
       - name: Install
         run: pip install pandas requests beautifulsoup4
       - name: Scrape tipsters
-        run: python scripts/football/tipsters.py
+        run: python scripts/football/tipsters.py --archive "${{ inputs.archive || 0 }}"
       - name: Commit
         if: always()
         run: |

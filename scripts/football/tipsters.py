@@ -1,7 +1,7 @@
 """
 Ποδόσφαιρο: tips από tipsters (το «σμήνος» για το μελλοντικό μοντέλο swarm / ant colony).
 
-Πηγή (προς το παρόν): OLBG (olbg.com). Για κάθε αγώνα η OLBG δείχνει την επιλογή με τα περισσότερα tips της
+Πηγές: OLBG (olbg.com, ψήφοι κοινότητας) και Betarades.gr (tips με stake και αποτέλεσμα). Για κάθε αγώνα η OLBG δείχνει την επιλογή με τα περισσότερα tips της
 κοινότητας: π.χ. «Liverpool, Full Time Result, 1.90, 24/38 Win Tips (63%), 1 expert». Αυτά είναι ακριβώς οι ψήφοι
 πολλών «χαζών» πρακτόρων που θέλουμε να συνδυάσουμε αργότερα.
 
@@ -33,9 +33,11 @@ OUT = ROOT / "data" / "football" / "tips"
 SITE_JSON = ROOT / "site" / "tips.json"
 
 COLS = ["fetched_at", "source", "event_id", "league", "event", "home", "away", "kickoff", "market", "selection",
-        "odds", "win_tips", "total_tips", "pct", "experts", "comments", "url"]
-# αν αλλάξει κάποιο από αυτά, γράφουμε νέο στιγμιότυπο
-CHANGE_KEYS = ["selection", "odds", "win_tips", "total_tips", "experts", "kickoff"]
+        "odds", "win_tips", "total_tips", "pct", "experts", "comments", "url",
+        # πηγές με έναν tipster (π.χ. Betarades): όνομα, μονάδες πονταρίσματος, κέρδος/ζημιά όταν κριθεί, bookmaker
+        "tipster", "stake", "profit", "bookmaker"]
+# αν αλλάξει κάποιο από αυτά, γράφουμε νέο στιγμιότυπο (profit: όταν κρίνεται το tip)
+CHANGE_KEYS = ["selection", "odds", "win_tips", "total_tips", "experts", "kickoff", "profit"]
 KEY = ["source", "event_id", "market"]
 SITE_DAYS = 7                       # πόσες μέρες πίσω δείχνει η σελίδα
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "
@@ -67,6 +69,8 @@ class OLBG:
         "/betting-tips/Football/1",
         "/betting-tips/Football/UK/England_Premier_League/1",
         "/betting-tips/Football/UK/England_Championship/1",
+        "/betting-tips/Basketball/NBA/4",
+        "/betting-tips/Basketball/4",
     ]
     tz = ZoneInfo("Europe/London")  # οι ώρες της OLBG είναι ώρα Ηνωμένου Βασιλείου
 
@@ -160,7 +164,7 @@ class OLBG:
             exp = re.search(r"(\d+)\s*experts?", text, re.I)
             com = re.search(r"(\d+)\s*comments?", text, re.I)
             # league = αποκωδικοποίηση από το URL αν λείπει (…/England_Premier_League/Home_v_Away/…)
-            lg_url = re.search(r"/betting-tips/Football/[^/]+/([^/]+)/", href)
+            lg_url = re.search(r"/betting-tips/[A-Za-z_]+/[^/]+/([^/]+)/", href)
             league = ps[0] if ps else (lg_url.group(1).replace("_", " ") if lg_url else "")
             home, _, away = ev.partition(" v ")
             rows.append({
@@ -176,7 +180,135 @@ class OLBG:
         return rows
 
 
-SOURCES = {"olbg": OLBG}
+class Betarades:
+    """Scraper του Betarades.gr: προγνωστικά της συντακτικής ομάδας, με stake και αποτέλεσμα (κέρδος σε μονάδες).
+
+    Κάθε tip είναι ένα <article>: link κατηγορίας (π.χ. «NBA»), <time> «19/12 03:00» (ώρα Ελλάδας),
+    «ΜΙΛΓΟΥΟΚΙ ΜΠΑΚΣ - ΦΟΙΝΙΞ ΣΑΝΣ», η επιλογή («Μπρουκς over 18.5 πόντοι»), απόδοση + bookmaker (alt εικόνας),
+    και τα πεδία ΣΚΟΡ / STAKE / ΑΠΟΤ («+39», «-50» ή κενό αν δεν έχει κριθεί).
+    Το ιστορικό (archive) δίνει και τα κριμένα tips: το «σήμα» που θα χρειαστεί το μοντέλο σμήνους."""
+
+    name = "betarades"
+    base = "https://www.betarades.gr"
+    pages = ["/prognostika-nba/", "/prognostika-basket/", "/prognostika-podosfairo/", "/prognostika-value-bets/"]
+    archive = ["/archive-prognostika/nba/", "/archive-prognostika/basket/", "/archive-prognostika/podosfairo/"]
+    tz = ZoneInfo("Europe/Athens")
+    SEP = re.compile(r"\s+(?:-|–|—|Vs\.?|vs\.?)\s+")
+
+    def __init__(self, pause=2.0, archive_pages=0):
+        self.pause, self.archive_pages = pause, archive_pages
+        self.session = requests.Session()
+        self.session.headers.update({"User-Agent": UA, "Accept-Language": "el-GR,el;q=0.9,en;q=0.8"})
+
+    def urls(self):
+        """Τρέχουσες σελίδες + η 1η σελίδα ιστορικού (εκεί κρίνονται τα tips)· με --archive N και οι σελίδες 2..N."""
+        out = [self.base + p for p in self.pages]
+        for a in self.archive:
+            out += [self.base + a] + [f"{self.base}{a}page/{n}/" for n in range(2, self.archive_pages + 1)]
+        return out
+
+    def fetch(self):
+        out = []
+        for url in self.urls():
+            try:
+                r = self.session.get(url, timeout=30)
+            except requests.RequestException as e:
+                print(f"  {url}: {e}")
+                continue
+            print(f"  {url}: HTTP {r.status_code}, {len(r.text):,} χαρακτήρες")
+            if r.ok:
+                out.append((url, r.text))
+            elif r.status_code == 404 and "/page/" in url:
+                continue
+            time.sleep(self.pause)
+        return out
+
+    def kickoff(self, text, now):
+        m = re.search(r"(\d{1,2})/(\d{1,2})(?:/(\d{2,4}))?\s+(\d{1,2}):(\d{2})", text or "")
+        if not m:
+            return None
+        d, mo, y, hh, mm = m.groups()
+        local = now.astimezone(self.tz)
+        if y:
+            y = int(y) + (2000 if len(y) == 2 else 0)
+        else:   # χωρίς έτος: το πιο κοντινό στο σήμερα (Δεκέμβρης/Ιανουάριος)
+            y = local.year + (1 if int(mo) < local.month - 6 else -1 if int(mo) > local.month + 6 else 0)
+        try:
+            k = datetime(int(y), int(mo), int(d), int(hh), int(mm), tzinfo=self.tz)
+        except ValueError:
+            return None
+        return k.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
+
+    @staticmethod
+    def _field(art, label):
+        """Τιμή δίπλα σε ετικέτα (ΣΚΟΡ / STAKE / ΑΠΟΤ): το κείμενο του γονέα χωρίς την ετικέτα."""
+        lab = art.find(string=re.compile(rf"^\s*{label}\s*$"))
+        if not lab:
+            return None
+        box = lab.parent.parent if lab.parent is not None else None
+        t = " ".join(box.get_text(" ").split()) if box is not None else ""
+        t = t.replace(label, "", 1).strip()
+        return t or None
+
+    def parse(self, html, now=None, url=""):
+        now = now or datetime.now(timezone.utc)
+        soup = BeautifulSoup(html, "html.parser")
+        rows = []
+        for art in soup.find_all("article"):
+            tm = art.find("time")
+            if not tm or not art.find(string=re.compile(r"^\s*STAKE\s*$")):
+                continue
+            cat = art.find("a", href=re.compile(r"/prognostika-"))
+            # όνομα κατηγορίας: alt της εικόνας («Προγνωστικά Α' Ισπανίας»), αλλιώς το κείμενο του link
+            img = cat.find("img") if cat else None
+            league = (img.get("alt") if img is not None and img.get("alt") else (cat.get_text(" ") if cat else ""))
+            league = re.sub(r"^Προγνωστικά\s+", "", " ".join(league.split()))
+            # τα πρώτα «φύλλα» κειμένου μετά το <time>: αγώνας, επιλογή, απόδοση
+            texts = []
+            for s_ in tm.find_all_next(string=True):
+                if art not in s_.parents:
+                    break
+                t = " ".join(s_.split())
+                if t:
+                    texts.append(t)
+                if len(texts) >= 6:
+                    break
+            texts = [t for t in texts if t != tm.get_text(strip=True)]
+            if len(texts) < 3:
+                continue
+            ev, sel = texts[0], texts[1]
+            odds = next((to_decimal(t.replace(",", ".")) for t in texts[2:] if re.fullmatch(r"\d+[.,]\d+", t)), None)
+            bk = None
+            for img in art.find_all("img"):
+                alt = (img.get("alt") or "").strip()
+                if alt and not alt.startswith("Προγνωστικά") and img.find_parent("a", href=re.compile(r"/prognostika-")) is None:
+                    bk = alt
+                    break
+            stake = self._field(art, "STAKE")
+            res = self._field(art, "ΑΠΟΤ")
+            score = self._field(art, "ΣΚΟΡ")
+            parts = self.SEP.split(ev, maxsplit=1)
+            home, away = (parts + [""])[:2]
+            ko = self.kickoff(tm.get_text(" "), now)
+            eid = re.sub(r"\W+", "_", f"{(ko or '')[:10]}_{ev}_{sel}".lower())[:120]
+            rows.append({
+                "fetched_at": now.strftime("%Y-%m-%dT%H:%MZ"), "source": self.name, "event_id": eid,
+                "league": league, "event": ev, "home": home.strip(), "away": away.strip(), "kickoff": ko,
+                "market": sel, "selection": sel, "odds": odds, "win_tips": None, "total_tips": None, "pct": None,
+                "experts": None, "comments": None, "url": url,
+                "tipster": "Betarades", "stake": float(stake) if stake and re.fullmatch(r"[\d.]+", stake) else None,
+                "profit": float(res.replace("+", "")) if res and re.fullmatch(r"[+-]?\d+(?:\.\d+)?", res) else None,
+                "bookmaker": bk,
+            })
+        # το ίδιο tip μπορεί να εμφανίζεται σε δύο σελίδες (NBA και Μπάσκετ)
+        seen, out = set(), []
+        for r in rows:
+            if r["event_id"] not in seen:
+                seen.add(r["event_id"]); out.append(r)
+        return out
+
+
+SOURCES = {"olbg": OLBG, "betarades": Betarades}
 
 
 class TipsStore:
@@ -230,7 +362,8 @@ class TipsStore:
                 **{k: (None if pd.isna(last[k]) else (last[k].item() if hasattr(last[k], "item") else last[k]))
                    for k in COLS if k != "fetched_at"},
                 "first_seen": g["fetched_at"].iloc[0], "last_seen": last["fetched_at"],
-                "hist": [[r.fetched_at, int(r.win_tips), int(r.total_tips), None if pd.isna(r.odds) else float(r.odds), r.selection]
+                "hist": [[r.fetched_at, None if pd.isna(r.win_tips) else int(r.win_tips), None if pd.isna(r.total_tips) else int(r.total_tips),
+                          None if pd.isna(r.odds) else float(r.odds), r.selection]
                          for r in g.itertuples()],
             })
         items.sort(key=lambda x: (x["kickoff"] or "", x["league"], x["event"]))
@@ -244,14 +377,18 @@ class TipsStore:
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--html", help="parse αποθηκευμένου HTML αντί για κατέβασμα (μόνο εκτύπωση)")
+    ap.add_argument("--source", choices=list(SOURCES), help="μόνο αυτή η πηγή (και για το --html)")
+    ap.add_argument("--archive", type=int, default=0, help="Betarades: πόσες σελίδες ιστορικού (μία φορά για backfill)")
     a = ap.parse_args()
     if a.html:
-        rows = OLBG().parse(Path(a.html).read_text(encoding="utf-8"))
+        rows = SOURCES[a.source or "olbg"]().parse(Path(a.html).read_text(encoding="utf-8"))
         print(pd.DataFrame(rows, columns=COLS).to_string())
         return
     store, total = TipsStore(), 0
     for name, cls in SOURCES.items():
-        src = cls()
+        if a.source and name != a.source:
+            continue
+        src = cls(archive_pages=a.archive) if name == "betarades" else cls()
         print(f"{name}:")
         rows = []
         for url, html in src.fetch():
@@ -262,6 +399,8 @@ def main():
             rows += r
         if rows:
             store.append(name, rows)
+        else:
+            print(f"  {name}: 0 tips")
         total += len(rows)
     store.export_site()
     if total == 0:

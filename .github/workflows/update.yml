@@ -125,8 +125,8 @@ jobs:
           python scripts/football/espn_soccer.py --current
           python scripts/football/score_models.py
 
-      # Tips από tipsters (OLBG): στιγμιότυπο της συναίνεσης ανά αγώνα -> data/football/tips, site/tips.json
-      - name: Football tipsters (OLBG)
+      # Tips από tipsters (OLBG, Betarades): στιγμιότυπο της συναίνεσης ανά αγώνα -> data/football/tips, site/tips.json
+      - name: Tipsters (OLBG, Betarades)
         continue-on-error: true
         run: python scripts/football/tipsters.py
 
