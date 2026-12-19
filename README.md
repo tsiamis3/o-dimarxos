@@ -3,16 +3,25 @@
 Στατιστικά EuroLeague / EuroCup / GBL / NBA σε GitHub Pages, με επερχόμενα ματς, Monte Carlo αγώνων,
 σύγκριση ομάδων/παικτών, αναλύσεις, πλήρη βάση με φίλτρα και (σε εξέλιξη) graph neural network.
 
-## Ενότητες του site
+## Το σάιτ
 
-| Ενότητα | Διοργανώσεις | Πηγή | Στατιστικά παικτών |
-| --- | --- | --- | --- |
-| Ευρώπη | EuroLeague, EuroCup | EuroLeague API | Ναι |
-| Ελλάδα | Stoiximan GBL, Α2 Γυναικών | esake.gr, apps.basket.gr (ΕΟΚ) | GBL ναι, Α2 μόνο αποτελέσματα |
-| NBA | NBA | ESPN API | Ναι |
+Δύο σελίδες:
 
-Νέα διοργάνωση: scraper που γράφει στο ίδιο format (`scripts/scrapers/common.py`) + μια γραμμή στο
-`COMPETITIONS` και στο `SECTIONS` του `scripts/config.py`.
+- **Αρχική** (`site/index.html`, `home.js`): τα προγνωστικά των επόμενων αγώνων σε όλες τις λίγκες (μοντέλο, αγορά,
+  επιλογές με αξία, tips από OLBG/Betarades) και το ρεκόρ των προγνωστικών.
+- **Dashboard** (`site/dashboard.html`, `dashboard.js`): widgets ανά λίγκα (βαθμολογία, χάρτης ομάδων, κορυφαίοι
+  παίκτες, φόρμα, τάσεις, σύγκριση ομάδων κ.ά.). Διαλέγεις λίγκες και widgets, ρυθμίζεις το καθένα (στατιστικό, ομάδα,
+  πλήθος), αλλάζεις μέγεθος και σειρά (σύρσιμο). Η διάταξη μένει στον browser και εξάγεται/εισάγεται ως JSON.
+  Νέο widget: μία εγγραφή στο `W` του `dashboard.js`.
+
+Δεδομένα: `scripts/build_dashboard.py` -> `site/data/home.json`, `site/data/dash_<λίγκα>.json` (χτίζονται σε κάθε run).
+
+| Λίγκα | Πηγή |
+| --- | --- |
+| EuroLeague, EuroCup | EuroLeague API |
+| Stoiximan GBL, Α2 Γυναικών | esake.gr, apps.basket.gr (ΕΟΚ) |
+| NBA | ESPN API |
+| Premier League, La Liga, Serie A, Bundesliga, Ligue 1, Super League | football-data.co.uk, ESPN |
 
 ## Δομή
 
@@ -33,10 +42,11 @@ scripts/
   edge_model.py      σελίδα «Στοίχημα»: μοντέλο vs αγορά -> site/data/edge_*.json
   scrapers/odds_espn.py, injuries_espn.py   αποδόσεις και τραυματίες NBA (ESPN)
   scrapers/odds_api.py                      αποδόσεις The Odds API (προαιρετικό secret ODDS_API_KEY)
+  football/tipsters.py   tips tipsters (OLBG, Betarades), στιγμιότυπα συναίνεσης -> data/football/tips/, site/tips.json (σελίδα #/tips)
 docs/REVIEW.md       αξιολόγηση του project και πρόταση σχεδιασμού
-  build_site.py      JSON βάση για το site -> site/data/
+  build_dashboard.py δεδομένα της αρχικής και του dashboard -> site/data/home.json, dash_*.json
   make_demo_data.py  συνθετικά δεδομένα για τοπικό test χωρίς internet
-site/                index.html, style.css, app.js (στατικό, χωρίς build step)
+site/                index.html + home.js, dashboard.html + dashboard.js, common.js, style.css, theme.css
 .github/workflows/update.yml   καθημερινό fetch -> train -> build -> deploy
 ```
 
