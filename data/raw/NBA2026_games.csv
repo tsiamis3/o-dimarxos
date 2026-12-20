@@ -414,7 +414,7 @@ gameCode,Round,date,time,homecode,hometeam,awaycode,awayteam,homescore,awayscore
 401910145,9,2026-12-19,18:00,CHA,Charlotte Hornets,POR,Portland Trail Blazers,108.0,119.0,True
 401910146,9,2026-12-19,19:00,ATL,Atlanta Hawks,ORL,Orlando Magic,99.0,91.0,True
 401910147,9,2026-12-19,20:00,DAL,Dallas Mavericks,CHI,Chicago Bulls,128.0,107.0,True
-401910148,9,2026-12-19,21:00,DEN,Denver Nuggets,LAL,Los Angeles Lakers,,,False
+401910148,9,2026-12-19,21:00,DEN,Denver Nuggets,LAL,Los Angeles Lakers,106.0,114.0,True
 401910149,9,2026-12-20,15:00,BKN,Brooklyn Nets,WSH,Washington Wizards,,,False
 401910150,9,2026-12-20,15:30,TOR,Toronto Raptors,HOU,Houston Rockets,,,False
 401910151,9,2026-12-20,16:00,MEM,Memphis Grizzlies,PHX,Phoenix Suns,,,False
