@@ -70,7 +70,8 @@ function render() {
   const el = $("#view");
   if (!HOME) { el.innerHTML = `<div class="empty">Τα δεδομένα δεν βρέθηκαν.</div>`; return; }
   const days = [...new Set(HOME.games.map((g) => g.d))].sort();
-  if (!HUI.day || !days.includes(HUI.day)) HUI.day = days[0] || null;
+  const today = new Date().toLocaleDateString("en-CA", { timeZone: ATH });
+  if (!HUI.day || !days.includes(HUI.day)) HUI.day = days.find((d) => d >= today) || days[days.length - 1] || null;
   const dayGames = HOME.games.filter((g) => g.d === HUI.day);
   const lgs = [...new Set(dayGames.map((g) => g.lg))];
   if (HUI.lg !== "all" && !lgs.includes(HUI.lg)) HUI.lg = "all";
