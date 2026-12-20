@@ -46,6 +46,8 @@ scripts/
   football/tipsters.py   tips tipsters (OLBG, Betarades), στιγμιότυπα συναίνεσης -> data/football/tips/, site/tips.json (σελίδα #/tips)
 docs/REVIEW.md       αξιολόγηση του project και πρόταση σχεδιασμού
   build_dashboard.py δεδομένα της αρχικής και του dashboard -> site/data/home.json, dash_*.json
+  notes/build_notes.py  σύνοψη ανά αγώνα: δελτίο γεγονότων -> μικρό LLM (Qwen2.5-3B, llama.cpp) -> έλεγχος -> site/notes.json
+                        (workflow notes.yml μετά από κάθε ενημέρωση· --template = μόνο πρότυπα χωρίς LLM)
   make_demo_data.py  συνθετικά δεδομένα για τοπικό test χωρίς internet
 site/                index.html + home.js, dashboard.html + dashboard.js, common.js, style.css, theme.css
 .github/workflows/update.yml   καθημερινό fetch -> train -> build -> deploy

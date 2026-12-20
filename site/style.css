@@ -189,3 +189,5 @@ dialog.mpop::backdrop { background: rgb(0 0 0 / .55); backdrop-filter: blur(2px)
 .go .cta.alt p { color: var(--muted); }
 .go .cta.alt .btn { background: var(--accent); color: #fff; border-color: var(--accent); }
 @media (max-width: 760px) { .go { grid-template-columns: 1fr; } }
+.note { margin: 0; font-size: 14px; line-height: 1.55; }
+.note.clamp { font-size: 13px; color: var(--muted); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }

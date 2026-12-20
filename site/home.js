@@ -4,7 +4,7 @@
    ============================================================================= */
 "use strict";
 const HUI = { day: null, lg: "all" };
-let HOME = null, HTIPS = { items: [] }, SHOWN = [];
+let HOME = null, HTIPS = { items: [] }, SHOWN = [], NOTES = {};
 const POP = new MatchPopup();
 
 // picks με θετικό EV· «με ιστορικό» μόνο όπου το backtest του μοντέλου είναι θετικό (π.χ. NBA over/under)
@@ -71,6 +71,7 @@ function pickCard({ g, p, star }) {
     <div class="pm">${esc(g.hn)} – ${esc(g.an)}</div>
     <div class="psel"><b>${esc(PICK[p.k] || p.k)}: ${esc(pickLabel(g, p))}</b><span class="odds">@${f2(p.odds)}</span></div>
     <div class="plab"><span>Μοντέλο <b>${pc(pm)}</b></span><span>Τιμή αγοράς ${pc(1 / p.odds)}</span><span>EV <b class="good">${sg(100 * p.ev, 1)}%</b></span></div>
+    ${NOTES[gkey(g)] ? `<p class="note clamp">${esc(NOTES[gkey(g)].t)}</p>` : ""}
     ${tips.length ? `<div class="tipsline">${tips.slice(0, 2).map(tipText).join("<br>")}</div>` : ""}
   </article>`;
 }
@@ -154,7 +155,9 @@ document.addEventListener("keydown", (e) => {
   const c = e.target.closest?.("[data-gi]"), k = e.target.closest?.("[data-gk]");
   if (c || k) { e.preventDefault(); c ? openGame(+c.dataset.gi) : openKey(k.dataset.gk); }
 });
-function openKey(key) { const g = HOME.games.find((x) => [x.lg, x.d, x.h, x.a].join("|") === key); if (g) POP.open(g, tipsFor(HTIPS, g.lg, g.hn, g.an)); }
-function openGame(i) { const g = SHOWN[i]; if (g) POP.open(g, tipsFor(HTIPS, g.lg, g.hn, g.an)); }
+const gkey = (g) => [g.lg, g.d, g.h, g.a].join("|");
+function openKey(key) { const g = HOME.games.find((x) => gkey(x) === key); if (g) POP.open(g, tipsFor(HTIPS, g.lg, g.hn, g.an), NOTES[key]); }
+function openGame(i) { const g = SHOWN[i]; if (g) POP.open(g, tipsFor(HTIPS, g.lg, g.hn, g.an), NOTES[gkey(g)]); }
 $("#theme").addEventListener("click", themeToggle);
-Promise.all([getJSON("data/home.json?v=__BUILD__").catch(() => null), loadTips()]).then(([h, t]) => { HOME = h; HTIPS = t || { items: [] }; render(); });
+Promise.all([getJSON("data/home.json?v=__BUILD__").catch(() => null), loadTips(), getJSON("notes.json?v=__BUILD__").catch(() => null)])
+  .then(([h, t, n]) => { HOME = h; HTIPS = t || { items: [] }; NOTES = n?.notes || {}; render(); });

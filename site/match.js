@@ -18,16 +18,16 @@ class MatchPopup {
 
   close() { if (this.dlg.open) this.dlg.close(); }
 
-  async open(g, tips) {
+  async open(g, tips, note) {
     this.dlg.innerHTML = `<div class="mbox"><div class="empty">Φόρτωση…</div></div>`;
     if (!this.dlg.open) { this.dlg.showModal(); history.pushState({ mpop: 1 }, ""); }
     const D = await loadLeague(g.lg);
-    this.dlg.innerHTML = `<div class="mbox">${this.html(g, D, tips)}</div>`;
+    this.dlg.innerHTML = `<div class="mbox">${this.html(g, D, tips, note)}</div>`;
     this.dlg.querySelector(".mbox").scrollTop = 0;
   }
 
   // ------------------------------------------------------------------ κομμάτια
-  html(g, D, tips) {
+  html(g, D, tips, note) {
     const foot = (LEAGUES[g.lg] || {}).s === "football";
     const sec = (t, body) => (body ? `<section><h4>${t}</h4>${body}</section>` : "");
     return `<header class="mhd">
@@ -35,6 +35,7 @@ class MatchPopup {
         <button class="icon" data-close aria-label="Κλείσιμο">✕</button>
         <h3>${esc(g.hn)} <span class="muted">–</span> ${esc(g.an)}</h3>
       </header>
+      ${note ? sec("Σύνοψη", `<p class="note">${esc(note.t)}</p><div class="muted small">${note.src === "llm" ? "Γραμμένο αυτόματα από μικρό LLM (Qwen2.5 3B), μόνο από τα στοιχεία αυτής της σελίδας· οι αριθμοί ελέγχονται αυτόματα." : "Αυτόματο κείμενο από τα στοιχεία αυτής της σελίδας."}</div>`) : ""}
       ${sec("Πρόβλεψη μοντέλου vs αγορά", this.markets(g, foot))}
       ${D ? sec("Σύγκριση ομάδων", this.compare(g, D, foot)) : ""}
       ${D ? sec("Τελευταίοι αγώνες", this.form(g, D)) : ""}

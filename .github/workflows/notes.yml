@@ -1,0 +1,57 @@
+name: Match notes (μικρό LLM)
+
+# Μετά από κάθε ενημέρωση δεδομένων: μία παράγραφος ανά επερχόμενο αγώνα από το Qwen2.5-3B-Instruct (llama.cpp, CPU),
+# μόνο από τα στοιχεία του σάιτ, με αυτόματο έλεγχο. Γράφει site/notes.json και ξεκινά το γρήγορο deploy του σάιτ.
+on:
+  workflow_run:
+    workflows: ["Update data, models, deploy site"]
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "Μόνο οι πρώτοι N αγώνες (δοκιμή)· κενό = όλοι"
+        required: false
+
+permissions:
+  contents: write
+  actions: write                  # για να ξεκινήσει το site.yml
+
+concurrency:
+  group: notes
+  cancel-in-progress: false
+
+jobs:
+  notes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install (llama.cpp έτοιμο CPU wheel)
+        run: |
+          pip install -r requirements.txt huggingface_hub
+          pip install llama-cpp-python --prefer-binary --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu
+      - name: Cache μοντέλου (~2 GB)
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: hf-qwen2.5-3b-instruct-q4km
+      - name: Site data (home + dashboard)
+        run: python scripts/build_dashboard.py
+      - name: Notes
+        run: python scripts/notes/build_notes.py --budget 55 ${{ inputs.limit && format('--limit {0} --show', inputs.limit) || '' }}
+      - name: Commit + deploy
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/notes.json data/notes
+          git diff --cached --quiet || git commit -m "Notes $(date -u +'%Y-%m-%d %H:%M')"
+          for i in 1 2 3; do git pull --rebase -X theirs origin main && git push && break; sleep 5; done
+          gh workflow run site.yml --ref main
