@@ -6,7 +6,7 @@ on:
   workflow_dispatch:              # χειροκίνητο run από το tab "Actions"
   push:
     branches: [main]
-    paths: ["site/**", "scripts/**", ".github/workflows/**", "requirements.txt"]
+    paths: ["scripts/**", ".github/workflows/update.yml", "requirements.txt"]   # αλλαγές μόνο στο σάιτ: site.yml (γρήγορο)
 
 permissions:
   contents: write                 # για να κάνει commit τα νέα δεδομένα / μοντέλο

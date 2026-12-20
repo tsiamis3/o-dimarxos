@@ -1,0 +1,52 @@
+name: Deploy site (fast, χωρίς νέα δεδομένα)
+
+# Αλλαγές μόνο στο σάιτ (html/js/css) ανεβαίνουν σε ~2 λεπτά: χτίζει τα δεδομένα του σάιτ από ό,τι
+# είναι ήδη στο repo (oracle + build_dashboard) και κάνει deploy. Τα νέα δεδομένα τα φέρνει το update.yml.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["site/**", "scripts/build_dashboard.py", ".github/workflows/site.yml"]
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: site-deploy
+  cancel-in-progress: true        # μόνο το πιο πρόσφατο push έχει σημασία
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install
+        run: pip install -r requirements.txt
+      - name: Oracle (site/data/oracle.json)
+        continue-on-error: true
+        run: python scripts/oracle/run.py
+      - name: Site data (home + dashboard)
+        run: python scripts/build_dashboard.py
+      - name: Cache busting
+        run: sed -i "s/__BUILD__/${GITHUB_RUN_ID}/g" site/*.html site/*.js
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4
