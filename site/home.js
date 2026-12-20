@@ -4,7 +4,7 @@
    ============================================================================= */
 "use strict";
 const HUI = { day: null, lg: "all" };
-let HOME = null, HTIPS = { items: [] }, SHOWN = [], NOTES = {};
+let HOME = null, HTIPS = { items: [] }, SHOWN = [], NOTES = {}, PROPS = null;
 const POP = new MatchPopup();
 
 // picks με θετικό EV· «με ιστορικό» μόνο όπου το backtest του μοντέλου είναι θετικό (π.χ. NBA over/under)
@@ -132,6 +132,31 @@ function trebleCard(T) {
   </section>`;
 }
 
+// NBA props: παίκτες όπου τα μοντέλα περιμένουν αισθητά πάνω από τον μέσο όρο τους + props των tipsters
+const STAT_GR = { pts: "πόντοι", reb: "ριμπάουντ", ast: "ασίστ" };
+function propsCard(P) {
+  if (!P?.outliers?.length) return "";
+  const models = Object.keys(P.mae || {}).filter((k) => k !== "Μέσος όρος σεζόν");
+  const rows = P.outliers.slice(0, 12).map((o) => `<tr>
+      <td><b>${esc(o.player)}</b><br><span class="muted">${STAT_GR[o.stat] || o.stat} · ${esc(o.team)}–${esc(o.opp)} ${esc(o.time)}</span></td>
+      <td>${f1(o.avg)}</td><td>${f1(o.l5)}</td>
+      ${models.map((m) => `<td class="${o[m] - o.avg >= 1.5 ? "good" : ""}">${f1(o[m])}</td>`).join("")}
+      <td>${o.agree}/${models.length}</td></tr>
+      ${o.abs ? `<tr class="abs"><td colspan="${4 + models.length}">απόντες ${esc(o.team)}: ${esc(o.abs)}</td></tr>` : ""}`).join("");
+  const tips = (HOME.games || []).filter((g) => g.lg === "NBA").flatMap((g) => (g.tips || []).filter((t) => t.src === "betarades" && t.mk === "other")
+    .map((t) => `<li><b>${esc(t.sel)}</b>${isNum(t.odds) ? " @" + f2(t.odds) : ""} <span class="muted">· ${esc(g.hn)} – ${esc(g.an)}</span></li>`));
+  const mae = P.mae ? Object.entries(P.mae).map(([k, v]) => `${esc(k)} ${f2(v[0])}`).join(" · ") : "";
+  return `<section class="card propsc">
+    <div class="th"><h2>🏀 NBA props απόψε</h2><span class="muted small">${esc(P.made || "")}</span></div>
+    <p class="muted small">Παίκτες όπου τα μοντέλα περιμένουν αισθητά περισσότερα από τον μέσο όρο σεζόν, κυρίως λόγω απόντων συμπαικτών.
+      Προτάσεις, όχι ελεγμένες με αποδόσεις: σύγκρινε με τη γραμμή της στοιχηματικής σου.</p>
+    <div class="tbl"><table><thead><tr><th>Παίκτης</th><th>Μ.Ο.</th><th>Τελ. 5</th>${models.map((m) => `<th>${esc(m === "Χρονοσειρά" ? "ΧΣ" : m === "Feedforward" ? "FF" : m)}</th>`).join("")}<th>Συμφ.</th></tr></thead>
+      <tbody>${rows}</tbody></table></div>
+    ${tips.length ? `<h3>Props από tipsters (Betarades)</h3><ul class="ptips">${tips.join("")}</ul>` : ""}
+    <div class="muted small">Μέσο λάθος πόντων (τελευταίες 3 εβδομάδες): ${mae}.</div>
+  </section>`;
+}
+
 // πρώτη σελίδα: τα picks της ημέρας και το κουμπί για την πλήρη ανάλυση
 function renderPicks(el, day) {
   const games = HOME.games.filter((g) => g.d === day);
@@ -145,6 +170,7 @@ function renderPicks(el, day) {
       ${P.length && !nStar ? `<p class="warn">Σήμερα καμία επιλογή δεν είναι σε αγορά με κερδοφόρο ιστορικό· οι παρακάτω είναι ενδεικτικές, όχι αποδεδειγμένες.</p>` : ""}
     </section>
     ${trebleCard(HOME.nba_treble)}
+    ${propsCard(PROPS)}
     ${P.length ? `<div class="picks-grid">${P.map(pickCard).join("")}</div>` : `<div class="card empty">Καμία επιλογή με θετικό EV σήμερα.</div>`}
     <div class="go">
       <a class="card cta" href="#analysis"><div><h2>Πλήρης ανάλυση</h2><p>Όλοι οι αγώνες με πιθανότητες, σκορ, tips και λεπτομέρειες ανά αγώνα, και το ρεκόρ των προγνωστικών.</p></div><span class="btn">Πλήρης ανάλυση →</span></a>
@@ -188,5 +214,6 @@ const gkey = (g) => [g.lg, g.d, g.h, g.a].join("|");
 function openKey(key) { const g = HOME.games.find((x) => gkey(x) === key); if (g) POP.open(g, gameTips(g, HTIPS), NOTES[key]); }
 function openGame(i) { const g = SHOWN[i]; if (g) POP.open(g, gameTips(g, HTIPS), NOTES[gkey(g)]); }
 $("#theme").addEventListener("click", themeToggle);
-Promise.all([getJSON("data/home.json?v=__BUILD__").catch(() => null), loadTips(), getJSON("notes.json?v=__BUILD__").catch(() => null)])
-  .then(([h, t, n]) => { HOME = h; HTIPS = t || { items: [] }; NOTES = n?.notes || {}; render(); });
+Promise.all([getJSON("data/home.json?v=__BUILD__").catch(() => null), loadTips(), getJSON("notes.json?v=__BUILD__").catch(() => null),
+  getJSON("props.json?v=__BUILD__").catch(() => null)])
+  .then(([h, t, n, p]) => { HOME = h; HTIPS = t || { items: [] }; NOTES = n?.notes || {}; PROPS = p; render(); });
