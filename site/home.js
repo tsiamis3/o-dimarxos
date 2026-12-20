@@ -113,6 +113,25 @@ function render() {
   renderPicks(el, first);
 }
 
+// NBA απόψε: η τριάδα με το «γιατί» σε pop up
+function legLabel(l) {
+  if (l.k === "total") return `${l.side === "over" ? "Over" : "Under"} ${l.line}`;
+  const who = l.side === "home" ? l.hn : l.an;
+  return l.k === "ml" ? `Νίκη ${who}` : `${who} ${sg(l.line, 1)}`;
+}
+function trebleCard(T) {
+  if (!T || !T.legs?.length) return "";
+  const at = T.at ? new Date(T.at.replace("Z", ":00Z")).toLocaleTimeString("el-GR", { timeZone: ATH, hour: "2-digit", minute: "2-digit" }) : "";
+  return `<section class="card treble">
+    <div class="th"><h2>🏀 NBA απόψε · ${T.legs.length === 3 ? "τριάδα" : T.legs.length + " επιλογές"}</h2><span class="odds">${f2(T.odds)}</span></div>
+    <div class="tl">${T.legs.map((l, i) => `<button class="leg" data-leg="${i}">
+        <span class="lt">${esc(l.tm)}</span><span class="lm">${esc(l.hn)} – ${esc(l.an)}<b>${esc(legLabel(l))}</b></span>
+        <span class="lo">${f2(l.odds)}</span><span class="lw">γιατί ›</span></button>`).join("")}</div>
+    <div class="muted small">Μοντέλο: πιάνει ${pc(T.p)} · η απόδοση «λέει» ${pc(T.pi)}. Αποδόσεις DraftKings${at ? " (" + at + ")" : ""}· στις ελληνικές στοιχηματικές θα διαφέρουν λίγο.
+      Προτεραιότητα στα Over/Under, τη μόνη αγορά NBA όπου το μοντέλο έχει θετικό ιστορικό (μικρό δείγμα). Παίξε μικρά ποσά.</div>
+  </section>`;
+}
+
 // πρώτη σελίδα: τα picks της ημέρας και το κουμπί για την πλήρη ανάλυση
 function renderPicks(el, day) {
   const games = HOME.games.filter((g) => g.d === day);
@@ -125,6 +144,7 @@ function renderPicks(el, day) {
         ξεπερνάει την τιμή της αγοράς (θετικό EV). <b>★</b> = αγορά όπου το μοντέλο έχει βγάλει κέρδος στο παρελθόν.</p>
       ${P.length && !nStar ? `<p class="warn">Σήμερα καμία επιλογή δεν είναι σε αγορά με κερδοφόρο ιστορικό· οι παρακάτω είναι ενδεικτικές, όχι αποδεδειγμένες.</p>` : ""}
     </section>
+    ${trebleCard(HOME.nba_treble)}
     ${P.length ? `<div class="picks-grid">${P.map(pickCard).join("")}</div>` : `<div class="card empty">Καμία επιλογή με θετικό EV σήμερα.</div>`}
     <div class="go">
       <a class="card cta" href="#analysis"><div><h2>Πλήρης ανάλυση</h2><p>Όλοι οι αγώνες με πιθανότητες, σκορ, tips και λεπτομέρειες ανά αγώνα, και το ρεκόρ των προγνωστικών.</p></div><span class="btn">Πλήρης ανάλυση →</span></a>
@@ -151,6 +171,12 @@ document.addEventListener("click", (e) => {
   const d = e.target.closest("[data-day]"); if (d) { HUI.day = d.dataset.day; HUI.lg = "all"; render(); return; }
   const l = e.target.closest("[data-lg]"); if (l) { HUI.lg = l.dataset.lg; render(); return; }
   const c = e.target.closest("[data-gi]"); if (c) { openGame(+c.dataset.gi); return; }
+  const lg = e.target.closest("[data-leg]");
+  if (lg) {
+    const l = HOME.nba_treble.legs[+lg.dataset.leg], key = [l.lg, l.d, l.h, l.a].join("|");
+    POP.why(l, legLabel(l), () => { const g = HOME.games.find((x) => gkey(x) === key); if (g) POP.open(g, gameTips(g, HTIPS), NOTES[key]); });
+    return;
+  }
   const k = e.target.closest("[data-gk]"); if (k) openKey(k.dataset.gk);
 });
 document.addEventListener("keydown", (e) => {

@@ -18,6 +18,19 @@ class MatchPopup {
 
   close() { if (this.dlg.open) this.dlg.close(); }
 
+  // «γιατί» για ένα σκέλος της NBA τριάδας· onFull: άνοιγμα όλων των στοιχείων του αγώνα
+  why(leg, label, onFull) {
+    this.dlg.innerHTML = `<div class="mbox"><header class="mhd">
+        <div><span class="tag">NBA</span> <span class="muted">${esc(dayLabel(leg.d))} · ${esc(leg.tm)}</span></div>
+        <button class="icon" data-close aria-label="Κλείσιμο">✕</button>
+        <h3>${esc(leg.hn)} <span class="muted">–</span> ${esc(leg.an)}</h3></header>
+      <section><h4>Επιλογή</h4><div class="psel"><b>${esc(label)}</b><span class="odds">${f2(leg.odds)}</span></div></section>
+      <section><h4>Γιατί</h4><ul class="why">${leg.why.map((w) => `<li>${esc(w)}</li>`).join("")}</ul></section>
+      <section><button class="btn" data-full>Όλα τα στοιχεία του αγώνα →</button></section></div>`;
+    this.dlg.querySelector("[data-full]").onclick = onFull;
+    if (!this.dlg.open) { this.dlg.showModal(); history.pushState({ mpop: 1 }, ""); }
+  }
+
   async open(g, tips, note) {
     this.dlg.innerHTML = `<div class="mbox"><div class="empty">Φόρτωση…</div></div>`;
     if (!this.dlg.open) { this.dlg.showModal(); history.pushState({ mpop: 1 }, ""); }

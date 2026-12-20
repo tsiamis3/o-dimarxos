@@ -250,12 +250,19 @@ class BasketLeague:
     def upcoming(self):
         if self.edge is None:
             return []
-        today = date.today().isoformat()
-        e = self.edge[self.edge["date"] >= today].sort_values("made_at").drop_duplicates("gameCode", keep="last")
+        # η ημερομηνία της πηγής μπορεί να είναι «χθες» για αγώνα που παίζεται απόψε μετά τα μεσάνυχτα Ελλάδας
+        # (NBA σε ώρα ΗΠΑ): φιλτράρουμε με την ώρα έναρξης σε ώρα Ελλάδας και κρατάμε και όσους ξεκίνησαν έως 3 ώρες πριν
+        since = (date.today() - timedelta(days=1)).isoformat()
+        now = datetime.now(ATH) - timedelta(hours=3)
+        e = self.edge[self.edge["date"] >= since].sort_values("made_at").drop_duplicates("gameCode", keep="last")
         times = dict(zip(self.games.gameCode, self.games.time))
+        played = set(self.games.loc[self.games["played"], "gameCode"])
         out = []
         for x in e.sort_values("date").itertuples():
             d, tm = to_athens(x.date, times.get(x.gameCode), self.code)
+            if x.gameCode in played or d < now.strftime("%Y-%m-%d") or (
+                    tm and f"{d} {tm}" < now.strftime("%Y-%m-%d %H:%M")):
+                continue
             g = {"g": int(x.gameCode), "d": d, "tm": tm, "h": str(x.home), "a": str(x.away),
                  "p": r(x.p_home, 3), "line": r(x.line), "tot": r(x.total), "mp": r(x.mkt_p, 3),
                  "ms": r(x.mkt_spread), "mt": r(x.mkt_total), "picks": []}
@@ -427,6 +434,7 @@ SRC_TZ = {"NBA": "America/New_York",            # ESPN, μετατρεπμένο
           "E": "Europe/Berlin", "U": "Europe/Berlin",   # EuroLeague API: ώρα Κεντρικής Ευρώπης (OLY 20:15 = 21:15 Ελλάδας)
           "football": "Europe/London"}          # football-data.co.uk: ώρα Αγγλίας
 ATH = ZoneInfo("Europe/Athens")
+DASH = {}                                       # code -> δεδομένα dashboard (για τη NBA τριάδα)
 
 
 def to_athens(d, tm, src):
@@ -451,6 +459,7 @@ def main():
             print(f"  {code}: σφάλμα {ex!r}")
             continue
         dump(SITE_DATA / f"dash_{code}.json", d)
+        DASH[code] = d
         leagues.append({"code": code, "name": d["name"], "sport": "basket", "n": d["facts"].get("games", 0)})
         for g in d["upcoming"]:
             if g["d"] <= lim:
@@ -475,6 +484,13 @@ def main():
             home["record"][div] = d["record"]
     home["leagues"] = leagues
     home["games"].sort(key=lambda g: (g["d"], g.get("tm") or "", g["lg"]))
+    try:                                   # NBA: αποδόσεις ESPN/DraftKings + τριάδα της ημέρας με το γιατί
+        from nba_tonight import NbaOdds, NbaTreble
+        print(f"  NBA αποδόσεις: {NbaOdds().attach(home['games'])} αγώνες")
+        home["nba_treble"] = NbaTreble(home["games"], DASH.get("NBA")).build()
+        print(f"  NBA τριάδα: {len(home['nba_treble']['legs']) if home['nba_treble'] else 0} σκέλη")
+    except Exception as ex:
+        print(f"  NBA απόψε: σφάλμα {ex!r}")
     try:                                   # tips (OLBG, Betarades) ταιριασμένα με κάθε αγώνα, και με ελληνικά ονόματα
         from tips_match import TipMatcher
         print(f"  tips ταιριασμένα: {TipMatcher(home['games']).attach()}")
