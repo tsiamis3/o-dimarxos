@@ -20,7 +20,7 @@ permissions:
   actions: write                  # για να ξεκινήσει το site.yml
 
 concurrency:
-  group: notes
+  group: notes-${{ github.event_name }}   # οι δοκιμές (dispatch) δεν ακυρώνονται από τα αυτόματα runs
   cancel-in-progress: false
 
 jobs:
