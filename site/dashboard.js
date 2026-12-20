@@ -7,7 +7,7 @@
    ============================================================================= */
 "use strict";
 const KEY = "dash_layout_v1";
-let ST = null, EDIT = false, DTIPS = null;
+let ST = null, EDIT = false, DTIPS = null, ORC = null;
 const uid = () => Math.random().toString(36).slice(2, 9);
 
 // ----------------------------------------------------------------------------- βοηθητικά ανά λίγκα
@@ -165,6 +165,38 @@ const W = {
       return `<div style="display:flex;flex-direction:column;gap:8px;font-size:13px">${t.map((x) => `<div><div class="muted" style="font-size:11px">${esc(dayLabel((x.kickoff || "").slice(0, 10)))} · ${esc(x.event)}</div>${tipText(x)}</div>`).join("")}</div>`;
     } },
 
+  oracle: { name: "Oracle: μοντέλα vs αγορά", desc: "Οι ειδικοί, ο συνδυασμός τους και η αγορά, με χρονοσειρές", sports: ["basket", "football"], size: 2,
+    opts: [SEL("v", "Προβολή", [["sum", "Σύγκριση μοντέλων"], ["ts", "Χρονοσειρά ανά μήνα"], ["bets", "Κέρδος απέναντι στην αγορά"], ["w", "Βάρη ειδικών"]], "sum"),
+      SEL("met", "Μέτρο (χρονοσειρά)", [["ll", "Log-loss (↓ καλύτερο)"], ["acc", "Σωστός νικητής"], ["mae", "Λάθος διαφοράς"]], "ll"),
+      SEL("mk", "Αγορά (κέρδος)", [["ml", "Νικητής / 1Χ2"], ["spread", "Χάντικαπ"], ["total", "Σύνολο"]], "ml")],
+    render(D, o) {
+      const L = ORC?.leagues?.[D.code];
+      if (!L) return `<div class="empty">${ORC ? "Το Oracle δεν έχει δεδομένα για αυτή τη λίγκα." : "Φόρτωση…"}</div>`;
+      const NM = { base: "Μέσος όρος λίγκας", elo: "Elo", ratings: "Ratings επίθ./άμυνας", form: "Φόρμα", market: "Αγορά", model: "Oracle χωρίς αγορά", oracle: "Oracle" };
+      const COL = { market: "var(--muted)", model: "var(--c2)", oracle: "var(--c1)", elo: "var(--c3)", ratings: "var(--c4)" };
+      if (o.v === "ts") {
+        const ms = L.monthly.filter((x) => x.n >= 5), mods = ["oracle", "model", "market"];
+        const fm = o.met === "acc" ? (v) => pc(v, 0) : o.met === "mae" ? f1 : f2;
+        return lineChart(mods.map((m) => ({ c: COL[m], pts: ms.map((x, i) => [i, x[m]?.[o.met]]).filter((p) => isNum(p[1])) })).filter((s) => s.pts.length), { fmt: fm, labels: ms.map((x) => x.m.slice(2).replace("-", "/")) })
+          + `<div class="st-legend" style="display:flex;gap:12px;font-size:11px;color:var(--muted)">${mods.map((m) => `<span><b style="color:${COL[m]}">━</b> ${NM[m]}</span>`).join("")}</div>`;
+      }
+      if (o.v === "bets") {
+        const b = L.bets?.[o.mk];
+        if (!b) return `<div class="empty">Χωρίς αποδόσεις για αυτή την αγορά.</div>`;
+        return `<div class="tiles">${tile(b.n, "picks (EV > " + pc(ORC.ev_min) + ")")}${tile(`<span class="${b.roi > 0 ? "good" : "bad"}">${sg(100 * b.roi, 1)}%</span>`, "ROI")}${tile(sg(b.units, 0), "μονάδες")}${tile(f2(b.avg_odds), "μέση απόδοση")}</div>`
+          + lineChart([{ c: b.units >= 0 ? "var(--good)" : "var(--bad)", pts: b.curve.map((p, i) => [i, p[1]]) }], { h: 160, zero: true, fmt: (v) => v.toFixed(0), labels: b.curve.map((p) => p[0].slice(2, 7).replace("-", "/")) })
+          + `<div class="muted" style="font-size:11px">Picks του Oracle χωρίς την αγορά, με αποδόσεις κλεισίματος, 1 μονάδα το καθένα. Ανά σεζόν: ${Object.entries(b.by_season).map(([s, v]) => `${s}: ${sg(100 * v, 1)}%`).join(" · ")}</div>`;
+      }
+      if (o.v === "w") {
+        return ["win", "margin", "total"].map((t) => L.weights?.[t] ? `<div style="margin-bottom:10px"><div class="muted" style="font-size:11px;margin-bottom:4px">${{ win: "Νικητής", margin: "Διαφορά", total: "Σύνολο" }[t]}</div>${hbars(Object.entries(L.weights[t]).sort((a, b) => b[1] - a[1]).map(([k, v]) => ({ n: NM[k] || k, v, c: COL[k] })), { fmt: (v) => pc(v, 0), max: 1 })}</div>` : "").join("")
+          + `<div class="muted" style="font-size:11px">Πόσο εμπιστεύεται σήμερα το Oracle κάθε ειδικό (Hedge με εξάτμιση).</div>`;
+      }
+      const S = L.vs_market || L.all, ord = Object.entries(S).filter(([, v]) => v && isNum(v.logloss)).sort((a, b) => a[1].logloss - b[1].logloss);
+      return `<div class="muted" style="font-size:11px;margin-bottom:6px">${L.vs_market ? `Στους ${S.market?.n} αγώνες με αποδόσεις` : `Σε ${L.games} αγώνες (χωρίς αποδόσεις)`} · log-loss, μικρότερο = καλύτερο</div>`
+        + hbars(ord.map(([k, v]) => ({ n: NM[k] || k, s: `σωστός ${pc(v.acc, 0)}`, v: v.logloss, c: COL[k] })), { fmt: (v) => (+v).toFixed(3), base: ord[0][1].logloss * 0.97 })
+        + `<div class="muted" style="font-size:11px;margin-top:6px">Οι μπάρες ξεκινούν από κοντά στο καλύτερο, για να φαίνονται οι διαφορές.</div>`;
+    } },
+
   team: { name: "Κάρτα ομάδας", desc: "Όλα για μία ομάδα", sports: ["basket", "football"], size: 2, opts: [TEAM("tm", "Ομάδα")],
     render(D, o) {
       const tm = o.tm || D.standings?.[0]?.t; if (!tm) return `<div class="empty">Διάλεξε ομάδα.</div>`;
@@ -200,7 +232,7 @@ function defaults() {
   const w = (t, lg, o = {}, s) => ({ id: uid(), t, lg, o: { ...optDefaults(t), ...o }, s: s || W[t].size });
   return { leagues: ["NBA", "E", "GBL", "E0"], widgets: [
     w("facts", "NBA"), w("upcoming", "NBA"), w("ratings", "NBA", { x: "ortg", y: "drtg" }), w("standings", "NBA", { n: 15 }),
-    w("leaders", "NBA", { st: "pts" }), w("form", "NBA"), w("tops", "NBA"), w("trends", "NBA", {}, 2), w("record", "NBA", {}, 2),
+    w("leaders", "NBA", { st: "pts" }), w("form", "NBA"), w("tops", "NBA"), w("trends", "NBA", {}, 2), w("oracle", "NBA", { v: "sum" }), w("oracle", "NBA", { v: "ts" }), w("oracle", "E", { v: "bets" }),
     w("standings", "E", { n: 20 }), w("ratings", "E", { x: "pace", y: "net" }), w("leaders", "E", { st: "pir", gp: 4 }),
     w("standings", "GBL"), w("leaders", "GBL", { st: "pts", gp: 3 }), w("compare", "GBL"),
     w("standings", "E0"), w("ratings", "E0", { x: "gfpg", y: "gapg" }), w("upcoming", "E0", { n: 10 }), w("teamtable", "E0", { sort: "o25" }, 3) ] };
@@ -318,4 +350,4 @@ document.addEventListener("drop", (e) => {
 $("#theme").addEventListener("click", themeToggle);
 
 ST = load();
-loadTips().then((t) => { DTIPS = t; }).finally(render);
+Promise.all([loadTips().then((t) => { DTIPS = t; }), getJSON("data/oracle.json?v=__BUILD__").then((o) => { ORC = o; }).catch(() => {})]).finally(render);

@@ -79,11 +79,11 @@ function tipText(t) {
 }
 
 // ----------------------------------------------------------------------------- γραφήματα (SVG, χωρίς βιβλιοθήκες)
-function hbars(rows, { fmt = f1, color = "var(--c1)", max = null } = {}) {
+function hbars(rows, { fmt = f1, color = "var(--c1)", max = null, base = 0 } = {}) {
   if (!rows.length) return `<div class="empty">Κανένα στοιχείο.</div>`;
-  const vals = rows.map((r) => +r.v || 0), mx = max ?? Math.max(...vals.map(Math.abs), 1e-9);
+  const vals = rows.map((r) => (+r.v || 0) - base), mx = max ?? Math.max(...vals.map(Math.abs), 1e-9);
   return `<div class="hb">${rows.map((r) => `<div class="nm" title="${esc(r.n)}">${esc(r.n)}${r.s ? `<small>${esc(r.s)}</small>` : ""}</div>
-    <div class="tr"><i style="width:${Math.max(2, (100 * Math.abs(+r.v || 0)) / mx).toFixed(1)}%;background:${r.c || color}"></i></div><div class="vv">${fmt(r.v)}</div>`).join("")}</div>`;
+    <div class="tr"><i style="width:${Math.max(2, (100 * Math.abs((+r.v || 0) - base)) / mx).toFixed(1)}%;background:${r.c || color}"></i></div><div class="vv">${fmt(r.v)}</div>`).join("")}</div>`;
 }
 function lineChart(series, { h = 180, fmt = f1, zero = false, labels = null } = {}) {
   const pts = series.flatMap((s) => s.pts);
