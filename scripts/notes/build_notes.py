@@ -116,6 +116,7 @@ class FactSheet:
             if t not in st:
                 continue
             pos, s = st[t]
+            F["st_" + where] = (pos, s)
             if foot:
                 L.append(f"{nm}: {pos}η θέση με {s['pts']} βαθμούς ({s['w']} νίκες, {s['dr']} ισοπαλίες, {s['l']} ήττες), "
                          f"γκολ {s['gf']}-{s['ga']}.")
@@ -132,6 +133,7 @@ class FactSheet:
             x = h2h[0]
             nm = lambda c: D.get("teams", {}).get(c, {}).get("n", c)
             L.append(f"Φέτος έχουν ξαναπαίξει: {nm(x['h'])} – {nm(x['a'])} {x['hs']}-{x['as']}.")
+            F["h2h"] = f"{nm(x['h'])} – {nm(x['a'])} {x['hs']}-{x['as']}"
         # μοντέλο και αγορά
         if foot:
             L.append(f"Μοντέλο: {hn} {pc(g['pH'])}, ισοπαλία {pc(g['pD'])}, {an} {pc(g['pA'])}· "
@@ -140,6 +142,10 @@ class FactSheet:
                 L.append(f"Αγορά (αποδόσεις): {hn} {pc(g['mH'])}, ισοπαλία {pc(g['mD'])}, {an} {pc(g['mA'])}"
                          + (f", over 2.5 {pc(g['mo25'])}." if g.get("mo25") is not None else "."))
             F["fav"], F["pfav"] = max(((hn, g["pH"]), ("ισοπαλία", g["pD"]), (an, g["pA"])), key=lambda z: z[1])
+            if g.get("mH") is not None:
+                F["mfav"] = {hn: g["mH"], "ισοπαλία": g["mD"], an: g["mA"]}[F["fav"]]
+            F["score"] = f"{g['eh']:.1f}-{g['ea']:.1f}"
+            F["o25"] = (g.get("o25"), g.get("mo25"))
         else:
             p = g["p"]
             L.append(f"Μοντέλο: νίκη {hn} {pc(p)}, {an} {pc(1 - p)}· αναμενόμενο σύνολο {g['tot']:.0f} πόντοι, "
@@ -147,6 +153,10 @@ class FactSheet:
             if g.get("mp") is not None:
                 L.append(f"Αγορά (αποδόσεις): νίκη {hn} {pc(g['mp'])}.")
             F["fav"], F["pfav"] = (hn, p) if p >= .5 else (an, 1 - p)
+            if g.get("mp") is not None:
+                F["mfav"] = g["mp"] if p >= .5 else 1 - g["mp"]
+            if g.get("tot") is not None and g.get("line") is not None:
+                F["score"] = f"{round((g['tot'] - g['line']) / 2)}-{round((g['tot'] + g['line']) / 2)}"
             # κορυφαίοι σκόρερ + απουσίες
             for t, nm in ((g["h"], hn), (g["a"], an)):
                 P = sorted([x for x in D.get("players", []) if x["t"] == t and x["gp"] >= 3], key=lambda x: -x["pts"])
@@ -184,26 +194,50 @@ class FactSheet:
 
 # ---------------------------------------------------------------------------- 2. συγγραφείς
 class TemplateWriter:
-    """Κανόνες: ακριβές, λίγο μηχανικό. Χρησιμοποιείται όταν δεν υπάρχει LLM ή όταν το κείμενό του απορριφθεί."""
+    """Κανόνες: 100% ακριβές. Γραμμένο ώστε να διαβάζεται φυσικά, χωρίς άρθρα πριν από ονόματα ομάδων (το γένος
+    μιας ομάδας δεν το ξέρουμε: «η Brighton», «ο Ολυμπιακός»)."""
     src = "template"
 
+    @staticmethod
+    def _wins(fm):
+        w = fm.count("Ν")
+        return "καμία νίκη" if w == 0 else ("μόνο μία νίκη" if w == 1 else f"{w} νίκες") + ("" if w < len(fm) else " — όλες")
+
     def write(self, F):
-        hn, an, out = F["hn"], F["an"], []
+        hn, an, foot, out = F["hn"], F["an"], F["foot"], []
+        sh, sa = F.get("st_home"), F.get("st_away")
+        if sh and sa:
+            if foot:
+                out.append(f"{hn} ({sh[0]}η, {sh[1]['pts']} βαθμοί) – {an} ({sa[0]}η, {sa[1]['pts']} βαθμοί).")
+            else:
+                out.append(f"{hn} ({sh[0]}η, {sh[1]['w']}-{sh[1]['l']}, εντός {sh[1]['home']}) – "
+                           f"{an} ({sa[0]}η, {sa[1]['w']}-{sa[1]['l']}, εκτός {sa[1]['away']}).")
         fh, fa = F.get("form_home", ""), F.get("form_away", "")
         if fh and fa:
-            out.append(f"Στους τελευταίους {len(fh)} αγώνες: {hn} {nik(fh.count('Ν'))}, {an} {nik(fa.count('Ν'))}.")
-        if F.get("fav"):
-            out.append("Το μοντέλο βλέπει πιθανότερη την ισοπαλία" if F["fav"] == "ισοπαλία"
-                       else f"Φαβορί για το μοντέλο: {F['fav']}")
-            out[-1] += f" ({pc(F['pfav'])})."
+            out.append(f"Φόρμα στα τελευταία {len(fh)}: {hn} {self._wins(fh)}, {an} {self._wins(fa)}.")
+        if F.get("h2h"):
+            out.append(f"Στο πρώτο φετινό ματς: {F['h2h']}.")
         for nm, pl in F.get("out", []):
-            out.append(f"Απουσίες {nm}: {', '.join(pl)}.")
+            out.append(f"Εκτός {nm}: {', '.join(pl)}.")
+        if F.get("fav"):
+            who = "την ισοπαλία" if F["fav"] == "ισοπαλία" else F["fav"]
+            s = f"Το μοντέλο προτιμά {who} ({pc(F['pfav'])}"
+            s += f", σκορ περίπου {F['score']})" if F.get("score") else ")"
+            m = F.get("mfav")
+            if m is not None:
+                d = F["pfav"] - m
+                s += (", όσο περίπου και η αγορά" if abs(d) < 0.04 else
+                      f", πιο σίγουρο από την αγορά ({pc(m)})" if d > 0 else f", λιγότερο σίγουρο από την αγορά ({pc(m)})")
+            out.append(s + ".")
+        o, mo = F.get("o25", (None, None))
+        if o is not None and mo is not None and abs(o - mo) >= 0.05:
+            out.append(f"Στα γκολ διαφωνεί με την αγορά: over 2.5 {pc(o)} έναντι {pc(mo)}.")
         if F.get("tips"):
             out.append(f"Στους tipsters, {F['tips']}.")
         if F.get("bet"):
             out.append(f"Το Betarades προτείνει «{F['bet']}».")
         if F.get("pick"):
-            out.append(f"Η επιλογή με αξία κατά το μοντέλο: {F['pick']}.")
+            out.append(f"Επιλογή με αξία κατά το μοντέλο: {F['pick']}.")
         return " ".join(out)
 
 
