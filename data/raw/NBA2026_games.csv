@@ -411,7 +411,7 @@ gameCode,Round,date,time,homecode,hometeam,awaycode,awayteam,homescore,awayscore
 401910142,9,2026-12-18,20:00,MIN,Minnesota Timberwolves,LAL,Los Angeles Lakers,116.0,131.0,True
 401910143,9,2026-12-18,20:00,NO,New Orleans Pelicans,SAC,Sacramento Kings,112.0,123.0,True
 401910144,9,2026-12-18,20:00,SA,San Antonio Spurs,CHI,Chicago Bulls,107.0,111.0,True
-401910145,9,2026-12-19,18:00,CHA,Charlotte Hornets,POR,Portland Trail Blazers,,,False
+401910145,9,2026-12-19,18:00,CHA,Charlotte Hornets,POR,Portland Trail Blazers,108.0,119.0,True
 401910146,9,2026-12-19,19:00,ATL,Atlanta Hawks,ORL,Orlando Magic,,,False
 401910147,9,2026-12-19,20:00,DAL,Dallas Mavericks,CHI,Chicago Bulls,,,False
 401910148,9,2026-12-19,21:00,DEN,Denver Nuggets,LAL,Los Angeles Lakers,,,False
