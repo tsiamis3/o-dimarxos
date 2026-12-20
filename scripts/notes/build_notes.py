@@ -227,9 +227,17 @@ class LlmWriter:
         self.llm = Llama(model_path=path, n_ctx=2048, n_threads=4, verbose=False)
         self.name = fn
 
+    PARA = ("Είσαι αθλητικός συντάκτης και γράφεις άψογα ελληνικά. Σου δίνεται ένα στεγνό κείμενο για έναν αγώνα. "
+            "Ξαναγράψε το σαν σύντομο, φυσικό σχόλιο (3-4 προτάσεις). Κράτα ΟΛΑ τα γεγονότα, τα ονόματα και τους αριθμούς "
+            "ακριβώς όπως είναι. Μην προσθέσεις τίποτα καινούργιο: ούτε αριθμούς, ούτε κρίσεις για φόρμα, ούτε προβλέψεις. "
+            "Γράψε μόνο την παράγραφο, χωρίς τίτλο.")
+
     def write(self, F, temperature=0.3):
-        msg = [{"role": "system", "content": self.SYSTEM},
-               {"role": "user", "content": "Δελτίο:\n- " + "\n- ".join(F["lines"]) + "\n\nΓράψε την παράγραφο."}]
+        if F.get("draft"):                                   # παράφραση του προτύπου (ασφαλέστερο)
+            msg = [{"role": "system", "content": self.PARA}, {"role": "user", "content": F["draft"]}]
+        else:
+            msg = [{"role": "system", "content": self.SYSTEM},
+                   {"role": "user", "content": "Δελτίο:\n- " + "\n- ".join(F["lines"]) + "\n\nΓράψε την παράγραφο."}]
         r = self.llm.create_chat_completion(messages=msg, temperature=temperature, top_p=0.9, max_tokens=260,
                                             repeat_penalty=1.1)
         return r["choices"][0]["message"]["content"].strip()
@@ -251,7 +259,7 @@ class Validator:
 
     def check(self, text):
         """(ok, λόγος). Απορρίπτει: αριθμούς εκτός δελτίου, απουσία ονόματος ομάδας, λάθος μήκος, μη ελληνικό κείμενο."""
-        if not 120 <= len(text) <= 900:
+        if not 100 <= len(text) <= 900:
             return False, f"μήκος {len(text)}"
         bad = [x for x in self.NUM.findall(text) if self._n(x) not in self.allowed]
         if bad:
@@ -259,6 +267,12 @@ class Validator:
         for nm in (self.F["hn"], self.F["an"]):
             if not any(w in norm(text) for w in norm(nm) if len(w) > 2):
                 return False, f"λείπει η ομάδα {nm}"
+        if self.F.get("draft"):
+            need = {self._n(x) for x in self.NUM.findall(self.F["draft"])}
+            have = {self._n(x) for x in self.NUM.findall(text)}
+            miss = need - have
+            if miss:
+                return False, "χάθηκαν αριθμοί: " + ", ".join(sorted(miss)[:5])
         greek = sum("α" <= c <= "ω" or "Α" <= c <= "Ω" for c in text)
         if greek < 0.4 * sum(c.isalpha() for c in text):
             return False, "όχι ελληνικά"
@@ -269,7 +283,8 @@ class Validator:
 
 # ---------------------------------------------------------------------------- 4. όλη η διαδικασία
 class Notes:
-    def __init__(self, use_llm=True, budget_min=45, model=None):
+    def __init__(self, use_llm=True, budget_min=45, model=None, llm_top=None):
+        self.llm_top = llm_top                              # LLM μόνο στους N αγώνες με την καλύτερη επιλογή (EV)
         self.cache = json.loads(CACHE.read_text()) if CACHE.exists() else {}
         self.tpl, self.llm = TemplateWriter(), None
         if use_llm:
@@ -283,11 +298,12 @@ class Notes:
     def note(self, F, show=False):
         k = F["key"]
         c = self.cache.get(k)
-        if c and c["hash"] == F["hash"] and (c["src"] == "llm" or not self.llm):
+        if c and c["hash"] == F["hash"] and (c["src"] == "llm" or not self.llm or not F.get("llm_ok", True)):
             self.stats["cache"] += 1
             return c
         text, src = None, "template"
-        if self.llm and time.time() < self.deadline:
+        F["draft"] = self.tpl.write(F)
+        if self.llm and time.time() < self.deadline and F.get("llm_ok", True):
             v = Validator(F)
             for temp in (0.3, 0.6):                         # δεύτερη προσπάθεια με λίγο περισσότερη ποικιλία
                 t = self.llm.write(F, temp)
@@ -299,7 +315,7 @@ class Notes:
                     break
                 self.stats["rejected"] += 1
         if text is None:
-            text = self.tpl.write(F)
+            text = F["draft"]
         self.stats[src] += 1
         self.cache[k] = {"hash": F["hash"], "t": text, "src": src}
         return self.cache[k]
@@ -307,10 +323,15 @@ class Notes:
     def run(self, limit=None, show=False, dry=False):
         fs = FactSheet()
         games = fs.games()[:limit] if limit else fs.games()
+        top = None
+        if self.llm_top:                                    # οι αγώνες με τα καλύτερα picks (όπως στην αρχική)
+            ev = lambda g: max((p["ev"] for p in g.get("picks", []) if p["ev"] > 0 and p["odds"] <= 4.5), default=-1)
+            top = {key(g) for g in sorted(games, key=lambda g: -ev(g))[:self.llm_top] if ev(g) > 0}
         out = {}
         for i, g in enumerate(games):
             F = fs.build(g)
             F["key"] = key(g)
+            F["llm_ok"] = top is None or F["key"] in top
             if show:
                 print(f"=== {F['key']}\n- " + "\n- ".join(F["lines"]), flush=True)
             n = self.note(F, show)
@@ -339,5 +360,6 @@ if __name__ == "__main__":
     ap.add_argument("--budget", type=int, default=45, help="λεπτά για το LLM· μετά μόνο πρότυπα")
     ap.add_argument("--model", help='HF repo ή "repo:αρχείο.gguf" (προεπιλογή Qwen2.5-3B-Instruct)')
     ap.add_argument("--dry", action="store_true", help="δοκιμή χωρίς εγγραφή αρχείων")
+    ap.add_argument("--top", type=int, help="LLM μόνο στους N αγώνες με τα καλύτερα picks· οι υπόλοιποι με πρότυπο")
     a = ap.parse_args()
-    Notes(use_llm=not a.template, budget_min=a.budget, model=a.model).run(a.limit, a.show, a.dry)
+    Notes(use_llm=not a.template, budget_min=a.budget, model=a.model, llm_top=a.top).run(a.limit, a.show, a.dry)
