@@ -170,3 +170,22 @@ dialog.mpop::backdrop { background: rgb(0 0 0 / .55); backdrop-filter: blur(2px)
   .mbox { max-height: 100dvh; height: 100dvh; border-radius: 0; border: 0; }
   .mcols { grid-template-columns: 1fr; }
 }
+
+/* ----------------------------------------------------------------- picks της ημέρας */
+.phero { padding: 20px; margin-top: 8px; }
+.phero h1 { font-size: clamp(26px, 4vw, 38px); letter-spacing: -.03em; margin: 0 0 6px; }
+.phero p { color: var(--muted); max-width: 70ch; margin: 4px 0; }
+.phero .warn { color: var(--fg); background: var(--surface-2); border-radius: 8px; padding: 8px 10px; font-size: 13px; }
+.picks-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 12px; margin-top: 14px; }
+.pick { display: flex; flex-direction: column; gap: 8px; cursor: pointer; }
+.pick:hover { border-color: var(--accent); }
+.pick .hd { display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--muted); }
+.pick .hd .badge { margin-left: auto; }
+.pick .pm { font-weight: 700; font-size: 15px; }
+.pick .psel { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; font-size: 16px; }
+.pick .odds { font: 700 20px var(--font-mono, monospace); color: var(--accent); }
+.go { display: grid; grid-template-columns: 1.4fr 1fr; gap: 12px; margin-top: 18px; }
+.go .cta.alt { background: var(--surface); color: var(--fg); border: 1px solid var(--line); }
+.go .cta.alt p { color: var(--muted); }
+.go .cta.alt .btn { background: var(--accent); color: #fff; border-color: var(--accent); }
+@media (max-width: 760px) { .go { grid-template-columns: 1fr; } }

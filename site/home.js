@@ -45,6 +45,36 @@ function gameCard(g, i) {
     ${tips.length ? `<div class="tipsline">${tips.map(tipText).join("<br>")}</div>` : ""}<div class="more">Λεπτομέρειες ›</div></article>`;
 }
 
+// ----------------------------------------------------------------------------- picks της ημέρας
+// Μία επιλογή ανά αγώνα (η καλύτερη σε EV), μόνο θετικό EV και απόδοση ως 4.5. Πρώτα όσες είναι σε αγορά με
+// κερδοφόρο ιστορικό (★), μετά οι υπόλοιπες κατά EV.
+const MAX_PICKS = 8, MAX_ODDS = 4.5;
+function dayPicks(games) {
+  const out = [];
+  for (const g of games) {
+    const c = (g.picks || []).filter((p) => p.ev > 0 && p.odds <= MAX_ODDS).sort((a, b) => b.ev - a.ev)[0];
+    if (c) out.push({ g, p: c, star: proven(g.lg, c.k) });
+  }
+  return out.sort((a, b) => (b.star - a.star) || (b.p.ev - a.p.ev)).slice(0, MAX_PICKS);
+}
+function pickLabel(g, p) {
+  if (p.k === "total") return (p.side === "over" ? "Over " : "Under ") + (g.mt || (g.o25 != null ? "2.5" : ""));
+  if (p.k === "ml" || p.k === "spread") return (p.side === "home" ? g.hn : g.an) + (p.k === "spread" && isNum(g.ms) ? " " + sg(p.side === "home" ? g.ms : -g.ms, 1) : "");
+  return { "1": `1 · ${g.hn}`, "Χ": "Χ · ισοπαλία", "2": `2 · ${g.an}` }[p.side] || p.side;
+}
+function pickCard({ g, p, star }) {
+  const pm = (1 + p.ev) / p.odds;                       // πιθανότητα του μοντέλου για την επιλογή
+  const tips = tipsFor(HTIPS, g.lg, g.hn, g.an);
+  return `<article class="card pick click" data-gk="${esc(g.lg + "|" + g.d + "|" + g.h + "|" + g.a)}" tabindex="0">
+    <div class="hd"><span class="tag">${esc(lgName(g.lg))}</span><span>${g.tm && g.lg !== "NBA" ? esc(g.tm) : esc(dayLabel(g.d))}</span>
+      ${star ? '<span class="badge good">★ με ιστορικό</span>' : '<span class="badge">χωρίς ιστορικό</span>'}</div>
+    <div class="pm">${esc(g.hn)} – ${esc(g.an)}</div>
+    <div class="psel"><b>${esc(PICK[p.k] || p.k)}: ${esc(pickLabel(g, p))}</b><span class="odds">@${f2(p.odds)}</span></div>
+    <div class="plab"><span>Μοντέλο <b>${pc(pm)}</b></span><span>Τιμή αγοράς ${pc(1 / p.odds)}</span><span>EV <b class="good">${sg(100 * p.ev, 1)}%</b></span></div>
+    ${tips.length ? `<div class="tipsline">${tips.slice(0, 2).map(tipText).join("<br>")}</div>` : ""}
+  </article>`;
+}
+
 function recordCard(lg, rec) {
   if (!rec) return "";
   const L = LEAGUES[lg] || {};
@@ -72,33 +102,59 @@ function render() {
   if (!HOME) { el.innerHTML = `<div class="empty">Τα δεδομένα δεν βρέθηκαν.</div>`; return; }
   const days = [...new Set(HOME.games.map((g) => g.d))].sort();
   const today = new Date().toLocaleDateString("en-CA", { timeZone: ATH });
-  if (!HUI.day || !days.includes(HUI.day)) HUI.day = days.find((d) => d >= today) || days[days.length - 1] || null;
+  const first = days.find((d) => d >= today) || days[days.length - 1] || null;
+  if (!HUI.day || !days.includes(HUI.day)) HUI.day = first;
+  $("#foot").innerHTML = `Ενημέρωση δεδομένων: ${esc(HOME.updated)} UTC · Tips: ${HTIPS.updated ? esc(HTIPS.updated) : "–"} · Δεν αποτελεί συμβουλή· παίξε υπεύθυνα, 21+.`;
+  if (location.hash === "#analysis") return renderFull(el, days);
+  renderPicks(el, first);
+}
+
+// πρώτη σελίδα: τα picks της ημέρας και το κουμπί για την πλήρη ανάλυση
+function renderPicks(el, day) {
+  const games = HOME.games.filter((g) => g.d === day);
+  const P = dayPicks(games);
+  SHOWN = P.map((x) => x.g);
+  const nStar = P.filter((x) => x.star).length;
+  el.innerHTML = `<section class="card phero">
+      <h1>Picks της ημέρας</h1>
+      <p>${esc(dayLabel(day))} · ${games.length} αγώνες σε ${new Set(games.map((g) => g.lg)).size} λίγκες. Η καλύτερη επιλογή ανά αγώνα όπου η πιθανότητα του μοντέλου
+        ξεπερνάει την τιμή της αγοράς (θετικό EV). <b>★</b> = αγορά όπου το μοντέλο έχει βγάλει κέρδος στο παρελθόν.</p>
+      ${P.length && !nStar ? `<p class="warn">Σήμερα καμία επιλογή δεν είναι σε αγορά με κερδοφόρο ιστορικό· οι παρακάτω είναι ενδεικτικές, όχι αποδεδειγμένες.</p>` : ""}
+    </section>
+    ${P.length ? `<div class="picks-grid">${P.map(pickCard).join("")}</div>` : `<div class="card empty">Καμία επιλογή με θετικό EV σήμερα.</div>`}
+    <div class="go">
+      <a class="card cta" href="#analysis"><div><h2>Πλήρης ανάλυση</h2><p>Όλοι οι αγώνες με πιθανότητες, σκορ, tips και λεπτομέρειες ανά αγώνα, και το ρεκόρ των προγνωστικών.</p></div><span class="btn">Πλήρης ανάλυση →</span></a>
+      <a class="card cta alt" href="dashboard.html"><div><h2>Dashboard</h2><p>Βαθμολογίες, ratings ομάδων, κορυφαίοι παίκτες, φόρμα, τάσεις. Στήσ' το όπως θέλεις.</p></div><span class="btn">Άνοιγμα →</span></a>
+    </div>`;
+}
+
+// πλήρης ανάλυση: όλοι οι αγώνες ανά μέρα/λίγκα και το ρεκόρ
+function renderFull(el, days) {
   const dayGames = HOME.games.filter((g) => g.d === HUI.day);
   const lgs = [...new Set(dayGames.map((g) => g.lg))];
   if (HUI.lg !== "all" && !lgs.includes(HUI.lg)) HUI.lg = "all";
   const list = dayGames.filter((g) => HUI.lg === "all" || g.lg === HUI.lg);
   SHOWN = list;
-  const nVal = HOME.games.filter((g) => (g.picks || []).some((p) => p.ev > 0 && proven(g.lg, p.k))).length;
-  el.innerHTML = `<section class="hero">
-      <div class="card"><h1>Τα προγνωστικά της ημέρας</h1>
-        <p>Μοντέλο για NBA, EuroLeague, EuroCup, GBL, Α2 γυναικών και 6 ποδοσφαιρικά πρωταθλήματα, μαζί με τη γνώμη των tipsters. Το <b>★</b> σημαίνει επιλογή με αξία σε αγορά όπου το μοντέλο έχει βγάλει κέρδος στο παρελθόν.</p>
-        <div class="tiles">${tile(HOME.games.length, "αγώνες στις επόμενες μέρες")}${tile(nVal, "με ★ επιλογή")}${tile(HOME.leagues.length, "λίγκες")}${tile(esc(HOME.updated.slice(5, 16).replace("-", "/")), "ενημέρωση (UTC)")}</div></div>
-      <a class="card cta" href="dashboard.html"><div><h2>Dashboard</h2><p>Βαθμολογίες, ratings ομάδων, κορυφαίοι παίκτες, φόρμα, τάσεις και πολλά ακόμα. Διάλεξε λίγκες και widgets και στήσε το όπως θέλεις.</p></div><span class="btn">Άνοιγμα →</span></a>
-    </section>
-    <div class="sec"><h2>Προγνωστικά</h2><div class="chips">${days.map((d) => `<button class="chip" data-day="${d}" aria-pressed="${d === HUI.day}">${esc(dayLabel(d))}<span class="ct">${HOME.games.filter((g) => g.d === d).length}</span></button>`).join("")}</div></div>
+  el.innerHTML = `<div class="sec"><a class="btn" href="#">← Picks της ημέρας</a><h2>Πλήρης ανάλυση</h2><div class="chips">${days.map((d) => `<button class="chip" data-day="${d}" aria-pressed="${d === HUI.day}">${esc(dayLabel(d))}<span class="ct">${HOME.games.filter((g) => g.d === d).length}</span></button>`).join("")}</div></div>
     <div class="chips" style="margin-bottom:12px"><button class="chip" data-lg="all" aria-pressed="${HUI.lg === "all"}">Όλες</button>${lgs.map((l) => `<button class="chip" data-lg="${l}" aria-pressed="${HUI.lg === l}">${LEAGUES[l]?.ic || ""} ${esc(lgName(l))}<span class="ct">${dayGames.filter((g) => g.lg === l).length}</span></button>`).join("")}</div>
     ${list.length ? `<div class="games">${list.map((g, i) => gameCard(g, i)).join("")}</div>` : `<div class="card empty">Κανένας αγώνας.</div>`}
     <div class="sec"><h2>Ρεκόρ προγνωστικών</h2><span class="muted" style="font-size:13px">picks με θετικό EV, 1 μονάδα το καθένα, απόδοση κλεισίματος</span></div>
     <div class="recs">${["NBA", "E", "U", "GBL", "WBL2"].map((l) => recordCard(l, HOME.record[l])).join("")}${recordCard("E0", HOME.record.E0)?.replace("Premier League", "Ποδόσφαιρο")}${tipsterRecord()}</div>`;
-  $("#foot").innerHTML = `Ενημέρωση δεδομένων: ${esc(HOME.updated)} UTC · Tips: ${HTIPS.updated ? esc(HTIPS.updated) : "–"} · Δεν αποτελεί συμβουλή· παίξε υπεύθυνα, 21+.`;
 }
 
+window.addEventListener("hashchange", () => { if (!history.state?.mpop) { render(); window.scrollTo(0, 0); } });
 document.addEventListener("click", (e) => {
   const d = e.target.closest("[data-day]"); if (d) { HUI.day = d.dataset.day; HUI.lg = "all"; render(); return; }
   const l = e.target.closest("[data-lg]"); if (l) { HUI.lg = l.dataset.lg; render(); return; }
-  const c = e.target.closest("[data-gi]"); if (c) openGame(+c.dataset.gi);
+  const c = e.target.closest("[data-gi]"); if (c) { openGame(+c.dataset.gi); return; }
+  const k = e.target.closest("[data-gk]"); if (k) openKey(k.dataset.gk);
 });
-document.addEventListener("keydown", (e) => { const c = e.target.closest?.("[data-gi]"); if (c && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); openGame(+c.dataset.gi); } });
+document.addEventListener("keydown", (e) => {
+  if (e.key !== "Enter" && e.key !== " ") return;
+  const c = e.target.closest?.("[data-gi]"), k = e.target.closest?.("[data-gk]");
+  if (c || k) { e.preventDefault(); c ? openGame(+c.dataset.gi) : openKey(k.dataset.gk); }
+});
+function openKey(key) { const g = HOME.games.find((x) => [x.lg, x.d, x.h, x.a].join("|") === key); if (g) POP.open(g, tipsFor(HTIPS, g.lg, g.hn, g.an)); }
 function openGame(i) { const g = SHOWN[i]; if (g) POP.open(g, tipsFor(HTIPS, g.lg, g.hn, g.an)); }
 $("#theme").addEventListener("click", themeToggle);
 Promise.all([getJSON("data/home.json?v=__BUILD__").catch(() => null), loadTips()]).then(([h, t]) => { HOME = h; HTIPS = t || { items: [] }; render(); });
