@@ -1,0 +1,153 @@
+{
+ "made": "2026-12-21 01:43",
+ "mae": {
+  "Μέσος όρος σεζόν": [
+   4.514409301450456,
+   1.839132312992033,
+   1.3215127751188143
+  ],
+  "Χρονοσειρά": [
+   4.6417629799379805,
+   1.9187350678615187,
+   1.3614126488579321
+  ],
+  "Feedforward": [
+   4.50537296310767,
+   1.8214310689545608,
+   1.3114040835410155
+  ],
+  "GNN": [
+   4.447923758950313,
+   1.8192441393216845,
+   1.3059232827567835
+  ]
+ },
+ "outliers": [
+  {
+   "stat": "pts",
+   "player": "Kingston Flemings",
+   "team": "ATL",
+   "opp": "OKC",
+   "time": "02:00",
+   "avg": 8.5,
+   "l5": 14.0,
+   "abs": "Aaron Wiggins, CJ McCollum, Jalen Johnson",
+   "Χρονοσειρά": 13.8,
+   "Feedforward": 10.4,
+   "GNN": 11.3,
+   "agree": 1
+  },
+  {
+   "stat": "pts",
+   "player": "Corey Kispert",
+   "team": "ATL",
+   "opp": "OKC",
+   "time": "02:00",
+   "avg": 9.7,
+   "l5": 11.8,
+   "abs": "Aaron Wiggins, CJ McCollum, Jalen Johnson",
+   "Χρονοσειρά": 12.8,
+   "Feedforward": 11.6,
+   "GNN": 11.5,
+   "agree": 1
+  },
+  {
+   "stat": "pts",
+   "player": "Brayden Burries",
+   "team": "MIL",
+   "opp": "GS",
+   "time": "03:00",
+   "avg": 12.3,
+   "l5": 16.4,
+   "abs": "Jaime Jaquez Jr., Myles Turner",
+   "Χρονοσειρά": 15.6,
+   "Feedforward": 13.6,
+   "GNN": 14.5,
+   "agree": 1
+  },
+  {
+   "stat": "pts",
+   "player": "Ryan Rollins",
+   "team": "MIL",
+   "opp": "GS",
+   "time": "03:00",
+   "avg": 11.9,
+   "l5": 13.6,
+   "abs": "Jaime Jaquez Jr., Myles Turner",
+   "Χρονοσειρά": 15.4,
+   "Feedforward": 13.2,
+   "GNN": 13.9,
+   "agree": 1
+  },
+  {
+   "stat": "pts",
+   "player": "Aaron Nesmith",
+   "team": "IND",
+   "opp": "LAC",
+   "time": "05:00",
+   "avg": 12.5,
+   "l5": 18.8,
+   "abs": "Quenton Jackson, Tyrese Haliburton",
+   "Χρονοσειρά": 17.5,
+   "Feedforward": 13.2,
+   "GNN": 13.5,
+   "agree": 1
+  },
+  {
+   "stat": "pts",
+   "player": "Jared McCain",
+   "team": "OKC",
+   "opp": "ATL",
+   "time": "02:00",
+   "avg": 14.9,
+   "l5": 19.4,
+   "abs": "Ajay Mitchell, Alex Caruso, Chet Holmgren, Jalen Williams",
+   "Χρονοσειρά": 20.2,
+   "Feedforward": 15.4,
+   "GNN": 15.1,
+   "agree": 1
+  },
+  {
+   "stat": "pts",
+   "player": "Kel'el Ware",
+   "team": "MIL",
+   "opp": "GS",
+   "time": "03:00",
+   "avg": 11.1,
+   "l5": 13.6,
+   "abs": "Jaime Jaquez Jr., Myles Turner",
+   "Χρονοσειρά": 14.8,
+   "Feedforward": 11.8,
+   "GNN": 12.4,
+   "agree": 1
+  },
+  {
+   "stat": "reb",
+   "player": "Baylor Scheierman",
+   "team": "BOS",
+   "opp": "DET",
+   "time": "03:00",
+   "avg": 4.4,
+   "l5": 7.6,
+   "abs": "",
+   "Χρονοσειρά": 6.3,
+   "Feedforward": 4.7,
+   "GNN": 4.9,
+   "agree": 1
+  },
+  {
+   "stat": "ast",
+   "player": "Stephon Castle",
+   "team": "SA",
+   "opp": "NO",
+   "time": "02:00",
+   "avg": 6.8,
+   "l5": 8.6,
+   "abs": "De'Aaron Fox, Keldon Johnson, Tobias Harris",
+   "Χρονοσειρά": 8.6,
+   "Feedforward": 7.3,
+   "GNN": 8.1,
+   "agree": 1
+  }
+ ]
+}
