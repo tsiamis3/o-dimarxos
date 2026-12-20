@@ -322,10 +322,12 @@ class Notes:
 
     def run(self, limit=None, show=False, dry=False):
         fs = FactSheet()
-        games = fs.games()[:limit] if limit else fs.games()
+        games = fs.games()
+        ev = lambda g: max((p["ev"] for p in g.get("picks", []) if p["ev"] > 0 and p["odds"] <= 4.5), default=-1)
+        if limit:                                           # δοκιμή: πρώτα οι αγώνες με picks
+            games = sorted(games, key=lambda g: -ev(g))[:limit] if self.llm_top else games[:limit]
         top = None
         if self.llm_top:                                    # οι αγώνες με τα καλύτερα picks (όπως στην αρχική)
-            ev = lambda g: max((p["ev"] for p in g.get("picks", []) if p["ev"] > 0 and p["odds"] <= 4.5), default=-1)
             top = {key(g) for g in sorted(games, key=lambda g: -ev(g))[:self.llm_top] if ev(g) > 0}
         out = {}
         for i, g in enumerate(games):
