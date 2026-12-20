@@ -68,7 +68,6 @@ class OLBG:
     pages = [
         "/betting-tips/Football/1",
         "/betting-tips/Football/UK/England_Premier_League/1",
-        "/betting-tips/Football/UK/England_Championship/1",
         "/betting-tips/Basketball/NBA/4",
         "/betting-tips/Basketball/4",
     ]
@@ -194,21 +193,19 @@ class Betarades:
     name = "betarades"
     base = "https://www.betarades.gr"
     pages = ["/prognostika-nba/", "/prognostika-basket/", "/prognostika-podosfairo/", "/prognostika-value-bets/"]
-    archive = ["/archive-prognostika/nba/", "/archive-prognostika/basket/", "/archive-prognostika/podosfairo/"]
+    archive = ["/archive-prognostika/nba/", "/archive-prognostika/basket/", "/archive-prognostika/podosfairo/",
+               "/archive-prognostika/value-bets/"]
     tz = ZoneInfo("Europe/Athens")
     SEP = re.compile(r"\s+(?:-|–|—|Vs\.?|vs\.?)\s+")
 
-    def __init__(self, pause=2.0, archive_pages=0):
-        self.pause, self.archive_pages = pause, archive_pages
+    def __init__(self, pause=2.0):
+        self.pause = pause
         self.session = requests.Session()
         self.session.headers.update({"User-Agent": UA, "Accept-Language": "el-GR,el;q=0.9,en;q=0.8"})
 
     def urls(self):
-        """Τρέχουσες σελίδες + η 1η σελίδα ιστορικού (εκεί κρίνονται τα tips)· με --archive N και οι σελίδες 2..N."""
-        out = [self.base + p for p in self.pages]
-        for a in self.archive:
-            out += [self.base + a] + [f"{self.base}{a}page/{n}/" for n in range(2, self.archive_pages + 1)]
-        return out
+        """Τρέχουσες σελίδες + το ιστορικό (μία σελίδα ανά κατηγορία, με τα πρόσφατα κριμένα tips)."""
+        return [self.base + p for p in self.pages + self.archive]
 
     def fetch(self):
         out = []
@@ -221,8 +218,6 @@ class Betarades:
             print(f"  {url}: HTTP {r.status_code}, {len(r.text):,} χαρακτήρες")
             if r.ok:
                 out.append((url, r.text))
-            elif r.status_code == 404 and "/page/" in url:
-                continue
             time.sleep(self.pause)
         return out
 
@@ -274,13 +269,20 @@ class Betarades:
                 t = " ".join(s_.split())
                 if t:
                     texts.append(t)
-                if len(texts) >= 6:
+                if len(texts) >= 10:
                     break
-            texts = [t for t in texts if t != tm.get_text(strip=True)]
-            if len(texts) < 3:
+            # χωρίζουμε την αντίστροφη μέτρηση («ΕΝΑΡΞΗ ΣΕ:», «02:15:33») και άλλες ετικέτες
+            texts = [t for t in texts if t != tm.get_text(strip=True) and not t.endswith(":")
+                     and not re.fullmatch(r"[\d:\s'΄hmsΩΛΔ.]+", t) and t.upper() not in ("ΩΡΕΣ", "ΛΕΠΤΑ", "ΔΕΥΤ", "LIVE")]
+            if len(texts) < 2:
                 continue
-            ev, sel = texts[0], texts[1]
-            odds = next((to_decimal(t.replace(",", ".")) for t in texts[2:] if re.fullmatch(r"\d+[.,]\d+", t)), None)
+            ev = texts[0]
+            # η επιλογή: μία γραμμή ή λίστα (<li>) για συνδυαστικά
+            lis = [" ".join(li.get_text(" ").split()) for li in art.find_all("li")]
+            sel = " & ".join(lis) if lis else texts[1]
+            # απόδοση: ο πρώτος δεκαδικός αριθμός του tip έξω από τα <strong> (ΣΚΟΡ / STAKE / ΑΠΟΤ)
+            odds = next((to_decimal(x.strip().replace(",", ".")) for x in art.find_all(string=re.compile(r"^\s*\d+[.,]\d+\s*$"))
+                         if x.find_parent("strong") is None and x.find_parent("time") is None), None)
             bk = None
             for img in art.find_all("img"):
                 alt = (img.get("alt") or "").strip()
@@ -381,7 +383,6 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--html", help="parse αποθηκευμένου HTML αντί για κατέβασμα (μόνο εκτύπωση)")
     ap.add_argument("--source", choices=list(SOURCES), help="μόνο αυτή η πηγή (και για το --html)")
-    ap.add_argument("--archive", type=int, default=0, help="Betarades: πόσες σελίδες ιστορικού (μία φορά για backfill)")
     a = ap.parse_args()
     if a.html:
         rows = SOURCES[a.source or "olbg"]().parse(Path(a.html).read_text(encoding="utf-8"))
@@ -391,15 +392,15 @@ def main():
     for name, cls in SOURCES.items():
         if a.source and name != a.source:
             continue
-        src = cls(archive_pages=a.archive) if name == "betarades" else cls()
+        src = cls()
         print(f"{name}:")
-        rows = []
-        for url, html in src.fetch():
+        rows, src_pages = [], src.fetch()
+        for url, html in src_pages:
             r = src.parse(html, url=url)
             print(f"  {url}: {len(r)} tips")
-            if not r:
-                print("  (0 tips: πιθανή αλλαγή στη δομή της σελίδας· αρχή του HTML)\n" + html[:1500])
             rows += r
+        if not rows and src_pages:
+            print("  (0 tips: πιθανή αλλαγή στη δομή της σελίδας· αρχή του HTML)\n" + src_pages[-1][1][:1500])
         if rows:
             store.append(name, rows)
         else:
