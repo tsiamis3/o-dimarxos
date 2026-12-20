@@ -11,8 +11,10 @@
     python scripts/build_dashboard.py
 """
 import json
+import re
 import math
 from datetime import date, datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
 from pathlib import Path
 
 import numpy as np
@@ -253,7 +255,8 @@ class BasketLeague:
         times = dict(zip(self.games.gameCode, self.games.time))
         out = []
         for x in e.sort_values("date").itertuples():
-            g = {"g": int(x.gameCode), "d": x.date, "tm": times.get(x.gameCode), "h": str(x.home), "a": str(x.away),
+            d, tm = to_athens(x.date, times.get(x.gameCode), self.code)
+            g = {"g": int(x.gameCode), "d": d, "tm": tm, "h": str(x.home), "a": str(x.away),
                  "p": r(x.p_home, 3), "line": r(x.line), "tot": r(x.total), "mp": r(x.mkt_p, 3),
                  "ms": r(x.mkt_spread), "mt": r(x.mkt_total), "picks": []}
             for k in ("ml", "spread", "total"):
@@ -392,7 +395,8 @@ class FootLeague:
                 picks.append({"k": "total", "side": "over", "odds": od["O"], "max": mx.get("O"), "ev": r(o25 * od["O"] - 1, 3), "rec": False})
             if o25 is not None and od.get("U"):
                 picks.append({"k": "total", "side": "under", "odds": od["U"], "max": mx.get("U"), "ev": r((1 - o25) * od["U"] - 1, 3), "rec": False})
-            out.append({"d": f.get("date"), "tm": f.get("time"), "h": f.get("home"), "a": f.get("away"),
+            d, tm = to_athens(f.get("date"), f.get("time"), "football")
+            out.append({"d": d, "tm": tm, "h": f.get("home"), "a": f.get("away"),
                         "pH": mdl.get("H"), "pD": mdl.get("D"), "pA": mdl.get("A"), "o25": o25, "btts": mdl.get("btts"),
                         "eh": mdl.get("eh"), "ea": mdl.get("ea"), "mH": mk.get("H"), "mD": mk.get("D"), "mA": mk.get("A"),
                         "mo25": mk.get("O"), "picks": picks})
@@ -416,6 +420,22 @@ class FootLeague:
                 "teams": {s["t"]: {"n": s["t"], "ab": s["t"][:3].upper()} for s in st},
                 "standings": st, "team_stats": self.team_stats(), "results": self.results(),
                 "upcoming": self.upcoming(), "trends": self.trends(), "facts": self.facts(), "record": self.record()}
+
+
+# Σε ποια ζώνη ώρας δίνει κάθε πηγή την ώρα έναρξης· στο σάιτ όλα σε ώρα Ελλάδας
+SRC_TZ = {"NBA": "America/New_York",            # ESPN, μετατρεπμένο σε ET από το nba_espn.py
+          "E": "Europe/Berlin", "U": "Europe/Berlin",   # EuroLeague API: ώρα Κεντρικής Ευρώπης (OLY 20:15 = 21:15 Ελλάδας)
+          "football": "Europe/London"}          # football-data.co.uk: ώρα Αγγλίας
+ATH = ZoneInfo("Europe/Athens")
+
+
+def to_athens(d, tm, src):
+    """(ημερομηνία, ώρα) της πηγής -> (ημερομηνία, ώρα) Ελλάδας. Χωρίς ώρα: όπως είναι."""
+    tz = SRC_TZ.get(src)
+    if not tz or not d or not isinstance(tm, str) or not re.match(r"^\d{1,2}:\d{2}", tm):
+        return d, tm if isinstance(tm, str) else None
+    t = datetime.strptime(f"{d} {tm[:5]}", "%Y-%m-%d %H:%M").replace(tzinfo=ZoneInfo(tz)).astimezone(ATH)
+    return t.strftime("%Y-%m-%d"), t.strftime("%H:%M")
 
 
 def main():

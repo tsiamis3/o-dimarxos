@@ -38,7 +38,7 @@ function gameCard(g, i) {
   }
   // στην αρχική μόνο οι επιλογές σε αγορές με θετικό ιστορικό (★)· οι υπόλοιπες με θετικό EV μόνο ως πλήθος
   const all = (g.picks || []).filter((p) => p.ev > 0).sort((a, b) => b.ev - a.ev), picks = all.filter((p) => proven(g.lg, p.k)), rest = all.length - picks.length;
-  return `<article class="card game click" data-gi="${i}" tabindex="0" title="Λεπτομέρειες αγώνα"><div class="hd"><span class="tag">${esc(lgName(g.lg))}</span><span>${esc(dayLabel(g.d))}${g.tm && g.lg !== "NBA" ? " · " + esc(g.tm) : ""}</span></div>
+  return `<article class="card game click" data-gi="${i}" tabindex="0" title="Λεπτομέρειες αγώνα"><div class="hd"><span class="tag">${esc(lgName(g.lg))}</span><span>${esc(dayLabel(g.d))}${g.tm ? " · " + esc(g.tm) : ""}</span></div>
     ${body}
     ${picks.length ? `<div class="picks">${picks.map((p) => pickBadge(g, p)).join("")}</div>` : ""}
     <div class="muted" style="font-size:11px">${picks.length ? "" : "Καμία ★ επιλογή."}${rest ? ` ${rest} ακόμα με θετικό EV σε αγορές χωρίς κερδοφόρο ιστορικό.` : ""}</div>
@@ -68,7 +68,7 @@ function pickCard({ g, p, star }) {
   // πρώτα τα tips της ίδιας αγοράς με το pick
   const tips = gameTips(g, HTIPS).slice().sort((a, b) => ((b.mk || "winner") === pmk) - ((a.mk || "winner") === pmk));
   return `<article class="card pick click" data-gk="${esc(g.lg + "|" + g.d + "|" + g.h + "|" + g.a)}" tabindex="0">
-    <div class="hd"><span class="tag">${esc(lgName(g.lg))}</span><span>${g.tm && g.lg !== "NBA" ? esc(g.tm) : esc(dayLabel(g.d))}</span>
+    <div class="hd"><span class="tag">${esc(lgName(g.lg))}</span><span>${esc(dayLabel(g.d))}${g.tm ? " · " + esc(g.tm) : ""}</span>
       ${star ? '<span class="badge good">★ με ιστορικό</span>' : '<span class="badge">χωρίς ιστορικό</span>'}</div>
     <div class="pm">${esc(g.hn)} – ${esc(g.an)}</div>
     <div class="psel"><b>${esc(PICK[p.k] || p.k)}: ${esc(pickLabel(g, p))}</b><span class="odds" title="Δεκαδική απόδοση: 1€ γίνεται ${f2(p.odds)}€ αν βγει">${f2(p.odds)}</span></div>
@@ -121,7 +121,7 @@ function renderPicks(el, day) {
   const nStar = P.filter((x) => x.star).length;
   el.innerHTML = `<section class="card phero">
       <h1>Picks της ημέρας</h1>
-      <p>${esc(dayLabel(day))} · ${games.length} αγώνες σε ${new Set(games.map((g) => g.lg)).size} λίγκες. Η καλύτερη επιλογή ανά αγώνα όπου η πιθανότητα του μοντέλου
+      <p>${esc(dayLabel(day))} · ώρες Ελλάδας · ${games.length} αγώνες σε ${new Set(games.map((g) => g.lg)).size} λίγκες. Η καλύτερη επιλογή ανά αγώνα όπου η πιθανότητα του μοντέλου
         ξεπερνάει την τιμή της αγοράς (θετικό EV). <b>★</b> = αγορά όπου το μοντέλο έχει βγάλει κέρδος στο παρελθόν.</p>
       ${P.length && !nStar ? `<p class="warn">Σήμερα καμία επιλογή δεν είναι σε αγορά με κερδοφόρο ιστορικό· οι παρακάτω είναι ενδεικτικές, όχι αποδεδειγμένες.</p>` : ""}
     </section>
