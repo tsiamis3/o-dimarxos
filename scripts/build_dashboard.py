@@ -382,15 +382,16 @@ class FootLeague:
             mdl = (f.get("models") or {}).get("nn") or {}
             mk = f.get("market") or {}
             od = f.get("odds") or {}
+            mx = f.get("max") or {}
             picks = []
             for k, lab in (("H", "1"), ("D", "Χ"), ("A", "2")):
                 if mdl.get(k) is not None and od.get(k):
-                    picks.append({"k": "1x2", "side": lab, "odds": od[k], "ev": r(mdl[k] * od[k] - 1, 3), "rec": False})
+                    picks.append({"k": "1x2", "side": lab, "odds": od[k], "max": mx.get(k), "ev": r(mdl[k] * od[k] - 1, 3), "rec": False})
             o25 = (mdl.get("o") or {}).get("2.5")
             if o25 is not None and od.get("O"):
-                picks.append({"k": "total", "side": "over", "odds": od["O"], "ev": r(o25 * od["O"] - 1, 3), "rec": False})
+                picks.append({"k": "total", "side": "over", "odds": od["O"], "max": mx.get("O"), "ev": r(o25 * od["O"] - 1, 3), "rec": False})
             if o25 is not None and od.get("U"):
-                picks.append({"k": "total", "side": "under", "odds": od["U"], "ev": r((1 - o25) * od["U"] - 1, 3), "rec": False})
+                picks.append({"k": "total", "side": "under", "odds": od["U"], "max": mx.get("U"), "ev": r((1 - o25) * od["U"] - 1, 3), "rec": False})
             out.append({"d": f.get("date"), "tm": f.get("time"), "h": f.get("home"), "a": f.get("away"),
                         "pH": mdl.get("H"), "pD": mdl.get("D"), "pA": mdl.get("A"), "o25": o25, "btts": mdl.get("btts"),
                         "eh": mdl.get("eh"), "ea": mdl.get("ea"), "mH": mk.get("H"), "mD": mk.get("D"), "mA": mk.get("A"),
@@ -454,6 +455,11 @@ def main():
             home["record"][div] = d["record"]
     home["leagues"] = leagues
     home["games"].sort(key=lambda g: (g["d"], g.get("tm") or "", g["lg"]))
+    try:                                   # tips (OLBG, Betarades) ταιριασμένα με κάθε αγώνα, και με ελληνικά ονόματα
+        from tips_match import TipMatcher
+        print(f"  tips ταιριασμένα: {TipMatcher(home['games']).attach()}")
+    except Exception as ex:
+        print(f"  tips: σφάλμα {ex!r}")
     dump(SITE_DATA / "home.json", home)
 
 

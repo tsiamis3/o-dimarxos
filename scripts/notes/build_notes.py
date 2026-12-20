@@ -162,20 +162,22 @@ class FactSheet:
         best = max((p for p in g.get("picks", []) if p["ev"] > 0 and p["odds"] <= 4.5), key=lambda p: p["ev"], default=None)
         if best:
             sel = {"1": hn, "Χ": "ισοπαλία", "2": an, "home": hn, "away": an, "over": "over", "under": "under"}.get(best["side"], best["side"])
-            mk = {"1x2": "νικητής", "ml": "νικητής", "spread": "χάντικαπ", "total": "σύνολο"}.get(best["k"], best["k"])
+            mk = {"1x2": "1Χ2:", "ml": "νίκη", "spread": "χάντικαπ", "total": ""}.get(best["k"], best["k"])
             line = (" 2.5 γκολ" if foot else f" {g['mt']} πόντων") if best["k"] == "total" else ""
-            L.append(f"Επιλογή μοντέλου με αξία: {mk} {sel}{line} σε απόδοση {best['odds']:.2f} "
+            L.append(f"Επιλογή μοντέλου με αξία: {(mk + ' ' + sel).strip()}{line} σε απόδοση {best['odds']:.2f} "
                      f"(η απόδοση είναι αυτή που δίνουν οι στοιχηματικές· το μοντέλο τη θεωρεί υψηλή).")
-            F["pick"] = f"{mk} {sel}{line} @{best['odds']:.2f}"
-        # tipsters
-        for t in self.tips:
-            if self.TIP_LG.get(t.get("league")) == g["lg"] and same_team(t.get("home"), hn) and same_team(t.get("away"), an):
-                if t.get("source") == "olbg" and t.get("total_tips"):
-                    wt, tt = int(t["win_tips"]), int(t["total_tips"])
-                    L.append(f"Tipsters (OLBG): {wt} από {tt} επιλέγουν {sel_gr(t['selection'])}.")
-                    F["tips"] = f"{wt} από {tt} tipsters του OLBG επιλέγουν {sel_gr(t['selection'])}"
-                elif t.get("source") == "betarades":
-                    L.append(f"Tipster (Betarades): {t['selection']}" + (f" σε απόδοση {t['odds']:.2f}." if t.get("odds") else "."))
+            F["pick"] = f"{(mk + ' ' + sel).strip()}{line} σε απόδοση {best['odds']:.2f}"
+        # tipsters (ταιριασμένα στο build_dashboard, και με τα ελληνικά ονόματα του Betarades)
+        bt = []
+        for t in g.get("tips") or []:
+            if t["src"] == "olbg":
+                L.append(f"Tipsters (OLBG): {t['n']} από {t['N']} επιλέγουν {sel_gr(t['sel'])} για τον νικητή.")
+                F["tips"] = f"{t['n']} από {t['N']} tipsters του OLBG επιλέγουν {sel_gr(t['sel'])}"
+            else:
+                bt.append(t)
+                L.append(f"Tip του Betarades: «{t['sel']}»" + (f" σε απόδοση {t['odds']:.2f}" if t.get("odds") else "") + ".")
+        if bt:
+            F["bet"] = bt[0]["sel"] + (f" ({bt[0]['odds']:.2f})" if bt[0].get("odds") else "")
         F["hash"] = hashlib.sha1("\n".join(L).encode()).hexdigest()[:12]
         return F
 
@@ -198,6 +200,8 @@ class TemplateWriter:
             out.append(f"Απουσίες {nm}: {', '.join(pl)}.")
         if F.get("tips"):
             out.append(f"Στους tipsters, {F['tips']}.")
+        if F.get("bet"):
+            out.append(f"Το Betarades προτείνει «{F['bet']}».")
         if F.get("pick"):
             out.append(f"Η επιλογή με αξία κατά το μοντέλο: {F['pick']}.")
         return " ".join(out)

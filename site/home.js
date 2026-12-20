@@ -18,7 +18,7 @@ function pickBadge(g, p) {
 }
 
 function gameCard(g, i) {
-  const L = LEAGUES[g.lg] || {}, tips = tipsFor(HTIPS, g.lg, g.hn, g.an);
+  const L = LEAGUES[g.lg] || {}, tips = gameTips(g, HTIPS);
   let body;
   if (L.s === "football") {
     const fav = Math.max(g.pH || 0, g.pD || 0, g.pA || 0);
@@ -42,7 +42,7 @@ function gameCard(g, i) {
     ${body}
     ${picks.length ? `<div class="picks">${picks.map((p) => pickBadge(g, p)).join("")}</div>` : ""}
     <div class="muted" style="font-size:11px">${picks.length ? "" : "Καμία ★ επιλογή."}${rest ? ` ${rest} ακόμα με θετικό EV σε αγορές χωρίς κερδοφόρο ιστορικό.` : ""}</div>
-    ${tips.length ? `<div class="tipsline">${tips.map(tipText).join("<br>")}</div>` : ""}<div class="more">Λεπτομέρειες ›</div></article>`;
+    ${tips.length ? `<div class="tipsline">${tips.slice(0, 3).map((t) => tipAny(t)).join("<br>")}${tips.length > 3 ? `<br><span class="muted">+${tips.length - 3} ακόμα tips</span>` : ""}</div>` : ""}<div class="more">Λεπτομέρειες ›</div></article>`;
 }
 
 // ----------------------------------------------------------------------------- picks της ημέρας
@@ -64,15 +64,18 @@ function pickLabel(g, p) {
 }
 function pickCard({ g, p, star }) {
   const pm = (1 + p.ev) / p.odds;                       // πιθανότητα του μοντέλου για την επιλογή
-  const tips = tipsFor(HTIPS, g.lg, g.hn, g.an);
+  const pmk = p.k === "1x2" || p.k === "ml" ? "winner" : "other";
+  // πρώτα τα tips της ίδιας αγοράς με το pick
+  const tips = gameTips(g, HTIPS).slice().sort((a, b) => ((b.mk || "winner") === pmk) - ((a.mk || "winner") === pmk));
   return `<article class="card pick click" data-gk="${esc(g.lg + "|" + g.d + "|" + g.h + "|" + g.a)}" tabindex="0">
     <div class="hd"><span class="tag">${esc(lgName(g.lg))}</span><span>${g.tm && g.lg !== "NBA" ? esc(g.tm) : esc(dayLabel(g.d))}</span>
       ${star ? '<span class="badge good">★ με ιστορικό</span>' : '<span class="badge">χωρίς ιστορικό</span>'}</div>
     <div class="pm">${esc(g.hn)} – ${esc(g.an)}</div>
-    <div class="psel"><b>${esc(PICK[p.k] || p.k)}: ${esc(pickLabel(g, p))}</b><span class="odds">@${f2(p.odds)}</span></div>
-    <div class="plab"><span>Μοντέλο <b>${pc(pm)}</b></span><span>Τιμή αγοράς ${pc(1 / p.odds)}</span><span>EV <b class="good">${sg(100 * p.ev, 1)}%</b></span></div>
+    <div class="psel"><b>${esc(PICK[p.k] || p.k)}: ${esc(pickLabel(g, p))}</b><span class="odds" title="Δεκαδική απόδοση: 1€ γίνεται ${f2(p.odds)}€ αν βγει">${f2(p.odds)}</span></div>
+    <div class="plab"><span>Απόδοση ${f2(p.odds)}${isNum(p.max) ? ` · καλύτερη ${f2(p.max)}` : ""} <span class="muted">(μέση στοιχηματικών)</span></span></div>
+    <div class="plab"><span>Μοντέλο <b>${pc(pm)}</b></span><span>Η απόδοση «λέει» ${pc(1 / p.odds)}</span><span>EV <b class="good">${sg(100 * p.ev, 1)}%</b></span></div>
     ${NOTES[gkey(g)] ? `<p class="note clamp">${esc(NOTES[gkey(g)].t)}</p>` : ""}
-    ${tips.length ? `<div class="tipsline">${tips.slice(0, 2).map(tipText).join("<br>")}</div>` : ""}
+    ${tips.length ? `<div class="tipsline">${tips.slice(0, 2).map((t) => tipAny(t, pmk)).join("<br>")}</div>` : ""}
   </article>`;
 }
 
@@ -156,8 +159,8 @@ document.addEventListener("keydown", (e) => {
   if (c || k) { e.preventDefault(); c ? openGame(+c.dataset.gi) : openKey(k.dataset.gk); }
 });
 const gkey = (g) => [g.lg, g.d, g.h, g.a].join("|");
-function openKey(key) { const g = HOME.games.find((x) => gkey(x) === key); if (g) POP.open(g, tipsFor(HTIPS, g.lg, g.hn, g.an), NOTES[key]); }
-function openGame(i) { const g = SHOWN[i]; if (g) POP.open(g, tipsFor(HTIPS, g.lg, g.hn, g.an), NOTES[gkey(g)]); }
+function openKey(key) { const g = HOME.games.find((x) => gkey(x) === key); if (g) POP.open(g, gameTips(g, HTIPS), NOTES[key]); }
+function openGame(i) { const g = SHOWN[i]; if (g) POP.open(g, gameTips(g, HTIPS), NOTES[gkey(g)]); }
 $("#theme").addEventListener("click", themeToggle);
 Promise.all([getJSON("data/home.json?v=__BUILD__").catch(() => null), loadTips(), getJSON("notes.json?v=__BUILD__").catch(() => null)])
   .then(([h, t, n]) => { HOME = h; HTIPS = t || { items: [] }; NOTES = n?.notes || {}; render(); });

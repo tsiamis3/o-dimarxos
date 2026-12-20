@@ -72,6 +72,14 @@ function sameTeam(a, b) {
 function tipsFor(tips, lg, home, away) {
   return (tips.items || []).filter((t) => tipLeague(t) === lg && sameTeam(t.home, home) && sameTeam(t.away, away));
 }
+// tips ταιριασμένα στο build (home.json: g.tips), συμπαγής μορφή. forPick: ετικέτα όταν το tip είναι για άλλη αγορά
+function tipLine(t, forPick) {
+  if (t.src === "olbg") return `<b>${esc(t.sel === "Draw" ? "Ισοπαλία" : t.sel)}</b> ${t.n}/${t.N} tipsters (${Math.round(100 * t.n / t.N)}%) <span class="muted">· OLBG${forPick && forPick !== "winner" ? " · για τον νικητή" : ""}</span>`;
+  const res = isNum(t.pl) ? ` <span class="${t.pl > 0 ? "good" : t.pl < 0 ? "bad" : ""}">${t.pl > 0 ? "✓" : "✗"}</span>` : "";
+  return `<b>${esc(t.sel)}</b>${isNum(t.odds) ? " @" + f2(t.odds) : ""}${res} <span class="muted">· Betarades${t.bk ? " (" + esc(t.bk) + ")" : ""}</span>`;
+}
+function gameTips(g, tips) { return g.tips ? g.tips : tipsFor(tips, g.lg, g.hn, g.an); }
+const tipAny = (t, forPick) => (t.src ? tipLine(t, forPick) : tipText(t));
 function tipText(t) {
   if (t.source === "olbg") return `<b>${esc(t.selection)}</b> ${t.win_tips}/${t.total_tips} tipsters (${t.pct}%)${isNum(t.odds) ? " @" + f2(t.odds) : ""} <span class="muted">· OLBG</span>`;
   const res = isNum(t.profit) ? ` <span class="${t.profit > 0 ? "good" : t.profit < 0 ? "bad" : ""}">${sg(t.profit, 0)}</span>` : "";

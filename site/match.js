@@ -41,7 +41,7 @@ class MatchPopup {
       ${D ? sec("Τελευταίοι αγώνες", this.form(g, D)) : ""}
       ${D ? sec("Μεταξύ τους φέτος", this.h2h(g, D)) : ""}
       ${D && !foot ? sec("Κορυφαίοι παίκτες", this.players(g, D)) : ""}
-      ${sec("Tipsters", tips.length ? `<div class="tipsline">${tips.map(tipText).join("<br>")}</div>` : "")}
+      ${sec("Tipsters", tips.length ? `<div class="tipsline">${tips.map((t) => tipAny(t)).join("<br>")}</div><div class="muted small">OLBG: πόσοι tipsters διάλεξαν τη δημοφιλέστερη επιλογή (σχεδόν πάντα για τον νικητή). Betarades: συγκεκριμένα tips με απόδοση· ✓/✗ = αποτέλεσμα.</div>` : "")}
       ${D ? "" : `<div class="muted">Δεν βρέθηκαν στατιστικά για αυτή τη λίγκα.</div>`}`;
   }
 
