@@ -212,12 +212,16 @@ class LlmWriter:
               "ακριβώς όπως είναι στο δελτίο, με λατινικούς χαρακτήρες αν είναι έτσι. Ξεκίνα με το πιο ενδιαφέρον στοιχείο "
               "(φόρμα, απουσία, διαφωνία μοντέλου και αγοράς). Μην γράφεις τίτλο, λίστες ή συμβουλές στοιχήματος.")
 
-    def __init__(self):
-        from huggingface_hub import hf_hub_download
+    def __init__(self, model=None):
+        """model: "repo" ή "repo:αρχείο.gguf". Χωρίς αρχείο: το πρώτο *Q4_K_M.gguf του repo."""
+        from huggingface_hub import HfApi, hf_hub_download
         from llama_cpp import Llama
-        path = hf_hub_download(MODEL_REPO, MODEL_FILE)
+        repo, _, fn = (model or f"{MODEL_REPO}:{MODEL_FILE}").partition(":")
+        if not fn:
+            fn = sorted(f for f in HfApi().list_repo_files(repo) if f.lower().endswith("q4_k_m.gguf"))[0]
+        path = hf_hub_download(repo, fn)
         self.llm = Llama(model_path=path, n_ctx=2048, n_threads=4, verbose=False)
-        self.name = MODEL_FILE
+        self.name = fn
 
     def write(self, F, temperature=0.3):
         msg = [{"role": "system", "content": self.SYSTEM},
@@ -261,12 +265,12 @@ class Validator:
 
 # ---------------------------------------------------------------------------- 4. όλη η διαδικασία
 class Notes:
-    def __init__(self, use_llm=True, budget_min=45):
+    def __init__(self, use_llm=True, budget_min=45, model=None):
         self.cache = json.loads(CACHE.read_text()) if CACHE.exists() else {}
         self.tpl, self.llm = TemplateWriter(), None
         if use_llm:
             try:
-                self.llm = LlmWriter()
+                self.llm = LlmWriter(model)
             except Exception as e:                         # χωρίς llama_cpp / μοντέλο: μόνο πρότυπα
                 print(f"LLM μη διαθέσιμο ({type(e).__name__}: {e}) -> πρότυπα", flush=True)
         self.deadline = time.time() + 60 * budget_min
@@ -296,7 +300,7 @@ class Notes:
         self.cache[k] = {"hash": F["hash"], "t": text, "src": src}
         return self.cache[k]
 
-    def run(self, limit=None, show=False):
+    def run(self, limit=None, show=False, dry=False):
         fs = FactSheet()
         games = fs.games()[:limit] if limit else fs.games()
         out = {}
@@ -311,6 +315,9 @@ class Notes:
                 print(f"  ΤΕΛΙΚΟ ({n['src']}): {n['t']}\n", flush=True)
             elif i % 10 == 0:
                 print(f"{i + 1}/{len(games)} {self.stats}", flush=True)
+        if dry:                                             # δοκιμή: δεν γράφει τίποτα
+            print(f"δοκιμή: {len(out)} αγώνες {self.stats}", flush=True)
+            return
         if not limit:                                       # κρατάμε μόνο τους τρέχοντες αγώνες
             self.cache = {k: v for k, v in self.cache.items() if k in out}
         CACHE.parent.mkdir(parents=True, exist_ok=True)
@@ -326,5 +333,7 @@ if __name__ == "__main__":
     ap.add_argument("--limit", type=int)
     ap.add_argument("--show", action="store_true")
     ap.add_argument("--budget", type=int, default=45, help="λεπτά για το LLM· μετά μόνο πρότυπα")
+    ap.add_argument("--model", help='HF repo ή "repo:αρχείο.gguf" (προεπιλογή Qwen2.5-3B-Instruct)')
+    ap.add_argument("--dry", action="store_true", help="δοκιμή χωρίς εγγραφή αρχείων")
     a = ap.parse_args()
-    Notes(use_llm=not a.template, budget_min=a.budget).run(a.limit, a.show)
+    Notes(use_llm=not a.template, budget_min=a.budget, model=a.model).run(a.limit, a.show, a.dry)

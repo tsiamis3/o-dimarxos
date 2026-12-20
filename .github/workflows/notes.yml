@@ -9,7 +9,10 @@ on:
   workflow_dispatch:
     inputs:
       limit:
-        description: "Μόνο οι πρώτοι N αγώνες (δοκιμή)· κενό = όλοι"
+        description: "Δοκιμή: μόνο οι πρώτοι N αγώνες, χωρίς εγγραφή· κενό = κανονικό run"
+        required: false
+      model:
+        description: 'HF repo ή "repo:αρχείο.gguf"· κενό = προεπιλογή'
         required: false
 
 permissions:
@@ -40,12 +43,13 @@ jobs:
         uses: actions/cache@v4
         with:
           path: ~/.cache/huggingface
-          key: hf-qwen2.5-3b-instruct-q4km
+          key: hf-${{ inputs.model || 'default' }}
       - name: Site data (home + dashboard)
         run: python scripts/build_dashboard.py
       - name: Notes
-        run: python scripts/notes/build_notes.py --budget 55 ${{ inputs.limit && format('--limit {0} --show', inputs.limit) || '' }}
+        run: python scripts/notes/build_notes.py --budget 55 ${{ inputs.limit && format('--limit {0} --show --dry', inputs.limit) || '' }} ${{ inputs.model && format('--model {0}', inputs.model) || '' }}
       - name: Commit + deploy
+        if: ${{ !inputs.limit }}
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
