@@ -47,7 +47,8 @@ jobs:
       - name: Site data (home + dashboard)
         run: python scripts/build_dashboard.py
       - name: Notes
-        run: python scripts/notes/build_notes.py --budget 55 ${{ inputs.limit && format('--limit {0} --show --dry', inputs.limit) || '' }} ${{ inputs.model && format('--model {0}', inputs.model) || '' }}
+        # μέχρι να διαλέξουμε μοντέλο με καλά ελληνικά: χωρίς input model, μόνο πρότυπα
+        run: python scripts/notes/build_notes.py --budget 55 ${{ !inputs.model && '--template' || '' }} ${{ inputs.limit && format('--limit {0} --show --dry', inputs.limit) || '' }} ${{ inputs.model && format('--model {0}', inputs.model) || '' }}
       - name: Commit + deploy
         if: ${{ !inputs.limit }}
         env:
