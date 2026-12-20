@@ -1,0 +1,56 @@
+name: Odds snapshots (every 3 hours)
+
+# Στιγμιότυπα αποδόσεων για κίνηση γραμμής (CLV) και line shopping.
+#   ESPN / DraftKings (δωρεάν): άνοιγμα + τρέχουσα, NBA + 6 ποδοσφαιρικά, σε κάθε run
+#   The Odds API (πολλές στοιχηματικές): μόνο αν υπάρχει το secret ODDS_API_KEY, 2 φορές τη μέρα (09 και 15 UTC)
+on:
+  schedule:
+    - cron: "23 */3 * * *"
+  workflow_dispatch:
+    inputs:
+      backfill:
+        description: "ESPN: όλη η τρέχουσα σεζόν (μία φορά)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: odds
+  cancel-in-progress: false
+
+jobs:
+  odds:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: pip install pandas requests
+      - name: ESPN lines (open + current)
+        continue-on-error: true
+        run: python scripts/odds/espn_lines.py ${{ inputs.backfill && '--backfill' || '' }}
+      - name: The Odds API (optional, twice a day)
+        continue-on-error: true
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+          ODDS_API_BUDGET: "7"
+        run: |
+          H=$(date -u +%H)
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ "$H" = "09" ] || [ "$H" = "15" ]; then
+            python scripts/odds/oddsapi_lines.py
+          else
+            echo "εκτός ωραρίου ($H UTC) -> παράλειψη"
+          fi
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/odds
+          git diff --cached --quiet && exit 0
+          git commit -m "Odds snapshot $(date -u +'%Y-%m-%d %H:%M')"
+          for i in 1 2 3; do git pull --rebase -X theirs origin main && git push && break; sleep 10; done
