@@ -106,7 +106,7 @@ class EspnLines:
                    home_ab=g(h, "team", "abbreviation"), away_ab=g(a, "team", "abbreviation"))
         if row["state"] == "post":
             row["hs"], row["as_"] = h.get("score"), a.get("score")
-        odds = comp.get("odds") or []
+        odds = [o for o in (comp.get("odds") or []) if isinstance(o, dict)]
         if not odds:
             return row
         o = odds[0]
@@ -152,16 +152,22 @@ class EspnLines:
     def run(self, leagues, backfill=False):
         OUT.mkdir(parents=True, exist_ok=True)
         for code in leagues:
-            sport, lg, _, _ = LEAGUES[code]
-            rows, seen = [], set()
-            for d in self.dates(code, backfill):
-                j = self.get(sport, lg, d)
-                for ev in (j or {}).get("events", []):
-                    if ev.get("id") in seen:
-                        continue
-                    seen.add(ev.get("id"))
-                    rows.append(self.parse(code, ev))
-            self.save(code, rows)
+            try:
+                self.run_league(code, backfill)
+            except Exception as e:
+                print(f"  {code}: σφάλμα {e!r}")
+
+    def run_league(self, code, backfill):
+        sport, lg, _, _ = LEAGUES[code]
+        rows, seen = [], set()
+        for d in self.dates(code, backfill):
+            j = self.get(sport, lg, d)
+            for ev in (j or {}).get("events", []):
+                if ev.get("id") in seen:
+                    continue
+                seen.add(ev.get("id"))
+                rows.append(self.parse(code, ev))
+        self.save(code, rows)
 
     def save(self, code, rows):
         path = OUT / f"espn_{code}.csv.gz"
