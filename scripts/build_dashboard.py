@@ -240,7 +240,7 @@ class BasketLeague:
         return out, tops
 
     # ------------------------------------------------------------------ αγώνες
-    def results(self, n=60):
+    def results(self, n=500):  # όλη η σεζόν: χρειάζεται για φόρμα και αλληλοεπιδράσεις στο pop up αγώνα
         p = self.games[self.games["played"]].sort_values(["date", "time"]).tail(n)
         return [{"d": x.date, "h": x.homecode, "a": x.awaycode, "hs": int(x.homescore), "as": int(x.awayscore),
                  "rd": None if pd.isna(x.Round) else r(x.Round, 0)} for x in p.itertuples()][::-1]
@@ -370,7 +370,7 @@ class FootLeague:
                                 close=("ftr", lambda s: (s == "D").mean()))
         return [{"wk": k, "n": int(v.n), "tot": r(v.tot, 2), "hw": r(v.hw, 3), "close": r(v.close, 3)} for k, v in w.iterrows()]
 
-    def results(self, n=60):
+    def results(self, n=500):  # όλη η σεζόν: χρειάζεται για φόρμα και αλληλοεπιδράσεις στο pop up αγώνα
         return [{"d": x.date, "h": x.home, "a": x.away, "hs": int(x.fthg), "as": int(x.ftag)}
                 for x in self.m.tail(n).itertuples()][::-1]
 
