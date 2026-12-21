@@ -530,3 +530,9 @@ gameCode,Round,date,time,homecode,hometeam,awaycode,awayteam,homescore,awayscore
 401910256,11,2027-01-03,19:00,HOU,Houston Rockets,CLE,Cleveland Cavaliers,,,False
 401910257,11,2027-01-03,19:00,MIN,Minnesota Timberwolves,SA,San Antonio Spurs,,,False
 401910258,11,2027-01-03,20:00,OKC,Oklahoma City Thunder,SAC,Sacramento Kings,,,False
+401910259,11,2027-01-04,19:00,IND,Indiana Pacers,CHI,Chicago Bulls,,,False
+401910260,11,2027-01-04,19:00,PHI,Philadelphia 76ers,ATL,Atlanta Hawks,,,False
+401910261,11,2027-01-04,20:00,NO,New Orleans Pelicans,DAL,Dallas Mavericks,,,False
+401910262,11,2027-01-04,21:00,PHX,Phoenix Suns,BOS,Boston Celtics,,,False
+401910263,11,2027-01-04,21:00,UTAH,Utah Jazz,BKN,Brooklyn Nets,,,False
+401910264,11,2027-01-04,22:00,POR,Portland Trail Blazers,NY,New York Knicks,,,False
