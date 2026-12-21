@@ -1,9 +1,9 @@
 {
- "made": "21/12 02:36",
+ "made": "21/12 03:06",
  "version": 2,
  "mae": {
   "Μέσος όρος σεζόν": [
-   4.903,
+   4.904,
    1.968,
    1.447
   ],
@@ -13,20 +13,20 @@
    1.439
   ],
   "Feedforward": [
-   4.788,
+   4.786,
    1.93,
-   1.427
+   1.428
   ],
   "GNN": [
    4.958,
-   1.954,
-   1.418
+   1.956,
+   1.419
   ]
  },
  "diff": {
   "Χρονοσειρά": [
    [
-    -0.064,
+    -0.065,
     0.012
    ],
    [
@@ -34,13 +34,13 @@
     0.003
    ],
    [
-    -0.008,
+    -0.009,
     0.003
    ]
   ],
   "Feedforward": [
    [
-    -0.115,
+    -0.118,
     0.016
    ],
    [
@@ -48,8 +48,8 @@
     0.006
    ],
    [
-    -0.021,
-    0.005
+    -0.019,
+    0.004
    ]
   ],
   "GNN": [
@@ -58,11 +58,11 @@
     0.022
    ],
    [
-    -0.014,
+    -0.012,
     0.007
    ],
    [
-    -0.03,
+    -0.028,
     0.005
    ]
   ]
@@ -80,10 +80,10 @@
    "l5": 17.8,
    "abs": "Jalen Brunson, Landry Shamet, Miles McBride",
    "Χρονοσειρά": 14.0,
-   "Feedforward": 14.6,
-   "GNN": 16.6,
+   "Feedforward": 14.3,
+   "GNN": 16.4,
    "agree": 3,
-   "md": 1.56
+   "md": 1.51
   },
   {
    "stat": "pts",
@@ -96,10 +96,10 @@
    "l5": 13.6,
    "abs": "Jaime Jaquez Jr., Myles Turner, Nate Ament, Tyler Herro",
    "Χρονοσειρά": 14.5,
-   "Feedforward": 15.2,
-   "GNN": 14.1,
+   "Feedforward": 14.9,
+   "GNN": 14.5,
    "agree": 3,
-   "md": 1.4
+   "md": 1.44
   },
   {
    "stat": "pts",
@@ -112,26 +112,10 @@
    "l5": 25.0,
    "abs": "Franz Wagner, Goga Bitadze",
    "Χρονοσειρά": 14.7,
-   "Feedforward": 16.4,
-   "GNN": 20.2,
+   "Feedforward": 15.5,
+   "GNN": 20.4,
    "agree": 2,
-   "md": 1.69
-  },
-  {
-   "stat": "pts",
-   "player": "Ryan Rollins",
-   "team": "MIL",
-   "opp": "SA",
-   "time": "03:00",
-   "d": "2026-12-22",
-   "avg": 11.9,
-   "l5": 13.6,
-   "abs": "Jaime Jaquez Jr., Myles Turner, Nate Ament, Tyler Herro",
-   "Χρονοσειρά": 14.4,
-   "Feedforward": 15.8,
-   "GNN": 15.9,
-   "agree": 2,
-   "md": 1.37
+   "md": 1.59
   },
   {
    "stat": "pts",
@@ -144,10 +128,26 @@
    "l5": 18.6,
    "abs": "Cameron Boozer, Ty Jerome",
    "Χρονοσειρά": 16.1,
-   "Feedforward": 17.1,
-   "GNN": 18.2,
+   "Feedforward": 17.0,
+   "GNN": 18.3,
    "agree": 2,
-   "md": 1.34
+   "md": 1.33
+  },
+  {
+   "stat": "pts",
+   "player": "Ryan Rollins",
+   "team": "MIL",
+   "opp": "SA",
+   "time": "03:00",
+   "d": "2026-12-22",
+   "avg": 11.9,
+   "l5": 13.6,
+   "abs": "Jaime Jaquez Jr., Myles Turner, Nate Ament, Tyler Herro",
+   "Χρονοσειρά": 14.3,
+   "Feedforward": 15.5,
+   "GNN": 15.5,
+   "agree": 2,
+   "md": 1.28
   },
   {
    "stat": "pts",
@@ -160,42 +160,10 @@
    "l5": 18.8,
    "abs": "Anthony Edwards, Joan Beringer, Terrence Shannon Jr.",
    "Χρονοσειρά": 15.0,
-   "Feedforward": 17.1,
-   "GNN": 15.6,
+   "Feedforward": 17.0,
+   "GNN": 15.7,
    "agree": 2,
    "md": 1.26
-  },
-  {
-   "stat": "pts",
-   "player": "Josh Hart",
-   "team": "NY",
-   "opp": "CLE",
-   "time": "02:00",
-   "d": "2026-12-22",
-   "avg": 8.0,
-   "l5": 8.0,
-   "abs": "Jalen Brunson, Landry Shamet, Miles McBride",
-   "Χρονοσειρά": 9.4,
-   "Feedforward": 11.0,
-   "GNN": 12.7,
-   "agree": 2,
-   "md": 1.2
-  },
-  {
-   "stat": "pts",
-   "player": "Ryan Rollins",
-   "team": "MIL",
-   "opp": "SA",
-   "time": "03:00",
-   "d": "2026-12-22",
-   "avg": 11.9,
-   "l5": 13.6,
-   "abs": "Jaime Jaquez Jr., Myles Turner, Nate Ament, Tyler Herro",
-   "Χρονοσειρά": 14.4,
-   "Feedforward": 14.5,
-   "GNN": 15.9,
-   "agree": 2,
-   "md": 1.2
   },
   {
    "stat": "pts",
@@ -208,10 +176,26 @@
    "l5": 13.6,
    "abs": "Jaime Jaquez Jr., Myles Turner, Nate Ament, Tyler Herro",
    "Χρονοσειρά": 14.5,
-   "Feedforward": 13.4,
-   "GNN": 14.1,
+   "Feedforward": 13.1,
+   "GNN": 14.5,
    "agree": 2,
-   "md": 1.17
+   "md": 1.19
+  },
+  {
+   "stat": "pts",
+   "player": "Josh Hart",
+   "team": "NY",
+   "opp": "CLE",
+   "time": "02:00",
+   "d": "2026-12-22",
+   "avg": 8.0,
+   "l5": 8.0,
+   "abs": "Jalen Brunson, Landry Shamet, Miles McBride",
+   "Χρονοσειρά": 9.4,
+   "Feedforward": 10.6,
+   "GNN": 12.8,
+   "agree": 2,
+   "md": 1.15
   },
   {
    "stat": "pts",
@@ -224,26 +208,26 @@
    "l5": 16.4,
    "abs": "Jaime Jaquez Jr., Myles Turner, Nate Ament, Tyler Herro",
    "Χρονοσειρά": 14.9,
-   "Feedforward": 15.9,
-   "GNN": 14.1,
+   "Feedforward": 15.6,
+   "GNN": 14.3,
    "agree": 2,
    "md": 1.04
   },
   {
    "stat": "pts",
-   "player": "Cedric Coward",
-   "team": "MEM",
-   "opp": "NO",
+   "player": "Ryan Rollins",
+   "team": "MIL",
+   "opp": "SA",
    "time": "03:00",
    "d": "2026-12-22",
-   "avg": 17.7,
-   "l5": 27.6,
-   "abs": "Cameron Boozer, Ty Jerome",
-   "Χρονοσειρά": 19.5,
-   "Feedforward": 20.2,
-   "GNN": 21.3,
+   "avg": 11.9,
+   "l5": 13.6,
+   "abs": "Jaime Jaquez Jr., Myles Turner, Nate Ament, Tyler Herro",
+   "Χρονοσειρά": 14.3,
+   "Feedforward": 14.2,
+   "GNN": 15.5,
    "agree": 1,
-   "md": 1.05
+   "md": 1.1
   },
   {
    "stat": "pts",
@@ -257,9 +241,9 @@
    "abs": "Anthony Edwards, Joan Beringer, Terrence Shannon Jr.",
    "Χρονοσειρά": 20.8,
    "Feedforward": 22.0,
-   "GNN": 20.2,
+   "GNN": 20.7,
    "agree": 1,
-   "md": 0.99
+   "md": 1.05
   },
   {
    "stat": "reb",
@@ -273,25 +257,25 @@
    "abs": "Jaime Jaquez Jr., Myles Turner, Nate Ament, Tyler Herro",
    "Χρονοσειρά": 8.7,
    "Feedforward": 9.2,
-   "GNN": 8.7,
+   "GNN": 8.8,
    "agree": 1,
-   "md": 0.95
+   "md": 0.98
   },
   {
-   "stat": "reb",
-   "player": "Kris Murray",
+   "stat": "pts",
+   "player": "Cedric Coward",
    "team": "MEM",
    "opp": "NO",
    "time": "03:00",
    "d": "2026-12-22",
-   "avg": 3.1,
-   "l5": 5.6,
+   "avg": 17.7,
+   "l5": 27.6,
    "abs": "Cameron Boozer, Ty Jerome",
-   "Χρονοσειρά": 4.0,
-   "Feedforward": 4.7,
-   "GNN": 3.8,
+   "Χρονοσειρά": 19.5,
+   "Feedforward": 19.7,
+   "GNN": 21.2,
    "agree": 1,
-   "md": 0.89
+   "md": 0.98
   },
   {
    "stat": "ast",
@@ -305,25 +289,25 @@
    "abs": "Jalen Brunson, Landry Shamet, Miles McBride",
    "Χρονοσειρά": 3.6,
    "Feedforward": 3.9,
-   "GNN": 4.2,
+   "GNN": 4.3,
    "agree": 1,
-   "md": 0.88
+   "md": 0.92
   },
   {
-   "stat": "pts",
-   "player": "Brayden Burries",
-   "team": "MIL",
-   "opp": "SA",
+   "stat": "reb",
+   "player": "Kris Murray",
+   "team": "MEM",
+   "opp": "NO",
    "time": "03:00",
    "d": "2026-12-22",
-   "avg": 12.3,
-   "l5": 16.4,
-   "abs": "Jaime Jaquez Jr., Myles Turner, Nate Ament, Tyler Herro",
-   "Χρονοσειρά": 14.9,
-   "Feedforward": 14.4,
-   "GNN": 14.1,
+   "avg": 3.1,
+   "l5": 5.6,
+   "abs": "Cameron Boozer, Ty Jerome",
+   "Χρονοσειρά": 4.0,
+   "Feedforward": 4.7,
+   "GNN": 3.9,
    "agree": 1,
-   "md": 0.84
+   "md": 0.9
   },
   {
    "stat": "ast",
@@ -337,9 +321,41 @@
    "abs": "Anthony Edwards, Joan Beringer, Terrence Shannon Jr.",
    "Χρονοσειρά": 7.4,
    "Feedforward": 7.7,
-   "GNN": 7.0,
+   "GNN": 7.1,
    "agree": 1,
-   "md": 0.82
+   "md": 0.84
+  },
+  {
+   "stat": "pts",
+   "player": "Brayden Burries",
+   "team": "MIL",
+   "opp": "SA",
+   "time": "03:00",
+   "d": "2026-12-22",
+   "avg": 12.3,
+   "l5": 16.4,
+   "abs": "Jaime Jaquez Jr., Myles Turner, Nate Ament, Tyler Herro",
+   "Χρονοσειρά": 14.9,
+   "Feedforward": 14.2,
+   "GNN": 14.3,
+   "agree": 1,
+   "md": 0.84
+  },
+  {
+   "stat": "ast",
+   "player": "Stephon Castle",
+   "team": "SA",
+   "opp": "MIL",
+   "time": "03:00",
+   "d": "2026-12-22",
+   "avg": 6.8,
+   "l5": 8.6,
+   "abs": "De'Aaron Fox, Keldon Johnson, Tobias Harris",
+   "Χρονοσειρά": 7.5,
+   "Feedforward": 8.0,
+   "GNN": 7.6,
+   "agree": 1,
+   "md": 0.77
   },
   {
    "stat": "pts",
@@ -352,26 +368,10 @@
    "l5": 12.6,
    "abs": "Cade Cunningham, Jalen Duren",
    "Χρονοσειρά": 12.3,
-   "Feedforward": 13.3,
+   "Feedforward": 13.2,
    "GNN": 14.4,
    "agree": 1,
-   "md": 0.76
-  },
-  {
-   "stat": "reb",
-   "player": "Carter Bryant",
-   "team": "SA",
-   "opp": "MIL",
-   "time": "03:00",
-   "d": "2026-12-22",
-   "avg": 2.2,
-   "l5": 2.8,
-   "abs": "De'Aaron Fox, Keldon Johnson, Tobias Harris",
-   "Χρονοσειρά": 2.8,
-   "Feedforward": 3.6,
-   "GNN": 2.9,
-   "agree": 1,
-   "md": 0.73
+   "md": 0.75
   },
   {
    "stat": "reb",
@@ -385,7 +385,7 @@
    "abs": "Anthony Edwards, Joan Beringer, Terrence Shannon Jr.",
    "Χρονοσειρά": 2.8,
    "Feedforward": 3.5,
-   "GNN": 2.9,
+   "GNN": 2.8,
    "agree": 1,
    "md": 0.72
   },
@@ -400,10 +400,42 @@
    "l5": 17.6,
    "abs": "Jalen Brunson, Landry Shamet, Miles McBride",
    "Χρονοσειρά": 16.7,
-   "Feedforward": 18.0,
-   "GNN": 19.1,
+   "Feedforward": 17.8,
+   "GNN": 19.3,
+   "agree": 1,
+   "md": 0.65
+  },
+  {
+   "stat": "reb",
+   "player": "Carter Bryant",
+   "team": "SA",
+   "opp": "MIL",
+   "time": "03:00",
+   "d": "2026-12-22",
+   "avg": 2.2,
+   "l5": 2.8,
+   "abs": "De'Aaron Fox, Keldon Johnson, Tobias Harris",
+   "Χρονοσειρά": 2.8,
+   "Feedforward": 3.4,
+   "GNN": 2.7,
    "agree": 1,
    "md": 0.64
+  },
+  {
+   "stat": "pts",
+   "player": "Gui Santos",
+   "team": "GS",
+   "opp": "MIL",
+   "time": "03:00",
+   "d": "2026-12-21",
+   "avg": 8.5,
+   "l5": 11.2,
+   "abs": "De'Anthony Melton, Draymond Green",
+   "Χρονοσειρά": 9.4,
+   "Feedforward": 9.7,
+   "GNN": 11.0,
+   "agree": 1,
+   "md": 0.62
   },
   {
    "stat": "pts",
@@ -416,10 +448,10 @@
    "l5": 18.8,
    "abs": "Franz Wagner, Goga Bitadze",
    "Χρονοσειρά": 18.9,
-   "Feedforward": 19.6,
+   "Feedforward": 19.8,
    "GNN": 22.3,
    "agree": 1,
-   "md": 0.6
+   "md": 0.61
   }
  ]
 }
