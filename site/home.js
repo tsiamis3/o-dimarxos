@@ -138,14 +138,15 @@ function propsCard(P) {
   if (!P?.outliers?.length) return "";
   const models = Object.keys(P.mae || {}).filter((k) => k !== "Μέσος όρος σεζόν");
   const rows = P.outliers.slice(0, 12).map((o) => `<tr>
-      <td><b>${esc(o.player)}</b><br><span class="muted">${STAT_GR[o.stat] || o.stat} · ${esc(o.team)}–${esc(o.opp)} ${esc(o.time)}</span></td>
+      <td><b>${esc(o.player)}</b><br><span class="muted">${STAT_GR[o.stat] || o.stat} · ${esc(o.team)}–${esc(o.opp)} ${o.d ? esc(dayLabel(o.d)) + " " : ""}${esc(o.time)}</span></td>
       <td>${f1(o.avg)}</td><td>${f1(o.l5)}</td>
       ${models.map((m) => `<td class="${o[m] - o.avg >= 1.5 ? "good" : ""}">${f1(o[m])}</td>`).join("")}
       <td>${o.agree}/${models.length}</td></tr>
       ${o.abs ? `<tr class="abs"><td colspan="${4 + models.length}">απόντες ${esc(o.team)}: ${esc(o.abs)}</td></tr>` : ""}`).join("");
   const tips = (HOME.games || []).filter((g) => g.lg === "NBA").flatMap((g) => (g.tips || []).filter((t) => t.src === "betarades" && t.mk === "other")
     .map((t) => `<li><b>${esc(t.sel)}</b>${isNum(t.odds) ? " @" + f2(t.odds) : ""} <span class="muted">· ${esc(g.hn)} – ${esc(g.an)}</span></li>`));
-  const mae = P.mae ? Object.entries(P.mae).map(([k, v]) => `${esc(k)} ${f2(v[0])}`).join(" · ") : "";
+  const mae = P.mae ? Object.entries(P.mae).map(([k, v]) => `${esc(k)} ${f2(v[0])}` +
+      (P.diff?.[k] ? ` (${sg(P.diff[k][0][0], 2)} ± ${f2(P.diff[k][0][1])})` : "")).join(" · ") : "";
   return `<section class="card propsc">
     <div class="th"><h2>🏀 NBA props απόψε</h2><span class="muted small">${esc(P.made || "")}</span></div>
     <p class="muted small">Παίκτες όπου τα μοντέλα περιμένουν αισθητά περισσότερα από τον μέσο όρο σεζόν, κυρίως λόγω απόντων συμπαικτών.
@@ -153,7 +154,8 @@ function propsCard(P) {
     <div class="tbl"><table><thead><tr><th>Παίκτης</th><th>Μ.Ο.</th><th>Τελ. 5</th>${models.map((m) => `<th>${esc(m === "Χρονοσειρά" ? "ΧΣ" : m === "Feedforward" ? "FF" : m)}</th>`).join("")}<th>Συμφ.</th></tr></thead>
       <tbody>${rows}</tbody></table></div>
     ${tips.length ? `<h3>Props από tipsters (Betarades)</h3><ul class="ptips">${tips.join("")}</ul>` : ""}
-    <div class="muted small">Μέσο λάθος πόντων (τελευταίες 3 εβδομάδες): ${mae}.</div>
+    <div class="muted small">Μέσο λάθος πόντων σε αγώνες που τα μοντέλα δεν είχαν δει${P.n_eval ? ` (${P.n_eval} εμφανίσεις, τελευταίες 8 εβδομάδες)` : ""}: ${mae}.
+      ${P.diff ? "Σε παρένθεση: διαφορά από τον μέσο όρο σεζόν ± σφάλμα (αρνητικό = καλύτερο)." : ""}</div>
   </section>`;
 }
 

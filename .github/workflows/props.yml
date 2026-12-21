@@ -1,0 +1,46 @@
+name: NBA props (χρονοσειρά / feedforward / GNN)
+
+# Μετά από κάθε ενημέρωση δεδομένων (και τραυματιών): εκπαίδευση των 3 μοντέλων, walk-forward έλεγχος,
+# προβλέψεις για τους αγώνες των επόμενων 30 ωρών -> site/props.json, και γρήγορο deploy του σάιτ.
+on:
+  workflow_run:
+    workflows: ["Update data, models, deploy site"]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: props
+  cancel-in-progress: true
+
+jobs:
+  props:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install
+        run: |
+          pip install -r requirements.txt scikit-learn
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - name: Props
+        run: python -W ignore scripts/props/player_props.py
+      - name: Commit + deploy
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/props.json
+          git diff --cached --quiet || git commit -m "NBA props $(date -u +'%Y-%m-%d %H:%M')"
+          for i in 1 2 3; do git pull --rebase -X theirs origin main && git push && break; sleep 5; done
+          gh workflow run site.yml --ref main
