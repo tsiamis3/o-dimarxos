@@ -1,7 +1,7 @@
 {
 "E0|2026-12-21|Chelsea|Aston Villa": {
-"hash": "444eb6e2e4da",
-"t": "Chelsea (8η, 23 βαθμοί) – Aston Villa (9η, 22 βαθμοί). Φόρμα στα τελευταία 5: Chelsea 2 νίκες, Aston Villa 2 νίκες. Το μοντέλο προτιμά Chelsea (42%, σκορ περίπου 1.7-1.5), λιγότερο σίγουρο από την αγορά (48%). Στους tipsters, 11 από 25 tipsters του OLBG επιλέγουν ισοπαλία. Επιλογή με αξία κατά το μοντέλο: 1Χ2: Aston Villa σε απόδοση 3.40.",
+"hash": "9eee1af8a304",
+"t": "Chelsea (8η, 23 βαθμοί) – Aston Villa (9η, 22 βαθμοί). Φόρμα στα τελευταία 5: Chelsea 2 νίκες, Aston Villa 2 νίκες. Το μοντέλο προτιμά Chelsea (42%, σκορ περίπου 1.7-1.5), λιγότερο σίγουρο από την αγορά (48%). Στους tipsters, 12 από 26 tipsters του OLBG επιλέγουν ισοπαλία. Επιλογή με αξία κατά το μοντέλο: 1Χ2: Aston Villa σε απόδοση 3.40.",
 "src": "template"
 },
 "SP1|2026-12-21|Ath Bilbao|Betis": {
@@ -85,13 +85,13 @@
 "src": "template"
 },
 "NBA|2026-12-21|ATL|OKC": {
-"hash": "65b718948e9a",
-"t": "Atlanta Hawks (9η, 17-10, εντός 7-5) – Oklahoma City Thunder (15η, 14-13, εκτός 6-9). Φόρμα στα τελευταία 5: Atlanta Hawks 3 νίκες, Oklahoma City Thunder 3 νίκες. Στο πρώτο φετινό ματς: Oklahoma City Thunder – Atlanta Hawks 112-117. Εκτός Atlanta Hawks: Jalen Johnson, CJ McCollum, Aaron Wiggins. Εκτός Oklahoma City Thunder: Ajay Mitchell, Jalen Williams, Chet Holmgren, Alex Caruso. Το μοντέλο προτιμά Oklahoma City Thunder (50%, σκορ περίπου 112-112), όσο περίπου και η αγορά. Στους tipsters, 7 από 9 tipsters του OLBG επιλέγουν ATL Hawks. Το Betarades προτείνει «Οκόνγκου over 14.5 πόντοι (1.95)». Επιλογή με αξία κατά το μοντέλο: under 229.5 πόντων σε απόδοση 1.90.",
+"hash": "d01ea3c3a15f",
+"t": "Atlanta Hawks (9η, 17-10, εντός 7-5) – Oklahoma City Thunder (15η, 14-13, εκτός 6-9). Φόρμα στα τελευταία 5: Atlanta Hawks 3 νίκες, Oklahoma City Thunder 3 νίκες. Στο πρώτο φετινό ματς: Oklahoma City Thunder – Atlanta Hawks 112-117. Εκτός Atlanta Hawks: Jalen Johnson, CJ McCollum, Aaron Wiggins. Εκτός Oklahoma City Thunder: Ajay Mitchell, Jalen Williams, Chet Holmgren, Alex Caruso. Το μοντέλο προτιμά Oklahoma City Thunder (50%, σκορ περίπου 112-112), όσο περίπου και η αγορά. Στους tipsters, 9 από 13 tipsters του OLBG επιλέγουν ATL Hawks. Το Betarades προτείνει «Οκόνγκου over 14.5 πόντοι (1.95)». Επιλογή με αξία κατά το μοντέλο: under 229.5 πόντων σε απόδοση 1.90.",
 "src": "template"
 },
 "NBA|2026-12-21|NO|SA": {
-"hash": "4a0ccfd289ab",
-"t": "New Orleans Pelicans (26η, 8-21, εντός 4-12) – San Antonio Spurs (2η, 23-7, εκτός 12-3). Φόρμα στα τελευταία 5: New Orleans Pelicans μόνο μία νίκη, San Antonio Spurs 3 νίκες. Στο πρώτο φετινό ματς: San Antonio Spurs – New Orleans Pelicans 114-91. Εκτός San Antonio Spurs: De'Aaron Fox, Tobias Harris, Keldon Johnson. Το μοντέλο προτιμά San Antonio Spurs (77%, σκορ περίπου 109-118), όσο περίπου και η αγορά. Στους tipsters, 6 από 9 tipsters του OLBG επιλέγουν SA Spurs. Το Betarades προτείνει «Κορνέ under 10.5 πρα (1.78)». Επιλογή με αξία κατά το μοντέλο: over 224.5 πόντων σε απόδοση 1.91.",
+"hash": "f93044cbd648",
+"t": "New Orleans Pelicans (26η, 8-21, εντός 4-12) – San Antonio Spurs (2η, 23-7, εκτός 12-3). Φόρμα στα τελευταία 5: New Orleans Pelicans μόνο μία νίκη, San Antonio Spurs 3 νίκες. Στο πρώτο φετινό ματς: San Antonio Spurs – New Orleans Pelicans 114-91. Εκτός San Antonio Spurs: De'Aaron Fox, Tobias Harris, Keldon Johnson. Το μοντέλο προτιμά San Antonio Spurs (77%, σκορ περίπου 109-118), όσο περίπου και η αγορά. Στους tipsters, 13 από 18 tipsters του OLBG επιλέγουν SA Spurs. Το Betarades προτείνει «Κορνέ under 10.5 πρα (1.78)». Επιλογή με αξία κατά το μοντέλο: over 224.5 πόντων σε απόδοση 1.91.",
 "src": "template"
 },
 "NBA|2026-12-21|BOS|DET": {
@@ -100,8 +100,8 @@
 "src": "template"
 },
 "NBA|2026-12-21|MIL|GS": {
-"hash": "54c43bd68ff8",
-"t": "Milwaukee Bucks (29η, 5-24, εντός 4-11) – Golden State Warriors (17η, 14-13, εκτός 4-11). Φόρμα στα τελευταία 5: Milwaukee Bucks καμία νίκη, Golden State Warriors 2 νίκες. Εκτός Milwaukee Bucks: Tyler Herro, Jaime Jaquez Jr., Myles Turner. Το μοντέλο προτιμά Golden State Warriors (65%, σκορ περίπου 112-117), πιο σίγουρο από την αγορά (59%). Στους tipsters, 7 από 11 tipsters του OLBG επιλέγουν GS Warriors. Το Betarades προτείνει «Άμεντ under 4.5 ριμπάουντ (1.60)». Επιλογή με αξία κατά το μοντέλο: under 232.5 πόντων σε απόδοση 1.89.",
+"hash": "5eb92ee74150",
+"t": "Milwaukee Bucks (29η, 5-24, εντός 4-11) – Golden State Warriors (17η, 14-13, εκτός 4-11). Φόρμα στα τελευταία 5: Milwaukee Bucks καμία νίκη, Golden State Warriors 2 νίκες. Εκτός Milwaukee Bucks: Tyler Herro, Jaime Jaquez Jr., Myles Turner. Εκτός Golden State Warriors: De'Anthony Melton. Το μοντέλο προτιμά Golden State Warriors (65%, σκορ περίπου 112-117), πιο σίγουρο από την αγορά (59%). Στους tipsters, 8 από 12 tipsters του OLBG επιλέγουν GS Warriors. Το Betarades προτείνει «Άμεντ under 4.5 ριμπάουντ (1.60)». Επιλογή με αξία κατά το μοντέλο: under 232.5 πόντων σε απόδοση 1.89.",
 "src": "template"
 },
 "NBA|2026-12-21|LAC|IND": {
@@ -110,8 +110,8 @@
 "src": "template"
 },
 "NBA|2026-12-22|CHA|PHI": {
-"hash": "e1adec27f2ec",
-"t": "Charlotte Hornets (25η, 9-18, εντός 7-9) – Philadelphia 76ers (6η, 19-9, εκτός 8-4). Φόρμα στα τελευταία 5: Charlotte Hornets 4 νίκες, Philadelphia 76ers μόνο μία νίκη. Στο πρώτο φετινό ματς: Charlotte Hornets – Philadelphia 76ers 104-109. Εκτός Philadelphia 76ers: Joel Embiid. Το μοντέλο προτιμά Charlotte Hornets (64%, σκορ περίπου 111-106).",
+"hash": "89c535a1e2d1",
+"t": "Charlotte Hornets (25η, 9-18, εντός 7-9) – Philadelphia 76ers (6η, 19-9, εκτός 8-4). Φόρμα στα τελευταία 5: Charlotte Hornets 4 νίκες, Philadelphia 76ers μόνο μία νίκη. Στο πρώτο φετινό ματς: Charlotte Hornets – Philadelphia 76ers 104-109. Εκτός Philadelphia 76ers: Joel Embiid. Το μοντέλο προτιμά Philadelphia 76ers (53%, σκορ περίπου 104-106), όσο περίπου και η αγορά.",
 "src": "template"
 },
 "NBA|2026-12-22|CLE|NY": {
@@ -170,8 +170,8 @@
 "src": "template"
 },
 "NBA|2026-12-23|GS|DAL": {
-"hash": "c46e2ddced46",
-"t": "Golden State Warriors (17η, 14-13, εντός 10-2) – Dallas Mavericks (12η, 16-11, εκτός 6-6). Φόρμα στα τελευταία 5: Golden State Warriors 2 νίκες, Dallas Mavericks 4 νίκες. Στο πρώτο φετινό ματς: Dallas Mavericks – Golden State Warriors 116-94. Εκτός Dallas Mavericks: P.J. Washington. Το μοντέλο προτιμά Dallas Mavericks (51%, σκορ περίπου 113-113).",
+"hash": "791b93158c3c",
+"t": "Golden State Warriors (17η, 14-13, εντός 10-2) – Dallas Mavericks (12η, 16-11, εκτός 6-6). Φόρμα στα τελευταία 5: Golden State Warriors 2 νίκες, Dallas Mavericks 4 νίκες. Στο πρώτο φετινό ματς: Dallas Mavericks – Golden State Warriors 116-94. Εκτός Golden State Warriors: De'Anthony Melton. Εκτός Dallas Mavericks: P.J. Washington. Το μοντέλο προτιμά Dallas Mavericks (51%, σκορ περίπου 113-113).",
 "src": "template"
 },
 "E|2026-12-23|DUB|PAN": {
