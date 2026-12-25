@@ -1,5 +1,5 @@
 {
- "made": "24/12 14:29",
+ "made": "25/12 14:09",
  "version": 2,
  "mae": {
   "Μέσος όρος σεζόν": [
@@ -13,14 +13,14 @@
    1.438
   ],
   "Feedforward": [
-   4.793,
-   1.923,
-   1.43
+   4.779,
+   1.92,
+   1.428
   ],
   "GNN": [
-   4.964,
-   1.945,
-   1.428
+   4.979,
+   1.942,
+   1.426
   ]
  },
  "diff": {
@@ -40,35 +40,67 @@
   ],
   "Feedforward": [
    [
-    -0.118,
-    0.015
+    -0.13,
+    0.016
    ],
    [
-    -0.036,
+    -0.039,
     0.006
    ],
    [
-    -0.02,
-    0.004
+    -0.022,
+    0.005
    ]
   ],
   "GNN": [
    [
-    0.054,
+    0.069,
     0.023
    ],
    [
-    -0.015,
+    -0.017,
     0.007
    ],
    [
-    -0.022,
+    -0.023,
     0.005
    ]
   ]
  },
  "n_eval": 6604,
  "outliers": [
+  {
+   "stat": "pts",
+   "player": "LaMelo Ball",
+   "team": "MIN",
+   "opp": "OKC",
+   "time": "03:00",
+   "d": "2026-12-26",
+   "avg": 19.1,
+   "l5": 25.8,
+   "abs": "Anthony Edwards, Bones Hyland, Joan Beringer, Terrence Shannon Jr.",
+   "Χρονοσειρά": 21.5,
+   "Feedforward": 22.5,
+   "GNN": 26.1,
+   "agree": 2,
+   "md": 1.71
+  },
+  {
+   "stat": "pts",
+   "player": "Rudy Gobert",
+   "team": "MIN",
+   "opp": "OKC",
+   "time": "03:00",
+   "d": "2026-12-26",
+   "avg": 9.4,
+   "l5": 12.6,
+   "abs": "Anthony Edwards, Bones Hyland, Joan Beringer, Terrence Shannon Jr.",
+   "Χρονοσειρά": 12.5,
+   "Feedforward": 11.5,
+   "GNN": 14.6,
+   "agree": 2,
+   "md": 1.37
+  },
   {
    "stat": "pts",
    "player": "Mikal Bridges",
@@ -80,10 +112,58 @@
    "l5": 18.8,
    "abs": "Landry Shamet, Miles McBride",
    "Χρονοσειρά": 14.3,
-   "Feedforward": 13.0,
-   "GNN": 16.1,
+   "Feedforward": 13.5,
+   "GNN": 16.2,
    "agree": 2,
-   "md": 1.08
+   "md": 1.17
+  },
+  {
+   "stat": "ast",
+   "player": "LaMelo Ball",
+   "team": "MIN",
+   "opp": "OKC",
+   "time": "03:00",
+   "d": "2026-12-26",
+   "avg": 6.5,
+   "l5": 9.4,
+   "abs": "Anthony Edwards, Bones Hyland, Joan Beringer, Terrence Shannon Jr.",
+   "Χρονοσειρά": 7.4,
+   "Feedforward": 7.6,
+   "GNN": 8.1,
+   "agree": 1,
+   "md": 1.02
+  },
+  {
+   "stat": "pts",
+   "player": "Scoot Henderson",
+   "team": "POR",
+   "opp": "WSH",
+   "time": "20:00",
+   "d": "2026-12-26",
+   "avg": 11.7,
+   "l5": 10.6,
+   "abs": "Damian Lillard, Ja Morant",
+   "Χρονοσειρά": 13.2,
+   "Feedforward": 13.7,
+   "GNN": 14.8,
+   "agree": 1,
+   "md": 0.9
+  },
+  {
+   "stat": "pts",
+   "player": "Aday Mara",
+   "team": "OKC",
+   "opp": "MIN",
+   "time": "03:00",
+   "d": "2026-12-26",
+   "avg": 11.7,
+   "l5": 16.0,
+   "abs": "Ajay Mitchell, Chet Holmgren, Jalen Williams",
+   "Χρονοσειρά": 14.0,
+   "Feedforward": 13.7,
+   "GNN": 14.2,
+   "agree": 1,
+   "md": 0.89
   },
   {
    "stat": "pts",
@@ -96,10 +176,42 @@
    "l5": 9.4,
    "abs": "Landry Shamet, Miles McBride",
    "Χρονοσειρά": 9.2,
-   "Feedforward": 9.4,
-   "GNN": 12.2,
+   "Feedforward": 9.6,
+   "GNN": 12.1,
    "agree": 1,
-   "md": 0.83
+   "md": 0.84
+  },
+  {
+   "stat": "pts",
+   "player": "Isaiah Hartenstein",
+   "team": "OKC",
+   "opp": "MIN",
+   "time": "03:00",
+   "d": "2026-12-26",
+   "avg": 8.6,
+   "l5": 12.6,
+   "abs": "Ajay Mitchell, Chet Holmgren, Jalen Williams",
+   "Χρονοσειρά": 10.4,
+   "Feedforward": 9.7,
+   "GNN": 11.9,
+   "agree": 1,
+   "md": 0.84
+  },
+  {
+   "stat": "pts",
+   "player": "AJ Dybantsa",
+   "team": "WSH",
+   "opp": "POR",
+   "time": "20:00",
+   "d": "2026-12-26",
+   "avg": 17.1,
+   "l5": 17.6,
+   "abs": "Anthony Davis, Justin Champagnie",
+   "Χρονοσειρά": 17.6,
+   "Feedforward": 19.3,
+   "GNN": 20.3,
+   "agree": 1,
+   "md": 0.78
   }
  ]
 }
