@@ -562,3 +562,11 @@ gameCode,Round,date,time,homecode,hometeam,awaycode,awayteam,homescore,awayscore
 401910288,12,2027-01-07,22:00,GS,Golden State Warriors,DET,Detroit Pistons,,,False
 401910289,12,2027-01-07,22:00,LAL,Los Angeles Lakers,BOS,Boston Celtics,,,False
 401910290,12,2027-01-07,22:00,SAC,Sacramento Kings,CHI,Chicago Bulls,,,False
+401910291,12,2027-01-08,19:00,PHI,Philadelphia 76ers,MIA,Miami Heat,,,False
+401910292,12,2027-01-08,19:00,WSH,Washington Wizards,MIN,Minnesota Timberwolves,,,False
+401910293,12,2027-01-08,19:30,TOR,Toronto Raptors,UTAH,Utah Jazz,,,False
+401910294,12,2027-01-08,20:00,NO,New Orleans Pelicans,ORL,Orlando Magic,,,False
+401910295,12,2027-01-08,20:00,SA,San Antonio Spurs,MEM,Memphis Grizzlies,,,False
+401910296,12,2027-01-08,21:30,DAL,Dallas Mavericks,PHX,Phoenix Suns,,,False
+401910297,12,2027-01-08,22:00,LAL,Los Angeles Lakers,DET,Detroit Pistons,,,False
+401910298,12,2027-01-08,22:00,SAC,Sacramento Kings,NY,New York Knicks,,,False
