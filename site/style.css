@@ -137,7 +137,7 @@ svg.ch .ln { fill: none; stroke-width: 2; }
 .cmp .bl { justify-content: flex-end; }
 .cmp .bl i { background: var(--c1); } .cmp .br i { background: var(--c2); }
 .cmp i { display: block; height: 100%; }
-.foot { color: var(--muted); font-size: 12px; padding: 24px 0; border-top: 1px solid var(--line); margin-top: 30px; }
+.foot { color: var(--muted); font-size: 12px; padding: 24px 16px; border-top: 1px solid var(--line); margin-top: 30px; }
 [hidden] { display: none !important; }
 
 /* ----------------------------------------------------------------- pop up αγώνα */
@@ -219,3 +219,85 @@ ul.why { margin: 0; padding-left: 18px; display: grid; gap: 6px; font-size: 14px
 .propsc td.good { color: var(--good); font-weight: 700; }
 .propsc tr.abs td { font-size: 11px; color: var(--muted); text-align: left; border-bottom: 1px solid var(--line); padding-top: 0; }
 .propsc .small { font-size: 11px; margin: 0; } .ptips { margin: 0; padding-left: 18px; font-size: 13px; display: grid; gap: 3px; }
+
+/* ----------------------------------------------------------------- αναζήτηση */
+.srch { position: relative; order: 2; width: 260px; }
+.srch input { width: 100%; font-size: 16px; padding: 7px 14px; border-radius: 999px; }
+.srch input:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.top .wrap > .sp ~ * { order: 3; } .top .wrap > .srch { order: 2; }
+.sres { position: absolute; top: calc(100% + 6px); right: 0; width: max(100%, 340px); max-width: calc(100vw - 32px); max-height: 60vh; overflow: auto; z-index: 30; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); box-shadow: 0 10px 30px rgb(0 0 0 / .18); }
+.sres a { display: flex; align-items: center; gap: 10px; padding: 9px 12px; color: var(--fg); border-bottom: 1px solid var(--line); }
+.sres a:last-child { border-bottom: 0; }
+.sres a:hover, .sres a[aria-selected="true"] { background: var(--accent-soft); text-decoration: none; }
+.sres .sn { flex: 1; min-width: 0; display: flex; flex-direction: column; line-height: 1.25; }
+.sres .sn b, .sres .sn small { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.sres small { color: var(--muted); font-size: 12px; }
+.sres .tag { flex: none; }
+@media (max-width: 760px) { .top .wrap > .srch { order: 9; width: 100%; } .sres { left: 0; right: 0; width: 100%; } }
+
+/* ----------------------------------------------------------------- σελίδες ομάδας / παίκτη */
+.small { font-size: 12px; }
+.phd { display: grid; grid-template-columns: auto 1fr; gap: 12px 14px; align-items: center; border-top: 4px solid var(--tc, var(--accent)); margin-top: 8px; }
+.phd h1 { font-size: clamp(22px, 4.5vw, 34px); letter-spacing: -.02em; overflow-wrap: anywhere; }
+.phd .tiles, .phd .avail { grid-column: 1 / -1; }
+.phd .tiles { grid-template-columns: repeat(auto-fit, minmax(92px, 1fr)); }
+.phd .btn { margin-top: 6px; }
+.tb { display: grid; place-items: center; width: 56px; height: 56px; border-radius: 14px; font: 800 15px var(--font-display); border: 1px solid var(--line); }
+.nxt { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 20px; align-items: center; margin-top: 12px; }
+.nxt .nm { font-weight: 700; font-size: 17px; }
+.nxt .np { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 13px; }
+.duo { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 12px; align-items: start; }
+.duo > :only-child { grid-column: 1 / -1; }
+.duo h3 { font-size: 15px; } .duo p { margin: 2px 0 8px; }
+@media (max-width: 860px) { .duo { grid-template-columns: minmax(0, 1fr); } }
+.cslot { min-height: 60px; } .cslot svg.ch { width: auto; max-width: 100%; margin: 0 auto; }
+
+/* διαθεσιμότητα: r δεν παίζει, y αμφίβολος, g παραπάνω χρόνος, n κανονικά */
+.s-r { --sc: var(--bad); } .s-y { --sc: var(--warn); } .s-g { --sc: var(--good); } .s-n { --sc: transparent; }
+.sd { width: 9px; height: 9px; border-radius: 50%; display: inline-block; margin-right: 6px; background: var(--muted); }
+.sd.r { background: var(--bad); } .sd.y { background: var(--warn); } .sd.g { background: var(--good); }
+.st.r { color: var(--bad); } .st.y { color: var(--warn-ink); } .st.g { color: var(--good); } .st.n { color: var(--muted); font-weight: 600; }
+.avail { display: flex; gap: 12px; align-items: center; padding: 10px 12px; border-radius: var(--r); font-size: 13px; background: color-mix(in srgb, var(--sc) 13%, var(--surface-2)); border-left: 4px solid var(--sc); }
+.avail .st { font-size: 16px; white-space: nowrap; }
+.fl { margin-bottom: 8px; }
+.ros { padding: 0; overflow: hidden; }
+.ros .tbl { max-height: none; }
+.ros th button { all: unset; cursor: pointer; } .ros th button:focus-visible { outline: 2px solid var(--accent); }
+.ros td:first-child, .ros th:first-child { position: sticky; left: 0; z-index: 1; padding-left: 12px; max-width: 58vw; white-space: normal; min-width: 170px; }
+.ros th:first-child { z-index: 2; }
+.ros tbody tr { --rb: color-mix(in srgb, var(--sc, transparent) 11%, var(--surface)); }
+.ros tbody td { background: var(--rb); }
+.ros tbody td:first-child { box-shadow: inset 4px 0 0 var(--sc, transparent), 1px 0 0 var(--line); }
+.ros td a { font-weight: 600; color: var(--fg); }
+.ros td small { display: block; font-size: 11px; color: var(--muted); line-height: 1.3; }
+.how { font-size: 13px; margin-top: 8px; color: var(--muted); } .how summary { cursor: pointer; padding: 4px 0; } .how p { margin: 4px 0; max-width: 75ch; } .how b { color: var(--fg); }
+
+/* γραφήματα σύγκρισης */
+.strips { display: grid; gap: 2px; }
+.sr { display: grid; grid-template-columns: minmax(110px, 190px) 1fr 62px 34px; gap: 12px; align-items: center; font-size: 13px; min-height: 30px; }
+.sr .num, .pctl .num, .dep .num { text-align: right; font-size: 13px; } .rk { color: var(--muted); text-align: right; font-size: 12px; font-variant-numeric: tabular-nums; }
+.strip { position: relative; height: 22px; margin: 0 7px; }
+.strip::before { content: ""; position: absolute; inset: 50% -7px auto; border-top: 1px solid var(--line); }
+.strip i { position: absolute; top: 50%; width: 10px; height: 10px; margin: -5px; border-radius: 50%; background: var(--c1); opacity: .35; }
+.strip i.me { width: 16px; height: 16px; margin: -8px; background: var(--c2); opacity: 1; box-shadow: 0 0 0 2px var(--surface); }
+.strip u { position: absolute; top: 3px; bottom: 3px; border-left: 2px solid var(--muted); }
+.strips .sh { font-size: 12px; color: var(--muted); margin-top: 10px; }
+.lgd { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 12px; color: var(--muted); margin: 8px 0; }
+.lgd span { display: inline-flex; align-items: center; gap: 6px; }
+.lgd i { width: 10px; height: 10px; border-radius: 3px; display: inline-block; }
+.lgd i.ln { height: 3px; width: 16px; } .lgd i.dot { border-radius: 50%; background: var(--c1); opacity: .4; } .lgd i.dot.me { background: var(--c2); opacity: 1; }
+.lgd i.tick { width: 2px; height: 12px; background: var(--muted); border-radius: 0; }
+.lgd i.ds, .lgd i.dt { height: 0; width: 16px; border-top: 2px dashed var(--muted); border-radius: 0; } .lgd i.dt { border-top-style: dotted; }
+.pctl { display: grid; grid-template-columns: minmax(110px, 200px) 1fr 58px 28px; gap: 9px 12px; align-items: center; font-size: 13px; }
+.pctl .tr, .dep .tr { position: relative; height: 12px; background: var(--surface-2); border-radius: 4px; }
+.pctl .tr i, .dep .tr i { display: block; height: 100%; border-radius: 4px; background: var(--c1); opacity: .55; }
+.pctl .tr i.hi { opacity: 1; } .pctl .tr i.lo { background: var(--c2); opacity: 1; }
+.pctl .tr u, .dep .tr u { position: absolute; top: -3px; bottom: -3px; border-left: 2px solid var(--fg); opacity: .6; }
+.dep { display: grid; grid-template-columns: minmax(90px, 40%) 1fr 40px; gap: 9px 10px; align-items: center; font-size: 13px; }
+.dep a { color: var(--fg); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } .dep .tr i { opacity: .7; }
+.tipbox { position: fixed; z-index: 60; pointer-events: none; background: var(--fg); color: var(--bg); font-size: 12px; padding: 5px 9px; border-radius: 6px; max-width: 260px; }
+.warn { font-size: 13px; }
+@media (max-width: 600px) {
+  .sr { grid-template-columns: 104px 1fr 50px 28px; gap: 6px; font-size: 12px; } .pctl { grid-template-columns: 104px 1fr 50px 22px; gap: 9px 6px; font-size: 12px; }
+}
+@media (max-width: 480px) { .brand small { display: none; } }

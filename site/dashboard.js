@@ -60,10 +60,10 @@ const W = {
       if (o.sort === "def") s.sort((a, b) => (isB(D) ? a.pa - b.pa : a.ga / a.gp - b.ga / b.gp));
       s = s.slice(0, o.n);
       if (isB(D)) return statTable([["#"], ["Ομάδα"], ["Ν-Η", 1], ["%", 1], ["Υπέρ", 1], ["Κατά", 1], ["Διαφ.", 1], ["Εντός", 1], ["Εκτός", 1], ["Φόρμα"], ["Σερί", 1]],
-        s.map((x, i) => `<tr><td class="muted">${i + 1}</td><td>${esc(tn(D, x.t))}</td><td class="n">${x.w}-${x.l}</td><td class="n">${f2(x.pct).slice(1)}</td><td class="n">${f1(x.pf)}</td><td class="n">${f1(x.pa)}</td>
+        s.map((x, i) => `<tr><td class="muted">${i + 1}</td><td><a href="${teamUrl(D.code, x.t)}">${esc(tn(D, x.t))}</a></td><td class="n">${x.w}-${x.l}</td><td class="n">${f2(x.pct).slice(1)}</td><td class="n">${f1(x.pf)}</td><td class="n">${f1(x.pa)}</td>
           <td class="n ${x.diff > 0 ? "good" : "bad"}">${sg(x.diff)}</td><td class="n">${x.home}</td><td class="n">${x.away}</td><td>${dots(x.l10)}</td><td class="n">${x.streak}</td></tr>`));
       return statTable([["#"], ["Ομάδα"], ["Αγ", 1], ["Ν-Ι-Η", 1], ["Γκολ", 1], ["ΔΓ", 1], ["Β", 1], ["Φόρμα"], ["Χωρίς παθ.", 1]],
-        s.map((x, i) => `<tr><td class="muted">${i + 1}</td><td>${esc(x.t)}</td><td class="n">${x.gp}</td><td class="n">${x.w}-${x.dr}-${x.l}</td><td class="n">${x.gf}:${x.ga}</td>
+        s.map((x, i) => `<tr><td class="muted">${i + 1}</td><td><a href="${teamUrl(D.code, x.t)}">${esc(x.t)}</a></td><td class="n">${x.gp}</td><td class="n">${x.w}-${x.dr}-${x.l}</td><td class="n">${x.gf}:${x.ga}</td>
           <td class="n ${x.gd > 0 ? "good" : x.gd < 0 ? "bad" : ""}">${sg(x.gd, 0)}</td><td class="n"><b>${x.pts}</b></td><td>${dots(x.form)}</td><td class="n">${x.cs}</td></tr>`));
     } },
 

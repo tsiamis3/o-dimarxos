@@ -2,6 +2,7 @@
 Δεδομένα του νέου σάιτ (αρχική + dashboard), κατευθείαν από τα data/ του repo.
 
   site/data/home.json        προγνωστικά των επόμενων αγώνων (όλες οι λίγκες) + ρεκόρ του μοντέλου
+  site/data/prof_<L>.json, logs_<L>.json, search.json   σελίδες ομάδας/παίκτη και αναζήτηση (profiles.py)
   site/data/dash_<L>.json    ό,τι χρειάζονται τα widgets του dashboard για μία λίγκα
 
 Λίγκες: μπάσκετ (E, U, GBL, NBA, WBL2) από data/raw + data/predictions, ποδόσφαιρο (E0, SP1, I1, D1, F1, G1)
@@ -450,16 +451,19 @@ def main():
     season = current_season()
     leagues, home = [], {"updated": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M"), "leagues": [], "games": [], "record": {}}
     lim = (date.today() + timedelta(days=HOME_DAYS)).isoformat()
+    prof_b, prof_f = [], []                # για τις σελίδες ομάδας/παίκτη (profiles.py)
     for code in BASKET:
         if not (RAW_DIR / f"{code}{season}_games.csv").exists():
             continue
         try:
-            d = BasketLeague(code, season).build()
+            lg = BasketLeague(code, season)
+            d = lg.build()
         except Exception as ex:   # μία λίγκα με πρόβλημα δεν σταματά τις άλλες
             print(f"  {code}: σφάλμα {ex!r}")
             continue
         dump(SITE_DATA / f"dash_{code}.json", d)
         DASH[code] = d
+        prof_b.append((code, lg, d))
         leagues.append({"code": code, "name": d["name"], "sport": "basket", "n": d["facts"].get("games", 0)})
         for g in d["upcoming"]:
             if g["d"] <= lim:
@@ -472,11 +476,13 @@ def main():
         fj = json.loads(FOOT_JSON.read_text(encoding="utf-8")) if FOOT_JSON.exists() else {}
         for div in FOOT_LEAGUES:
             try:
-                d = FootLeague(div, matches, fj).build()
+                lg = FootLeague(div, matches, fj)
+                d = lg.build()
             except Exception as ex:
                 print(f"  {div}: σφάλμα {ex!r}")
                 continue
             dump(SITE_DATA / f"dash_{div}.json", d)
+            prof_f.append((div, lg, d))
             leagues.append({"code": div, "name": d["name"], "sport": "football", "n": d["facts"].get("games", 0)})
             for g in d["upcoming"]:
                 if g["d"] and date.today().isoformat() <= g["d"] <= lim:
@@ -497,6 +503,11 @@ def main():
     except Exception as ex:
         print(f"  tips: σφάλμα {ex!r}")
     dump(SITE_DATA / "home.json", home)
+    try:                                   # σελίδες ομάδας/παίκτη και αναζήτηση
+        from profiles import build_all
+        build_all(prof_b, prof_f, to_athens, FOOT / "espn")
+    except Exception as ex:
+        print(f"  προφίλ: σφάλμα {ex!r}")
 
 
 if __name__ == "__main__":

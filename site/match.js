@@ -46,7 +46,7 @@ class MatchPopup {
     return `<header class="mhd">
         <div><span class="tag">${esc(lgName(g.lg))}</span> <span class="muted">${esc(dayLabel(g.d))}${g.tm ? " · " + esc(g.tm) : ""}</span></div>
         <button class="icon" data-close aria-label="Κλείσιμο">✕</button>
-        <h3>${esc(g.hn)} <span class="muted">–</span> ${esc(g.an)}</h3>
+        <h3><a href="${teamUrl(g.lg, g.h)}">${esc(g.hn)}</a> <span class="muted">–</span> <a href="${teamUrl(g.lg, g.a)}">${esc(g.an)}</a></h3>
       </header>
       ${note ? sec("Σύνοψη", `<p class="note">${esc(note.t)}</p><div class="muted small">${note.src === "llm" ? "Γραμμένο αυτόματα από μικρό LLM (Qwen2.5 3B), μόνο από τα στοιχεία αυτής της σελίδας· οι αριθμοί ελέγχονται αυτόματα." : "Αυτόματο κείμενο από τα στοιχεία αυτής της σελίδας."}</div>`) : ""}
       ${sec("Πρόβλεψη μοντέλου vs αγορά", this.markets(g, foot))}
@@ -163,7 +163,7 @@ class MatchPopup {
     const col = (t, nm) => {
       const P = (D.players || []).filter((p) => p.t === t && p.gp >= 3).sort((a, b) => b.pts - a.pts).slice(0, 4);
       if (!P.length) return "";
-      return `<div><div class="mtl">${esc(nm)}</div>${P.map((p) => `<div class="mrow pl"><span>${esc(p.n)}</span>
+      return `<div><div class="mtl">${esc(nm)}</div>${P.map((p) => `<div class="mrow pl"><a href="${playerUrl(D.code, p.id)}">${esc(p.n)}</a>
         <b>${f1(p.pts)}</b><span class="muted">${f1(p.reb)} ρ · ${f1(p.ast)} α</span></div>`).join("")}
         <div class="muted small">πόντοι · ριμπάουντ · ασίστ ανά αγώνα</div></div>`;
     };

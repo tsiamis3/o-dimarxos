@@ -26,6 +26,8 @@
   /* καλό / κακό (νίκη/ήττα, "καλύτερος" στις συγκρίσεις) */
   --good: #1f8a4c;
   --bad: #c0392b;
+  --warn: #e3b008;             /* αμφίβολος: φόντο/σήμα */
+  --warn-ink: #8a6500;         /* αμφίβολος: κείμενο */
 
   /* τυπογραφία */
   --font-display: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;  /* τίτλοι */
@@ -42,13 +44,13 @@
   :root:not([data-theme="light"]) {
     --bg: #121214; --surface: #1b1b1f; --surface-2: #26262b; --fg: #ececef; --muted: #a0a0a8;
     --line: #303036; --accent: #7c9cf2; --accent-soft: #1f2a48;
-    --c1: #7c9cf2; --c2: #f0a45a; --c3: #5cc08f; --c4: #c587d8; --good: #4cc27c; --bad: #ec6a5c;
+    --c1: #7c9cf2; --c2: #f0a45a; --c3: #5cc08f; --c4: #c587d8; --good: #4cc27c; --bad: #ec6a5c; --warn: #f2c230; --warn-ink: #f2c230;
     color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
   --bg: #121214; --surface: #1b1b1f; --surface-2: #26262b; --fg: #ececef; --muted: #a0a0a8;
   --line: #303036; --accent: #7c9cf2; --accent-soft: #1f2a48;
-  --c1: #7c9cf2; --c2: #f0a45a; --c3: #5cc08f; --c4: #c587d8; --good: #4cc27c; --bad: #ec6a5c;
+  --c1: #7c9cf2; --c2: #f0a45a; --c3: #5cc08f; --c4: #c587d8; --good: #4cc27c; --bad: #ec6a5c; --warn: #f2c230; --warn-ink: #f2c230;
   color-scheme: dark;
 }
