@@ -456,8 +456,8 @@ gameCode,Round,date,time,homecode,hometeam,awaycode,awayteam,homescore,awayscore
 401909097,10,2026-12-25,12:00,NY,New York Knicks,SA,San Antonio Spurs,91.0,93.0,True
 401909098,10,2026-12-25,14:30,BOS,Boston Celtics,MIA,Miami Heat,131.0,85.0,True
 401909099,10,2026-12-25,17:00,LAL,Los Angeles Lakers,PHI,Philadelphia 76ers,104.0,126.0,True
-401909100,10,2026-12-25,20:00,MIN,Minnesota Timberwolves,OKC,Oklahoma City Thunder,,,False
-401909101,10,2026-12-25,22:30,GS,Golden State Warriors,DEN,Denver Nuggets,,,False
+401909100,10,2026-12-25,20:00,MIN,Minnesota Timberwolves,OKC,Oklahoma City Thunder,107.0,114.0,True
+401909101,10,2026-12-25,22:30,GS,Golden State Warriors,DEN,Denver Nuggets,108.0,116.0,True
 401910187,10,2026-12-26,13:00,WSH,Washington Wizards,POR,Portland Trail Blazers,,,False
 401910188,10,2026-12-26,15:30,ATL,Atlanta Hawks,CHA,Charlotte Hornets,,,False
 401910189,10,2026-12-26,17:00,UTAH,Utah Jazz,IND,Indiana Pacers,,,False
