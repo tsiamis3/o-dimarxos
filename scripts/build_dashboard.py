@@ -447,10 +447,20 @@ def to_athens(d, tm, src):
     return t.strftime("%Y-%m-%d"), t.strftime("%H:%M")
 
 
+def home_window(up):
+    """Αγώνες για την αρχική: έως +HOME_DAYS μέρες, αλλιώς οι δύο πρώτες μέρες της επόμενης αγωνιστικής."""
+    today = date.today()
+    up = [g for g in up if g["d"] and g["d"] >= (today - timedelta(days=1)).isoformat()]     # χθες: ματς μετά τα μεσάνυχτα
+    if not up:
+        return []
+    first = date.fromisoformat(min(g["d"] for g in up))
+    lim = max(today + timedelta(days=HOME_DAYS), first + timedelta(days=1)).isoformat()
+    return [g for g in up if g["d"] <= lim]
+
+
 def main():
     season = current_season()
     leagues, home = [], {"updated": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M"), "leagues": [], "games": [], "record": {}}
-    lim = (date.today() + timedelta(days=HOME_DAYS)).isoformat()
     prof_b, prof_f = [], []                # για τις σελίδες ομάδας/παίκτη (profiles.py)
     for code in BASKET:
         if not (RAW_DIR / f"{code}{season}_games.csv").exists():
@@ -465,10 +475,9 @@ def main():
         DASH[code] = d
         prof_b.append((code, lg, d))
         leagues.append({"code": code, "name": d["name"], "sport": "basket", "n": d["facts"].get("games", 0)})
-        for g in d["upcoming"]:
-            if g["d"] <= lim:
-                home["games"].append({"lg": code, **g, "hn": d["teams"].get(g["h"], {}).get("n", g["h"]),
-                                      "an": d["teams"].get(g["a"], {}).get("n", g["a"])})
+        for g in home_window(d["upcoming"]):
+            home["games"].append({"lg": code, **g, "hn": d["teams"].get(g["h"], {}).get("n", g["h"]),
+                                  "an": d["teams"].get(g["a"], {}).get("n", g["a"])})
         home["record"][code] = d["record"]
     mp = FOOT / "matches.csv.gz"
     if mp.exists():
@@ -484,9 +493,7 @@ def main():
             dump(SITE_DATA / f"dash_{div}.json", d)
             prof_f.append((div, lg, d))
             leagues.append({"code": div, "name": d["name"], "sport": "football", "n": d["facts"].get("games", 0)})
-            for g in d["upcoming"]:
-                if g["d"] and date.today().isoformat() <= g["d"] <= lim:
-                    home["games"].append({"lg": div, **g, "hn": g["h"], "an": g["a"]})
+            home["games"] += [{"lg": div, **g, "hn": g["h"], "an": g["a"]} for g in home_window(d["upcoming"])]
             home["record"][div] = d["record"]
     home["leagues"] = leagues
     home["games"].sort(key=lambda g: (g["d"], g.get("tm") or "", g["lg"]))
@@ -502,12 +509,13 @@ def main():
         print(f"  tips ταιριασμένα: {TipMatcher(home['games']).attach()}")
     except Exception as ex:
         print(f"  tips: σφάλμα {ex!r}")
-    dump(SITE_DATA / "home.json", home)
+    home["next"] = {}                      # πρόγραμμα όσων λιγκών δεν έχουν ακόμη προβλέψεις
     try:                                   # σελίδες ομάδας/παίκτη και αναζήτηση
         from profiles import build_all
-        build_all(prof_b, prof_f, to_athens, FOOT / "espn")
+        home["next"] = build_all(prof_b, prof_f, to_athens, FOOT / "espn")
     except Exception as ex:
         print(f"  προφίλ: σφάλμα {ex!r}")
+    dump(SITE_DATA / "home.json", home)
 
 
 if __name__ == "__main__":

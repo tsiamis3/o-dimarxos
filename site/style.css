@@ -270,3 +270,8 @@ ul.why { margin: 0; padding-left: 18px; display: grid; gap: 6px; font-size: 14px
 .sec h1 { font-size: 26px; letter-spacing: -.02em; }
 .gtips { list-style: none; margin: 0; padding: 8px 0 0; border-top: 1px dashed var(--line); display: grid; gap: 5px; font-size: 13px; }
 .lnk { all: unset; cursor: pointer; color: var(--accent); font-weight: 600; } .lnk:focus-visible { outline: 2px solid var(--accent); }
+.lgs { display: grid; gap: 8px; margin-top: 14px; }
+.lgs .chips { align-items: center; } .lgs .ic { width: 20px; }
+a.chip:hover { text-decoration: none; border-color: var(--accent); } a.chip.off { color: var(--muted); }
+a.chip[aria-current] { background: var(--accent); border-color: var(--accent); color: #fff; }
+.mrow.fx { grid-template-columns: minmax(110px, auto) 1fr; }

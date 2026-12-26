@@ -103,6 +103,18 @@ class Profiles:
             out[c] = {"n": t["n"], "ab": FOOT_AB.get(c, t["ab"]) if self.d["sport"] == "football" else t["ab"], "c1": m["c1"], "c2": m["c2"], "fg": m["fg"]}
         return out
 
+    def round(self):
+        """Επόμενη αγωνιστική: ο επόμενος αγώνας κάθε ομάδας, έως 3 μέρες μετά τον πρώτο. -> [{d, tm, h, a, hn, an}]"""
+        T, out = self.team_info(), {}
+        for t, g in self.next_games().items():
+            h, a = (t, g["o"]) if g["h"] else (g["o"], t)
+            if h in T and a in T:
+                out[g["d"], h, a] = {"d": g["d"], "tm": g["tm"], "h": h, "a": a, "hn": T[h]["n"], "an": T[a]["n"]}
+        if not out:
+            return []
+        lim = (date.fromisoformat(min(k[0] for k in out)) + timedelta(days=3)).isoformat()
+        return sorted((g for g in out.values() if g["d"] <= lim), key=lambda g: (g["d"], g["tm"] or "", g["hn"]))
+
     def search_rows(self, players):
         """[τύπος, λίγκα, κωδικός, όνομα, ομάδα, βάρος για τη σειρά]"""
         T = self.team_info()
@@ -440,7 +452,7 @@ class FootProfiles(Profiles):
 
 def build_all(basket, foot, to_athens, espn_dir):
     """basket: [(code, BasketLeague, dash)], foot: [(div, FootLeague, dash)]. Μία λίγκα με πρόβλημα δεν σταματά τις άλλες."""
-    rows = []
+    rows, nxt = [], {}
     B = []
     for code, lg, d in basket:
         try:
@@ -450,13 +462,18 @@ def build_all(basket, foot, to_athens, espn_dir):
     for b in B:
         try:
             rows += b.build(B)
+            nxt[b.code] = b.round()
         except Exception as ex:
             print(f"  προφίλ {b.code}: σφάλμα {ex!r}")
     for div, lg, d in foot:
         try:
-            rows += FootProfiles(div, lg, d, to_athens, espn_dir).build()
+            f = FootProfiles(div, lg, d, to_athens, espn_dir)
+            rows += f.build()
+            nxt[div] = f.round()
         except Exception as ex:
             print(f"  προφίλ {div}: σφάλμα {ex!r}")
+    nxt = {k: v for k, v in nxt.items() if v}
     p = SITE_DATA / "search.json"
     p.write_text(json.dumps(rows, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print(f"  search.json: {len(rows)} ομάδες και παίκτες, {p.stat().st_size / 1024:.0f} KB")
+    return nxt
