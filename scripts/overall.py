@@ -51,6 +51,7 @@ SUB_KEYS = [k for k, _, _ in SUB]
 # γκαρντ-σκόρερ που δεν κλέβουν και δεν παίρνουν ριμπάουντ (π.χ. Matt Morgan 83 -> 63).
 GUARD_ROLES = ["Σουτέρ spot-up", "Σκόρερ γκαρντ", "Οργανωτής", "Αμυντικός περιφέρειας"]
 CAP_KEYS, CAP = ["r_def", "r_reb"], 0.25
+SOFT = 85.0
 ALPHA_G = [1, 3, 10, 30, 100]       # ποινή ridge στα κοινά βάρη
 ALPHA_R = [10, 30, 100, 300, 1000]  # ποινή στις διορθώσεις ανά ρόλο (μεγάλη = ίδια βάρη για όλους)
 
@@ -206,7 +207,10 @@ def to_scale(v: pd.Series, qual: pd.Series, comp: str) -> tuple[pd.Series, pd.Se
     off, scale = LEAGUE_OFFSET.get(comp, 0.0), LEAGUE_SCALE.get(comp, 1.0)
     q = v[qual]
     zz = (v - q.mean()) / (q.std() + 1e-9)
-    rating = np.round(np.clip(RATING_MID + RATING_SD * (scale * zz + off), 40, 99))
+    x = RATING_MID + RATING_SD * (scale * zz + off)
+    # πάνω από SOFT η κλίμακα «μαλακώνει» προς το 99 αντί να κόβεται: αλλιώς στο NBA μια ντουζίνα παίκτες έβγαιναν ίσοι, 99
+    x = np.where(x > SOFT, SOFT + (99 - SOFT) * (1 - np.exp(-(x - SOFT) / (99 - SOFT))), x)
+    rating = pd.Series(np.round(np.clip(x, 40, 99)), index=v.index)
     qs = np.sort(q.to_numpy(float))
     pc = np.round(100 * np.searchsorted(qs, v.to_numpy(float), side="right") / max(len(qs), 1))
     return rating, pc
@@ -238,6 +242,8 @@ def main(dry: bool = False):
         print(f"  {role:24s} " + " ".join(f"{k[2:]}{v:+.2f}" for k, v in ws.items()))
     if not dry:
         write(P, info, W)
+        import player_cards
+        player_cards.main()
     return P, info, W
 
 

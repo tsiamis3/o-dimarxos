@@ -88,25 +88,25 @@ class SearchIndex {
 class SiteSearch {
   static index = null;
   static load() { return (this.index ||= getJSON("data/search.json?v=__BUILD__").then((r) => new SearchIndex(r)).catch(() => null)); }
-  constructor(host) {
+  constructor(host, { ph = "Ομάδα ή παίκτης…", id = "srch-list", key = true } = {}) {
     this.el = document.createElement("div");
     this.el.className = "srch";
-    this.el.innerHTML = `<input type="search" placeholder="Ομάδα ή παίκτης…" aria-label="Αναζήτηση ομάδας ή παίκτη" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="search"
-      role="combobox" aria-expanded="false" aria-controls="srch-list"><div class="sres" id="srch-list" role="listbox" hidden></div>`;
+    this.el.innerHTML = `<input type="search" placeholder="${ph}" aria-label="${ph}" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="search"
+      role="combobox" aria-expanded="false" aria-controls="${id}"><div class="sres" id="${id}" role="listbox" hidden></div>`;
     host.appendChild(this.el);
     this.inp = $("input", this.el); this.box = $(".sres", this.el); this.at = 0; this.hits = [];
     this.inp.addEventListener("focus", () => { SiteSearch.load(); if (this.inp.value) this.run(); });
     this.inp.addEventListener("input", () => this.run());
     this.inp.addEventListener("keydown", (e) => this.key(e));
     document.addEventListener("click", (e) => { if (!this.el.contains(e.target)) this.hide(); });
-    document.addEventListener("keydown", (e) => { if (e.key === "/" && !/INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName)) { e.preventDefault(); this.inp.focus(); } });
+    if (key) document.addEventListener("keydown", (e) => { if (e.key === "/" && !/INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName)) { e.preventDefault(); this.inp.focus(); } });
   }
   hide() { this.box.hidden = true; this.inp.setAttribute("aria-expanded", "false"); }
   async run() {
     const text = this.inp.value, ix = await SiteSearch.load();
     if (text !== this.inp.value) return;
     if (text.trim().length < 2) return this.hide();
-    this.hits = ix ? ix.find(text) : []; this.at = 0; this.draw(ix);
+    this.hits = ix ? this.pick(ix, text) : []; this.at = 0; this.draw(ix);
   }
   draw(ix) {
     this.box.hidden = false; this.inp.setAttribute("aria-expanded", "true");
@@ -114,6 +114,7 @@ class SiteSearch {
         <span class="sn"><b>${esc(r.n)}</b><small>${r.type === "t" ? "Ομάδα" : esc(r.team)}</small></span><span class="tag">${esc(lgName(r.lg))}</span></a>`).join("")
       : `<div class="empty">${ix ? "Δεν βρέθηκε ομάδα ή παίκτης." : "Η αναζήτηση δεν φόρτωσε."}</div>`;
   }
+  pick(ix, text) { return ix.find(text); }
   url(r) { return r.type === "t" ? teamUrl(r.lg, r.id) : playerUrl(r.lg, r.id); }
   key(e) {
     if (e.key === "Escape") { this.hide(); return; }
@@ -123,5 +124,11 @@ class SiteSearch {
     e.preventDefault(); this.at = (this.at + d + this.hits.length) % this.hits.length; this.draw(true);
     $$("a", this.box)[this.at]?.scrollIntoView({ block: "nearest" });
   }
+}
+/** επιλογή δεύτερου παίκτη μπάσκετ για σύγκριση: ανοίγει την ίδια σελίδα με &vs=λίγκα:κωδικός */
+class PlayerPicker extends SiteSearch {
+  constructor(host, lg, id) { super(host, { ph: "Σύγκριση με παίκτη…", id: "cmp-list", key: false }); this.lg = lg; this.id = id; }
+  pick(ix, text) { return ix.find(text, 60).filter((r) => r.type === "p" && LEAGUES[r.lg]?.s === "basket" && !(r.lg === this.lg && r.id === this.id)).slice(0, 8); }
+  url(r) { return `${playerUrl(this.lg, this.id)}&vs=${encodeURIComponent(r.lg + ":" + r.id)}#rate`; }
 }
 new SiteSearch($(".top .wrap"));

@@ -24,6 +24,7 @@ import pandas as pd
 import shots_agg
 import team_meta
 from config import RAW_DIR, SITE_DATA
+from player_cards import OUT as CARDS
 from player_registry import link
 
 # P(παίζει στον επόμενο | k σερί απουσίες). Μπάσκετ: E, U, GBL, NBA. Ποδόσφαιρο: P(στην αποστολή), 6 πρωταθλήματα
@@ -132,6 +133,7 @@ class BasketProfiles(Profiles):
 
     def __init__(self, code, lg, dash, to_athens):
         super().__init__(code, dash, to_athens)
+        self.cards = None
         self.lg = lg                                   # BasketLeague: games, box, season
         self.mm = MINUTES["NBA" if code == "NBA" else "EU"]
         self.box = self._box() if lg.box is not None else None
@@ -285,6 +287,19 @@ class BasketProfiles(Profiles):
                             "why": f"{STATUS_GR.get(str(x.status).lower(), x.status)} (λίστα ESPN), χωρίς αγώνα φέτος"})
         return out
 
+    def add_cards(self, players):
+        """Βαθμολογίες, ραντάρ και ρόλος (player_cards.py) πάνω στους παίκτες· self.cards: ονόματα αξόνων και ρόλων."""
+        if not CARDS.exists():
+            return
+        from build_dashboard import out_name
+        c = json.loads(CARDS.read_text(encoding="utf-8")).get(self.code)
+        if not c or c["meta"]["season"] != self.lg.season:      # νέα σεζόν: περιμένουμε τα καινούργια
+            return
+        self.cards = c["meta"]
+        for p in players:
+            if x := c["players"].get(p["id"]):
+                p["rt"] = {**x, "sim": [[out_name(s[0]), *s[1:]] for s in x["sim"]]}
+
     def next_games(self):
         up = {}
         for g in self.d["upcoming"]:
@@ -314,6 +329,7 @@ class BasketProfiles(Profiles):
                 a = [x for x in twin.get(self.uid.get((self.code, p["id"])), []) if x[0] != self.code]
                 if a:
                     p["also"] = a
+            self.add_cards(P)
             shot = shots_agg.build(self.code, self.lg.season)
             B = self.box[self.box["min"] > 0]
             logs = {pid: [[x.date, x.opp, x.home, int(x.ts_), int(x.os_), int(float(x.IsStarter or 0)) if pd.notna(x.IsStarter) else 0]
@@ -322,7 +338,7 @@ class BasketProfiles(Profiles):
         self.write(f"prof_{self.code}.json", {
             "code": self.code, "sport": "basket", "season": self.lg.season, "updated": self.d["updated"],
             "src": "injury" if self.inj else "history", "inj_at": self.inj_at, "green": self.mm["green"], "hit": self.mm["hit"],
-            "base": self.mm["base"], "play": PLAY["basket"], "shots": bool(self.box is not None and shot), "teams": T, "players": P})
+            "base": self.mm["base"], "play": PLAY["basket"], "shots": bool(self.box is not None and shot), "cards": self.cards, "teams": T, "players": P})
         return self.search_rows(P)
 
 

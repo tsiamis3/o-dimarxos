@@ -275,3 +275,16 @@ ul.why { margin: 0; padding-left: 18px; display: grid; gap: 6px; font-size: 14px
 a.chip:hover { text-decoration: none; border-color: var(--accent); } a.chip.off { color: var(--muted); }
 a.chip[aria-current] { background: var(--accent); border-color: var(--accent); color: #fff; }
 .mrow.fx { grid-template-columns: minmax(110px, auto) 1fr; }
+
+/* ----------------------------------------------------------------- βαθμολογία και ραντάρ παίκτη */
+.rt { margin-top: 0; } .rt h3 { margin: 12px 0 6px; } .rt p { margin: 8px 0; }
+.ovrs { display: flex; flex-wrap: wrap; gap: 10px 24px; }
+.ovr { display: flex; align-items: center; gap: 10px; } .ovr > b { font: 800 44px/1 var(--font-display); font-variant-numeric: tabular-nums; padding-left: 10px; border-left: 5px solid var(--c1); } .ovr.b > b { border-color: var(--c2); }
+.ovr span { font-weight: 700; } .ovr small { display: block; font-weight: 400; color: var(--muted); }
+.subs { display: grid; grid-template-columns: minmax(96px, 130px) 1fr auto; gap: 9px 10px; align-items: center; font-size: 13px; margin-top: 12px; }
+.subs .num { text-align: right; } .subs .vs { color: var(--muted); font-weight: 600; }
+.tr2 { position: relative; background: var(--surface-2); border-radius: 4px; } .tr2 i { display: block; height: 12px; border-radius: 4px; background: var(--c1); opacity: .8; }
+.tr2.two i { height: 7px; } .tr2 i.v { background: var(--c2); margin-top: 2px; } .tr2 u { position: absolute; top: -3px; bottom: -3px; border-left: 2px solid var(--fg); opacity: .5; }
+#cmp .srch { width: 100%; margin-bottom: 10px; } #cmp .sres { left: 0; right: 0; width: 100%; }
+#rate { scroll-margin-top: 110px; }
+.sims > div { display: grid; grid-template-columns: 1fr auto 44px; gap: 10px; font-size: 13px; padding: 5px 0; border-bottom: 1px solid var(--line); } .sims .num { text-align: right; } .sims > div:last-child { border: 0; }

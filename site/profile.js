@@ -110,6 +110,25 @@ class Charts {
     return `<svg class="ch" width="${W}" height="${h}" viewBox="0 0 ${W} ${h}" role="img">${g}</svg>`;
   }
 
+  /** ραντάρ. axes: [σύντομο όνομα], series: [{v: [0–100 ή null], c: χρώμα, n: όνομα, ref: 1 = διακεκομμένη αναφορά, tip: (i) => κείμενο}] */
+  static radar(W, axes, series) {
+    const w = Math.min(W, 460), h = w * .84, cx = w / 2, cy = h / 2 + 4, R = Math.min(w * .3, h * .37), n = axes.length;
+    const at = (i, r) => { const a = -Math.PI / 2 + (2 * Math.PI * i) / n; return [cx + r * Math.cos(a), cy + r * Math.sin(a)]; };
+    const poly = (f) => axes.map((_, i) => at(i, f(i)).map((v) => v.toFixed(1)).join(",")).join(" ");
+    let g = "";
+    for (const k of [25, 50, 75, 100]) g += `<polygon points="${poly(() => (R * k) / 100)}" fill="none" stroke="var(--line)" stroke-width="${k === 100 ? 1.4 : 1}"/>`;
+    axes.forEach((a, i) => {
+      const [x, y] = at(i, R), [lx, ly] = at(i, R + 12), dx = lx - cx;
+      g += `<line x1="${cx}" y1="${cy}" x2="${x}" y2="${y}" stroke="var(--line)"/>`;
+      const L = a.length > 11 && a.includes(" ") ? [a.slice(0, a.lastIndexOf(" ")), a.slice(a.lastIndexOf(" ") + 1)] : [a], y0 = ly + (ly < cy - R * .5 ? -(L.length - 1) * 12 : ly > cy + R * .5 ? 8 : 0);
+      g += L.map((t, j) => `<text x="${lx}" y="${y0 + 3 + j * 12}" text-anchor="${Math.abs(dx) < 8 ? "middle" : dx > 0 ? "start" : "end"}">${esc(t)}</text>`).join("");
+    });
+    for (const s of series) g += `<polygon points="${poly((i) => (R * Math.max(2, s.v[i] ?? 0)) / 100)}" fill="${s.ref ? "none" : s.c}" fill-opacity=".2" stroke="${s.c}" stroke-width="${s.ref ? 1.5 : 2}" stroke-linejoin="round"${s.ref ? ' stroke-dasharray="4 4"' : ""}/>`;
+    for (const s of series) if (!s.ref) axes.forEach((_, i) => { const [x, y] = at(i, (R * Math.max(2, s.v[i] ?? 0)) / 100); g += `<circle cx="${x}" cy="${y}" r="4" fill="${s.c}" stroke="var(--surface)" stroke-width="1.5"/>`; });
+    axes.forEach((a, i) => { const [x, y] = at(i, R * .72); g += `<circle cx="${x}" cy="${y}" r="${R * .3}" fill="transparent"${tip(`${a}: ` + series.map((s) => `${s.n} ${s.v[i] ?? "–"}`).join(" · "))}/>`; });
+    return `<svg class="ch" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img" aria-label="${esc(series.map((s) => s.n + ": " + axes.map((a, i) => `${a} ${s.v[i] ?? "–"}`).join(", ")).join(". "))}">${g}</svg>`;
+  }
+
   /** χάρτης σουτ: μέγεθος εξαγώνου = συχνότητα, χρώμα = ευστοχία σε σχέση με τη λίγκα στο ίδιο σημείο */
   static shots(W, S, pid, nba) {
     const mine = S.players[pid]; if (!mine?.length) return `<div class="empty">Χωρίς σουτ.</div>`;
@@ -133,6 +152,7 @@ class Charts {
 // ----------------------------------------------------------------------------- κοινή βάση των δύο σελίδων
 class ProfilePage {
   constructor(D, F) {
+    for (const p of F.players) p.ovr = p.rt?.o ?? null;
     this.D = D; this.F = F; this.code = F.code; this.foot = F.sport === "football"; this.ch = new Charts();
     this.byId = Object.fromEntries(F.players.map((p) => [p.id, p]));
   }
@@ -196,7 +216,7 @@ class TeamPage extends ProfilePage {
   }
   cols() {
     return this.foot ? [["gp", "Αγ.", (v) => v, "Συμμετοχές"], ["min", "Λεπτά", f1, "Μέσος όρος στις αποστολές που ήταν"], ["em", "Αναμ.", (v) => (v ? f1(v) : "0"), "Αναμενόμενα λεπτά στον επόμενο"], ["g", "Γκολ", (v) => v], ["a", "Ασίστ", (v) => v], ["sh", "Σουτ", (v) => v], ["sot", "Εστία", (v) => v, "Σουτ στην εστία"], ["yc", "Κίτρ.", (v) => v], ["rc", "Κόκκ.", (v) => v]]
-      : [["gp", "Αγ.", (v) => v, "Αγώνες"], ["min", "Λεπτά", f1, "Μέσος όρος"], ["em", "Αναμ.", (v) => (v ? f1(v) : "0"), "Αναμενόμενα λεπτά στον επόμενο"], ["pts", "Πόντ.", f1], ["reb", "Ριμπ.", f1], ["ast", "Ασίστ", f1], ["stl", "Κλεψ.", f1], ["blk", "Κοψ.", f1], ["pir", "PIR", f1, "Αξιολόγηση"], ["ts", "TS%", P1, "Αποτελεσματικότητα στο σουτ"], ["p3", "3π%", P1], ["usg", "Usage", P1, "Μερίδιο φάσεων όταν είναι στο γήπεδο"]];
+      : [...(this.F.cards ? [["ovr", "Βαθμ.", (v) => `<b>${v}</b>`, "Συνολική βαθμολογία, έως 99"]] : []), ["gp", "Αγ.", (v) => v, "Αγώνες"], ["min", "Λεπτά", f1, "Μέσος όρος"], ["em", "Αναμ.", (v) => (v ? f1(v) : "0"), "Αναμενόμενα λεπτά στον επόμενο"], ["pts", "Πόντ.", f1], ["reb", "Ριμπ.", f1], ["ast", "Ασίστ", f1], ["stl", "Κλεψ.", f1], ["blk", "Κοψ.", f1], ["pir", "PIR", f1, "Αξιολόγηση"], ["ts", "TS%", P1, "Αποτελεσματικότητα στο σουτ"], ["p3", "3π%", P1], ["usg", "Usage", P1, "Μερίδιο φάσεων όταν είναι στο γήπεδο"]];
   }
   table() {
     const cnt = (k) => this.roster.filter((p) => p.s === k).length, C = this.cols();
@@ -258,8 +278,8 @@ class TeamPage extends ProfilePage {
 
 // ============================================================================= ΠΑΙΚΤΗΣ
 class PlayerPage extends ProfilePage {
-  constructor(D, F, id, logs, shots) {
-    super(D, F); this.p = this.byId[id]; this.shots = shots; this.samePos = false;
+  constructor(D, F, id, logs, shots, vs) {
+    super(D, F); this.p = this.byId[id]; this.shots = shots; this.vs = vs; this.radar = "style"; this.samePos = false;
     this.L = (logs?.logs[id] || []).map((r) => Object.fromEntries(logs.cols.map((c, i) => [c, r[i]])));
     this.keeper = this.p.pos === "Τερματοφύλακας"; this.stat = this.foot ? (this.keeper ? "sv" : "min") : "pts";
     const mg = Math.max(...F.players.map((x) => x.gp));
@@ -269,12 +289,48 @@ class PlayerPage extends ProfilePage {
     const p = this.p; document.title = `${p.n} · ${this.tn(p.t)}`;
     if (!this.L.length) { el.innerHTML = `${this.head()}<div class="card empty">Δεν έχει αγωνιστεί φέτος σε αυτή τη λίγκα.</div>`; this.foota(); return; }
     el.innerHTML = `${this.head()}
+      ${this.F.cards ? `<div id="rate">${this.sec("Βαθμολογία και στιλ", "", this.rating())}</div>` : ""}
       ${this.sec("Ανά αγώνα", "", `<div class="card" id="tr">${this.trend()}</div>`)}
       ${this.sec("Σε σύγκριση με τη λίγκα", "", `<div class="card" id="pct">${this.percentiles()}</div>`)}
       <div class="duo">${this.cloud()}${this.court()}</div>
       ${this.sec("Πού αποδίδει", "μέσοι όροι ανά κατηγορία αγώνα", this.splits())}
       ${this.sec("Αγώνες", `${this.L.length} φέτος`, this.log())}`;
     this.ch.draw(); this.foota();
+    if ($("#cmp")) new PlayerPicker($("#cmp"), this.code, p.id);
+    if (location.hash === "#rate") $("#rate")?.scrollIntoView();
+  }
+  /** κάρτα βαθμολογίας: συνολική, επιμέρους, ρόλος, ραντάρ (στιλ / ποιότητα) και σύγκριση με δεύτερο παίκτη (vs: {p, F}) */
+  rating() {
+    const p = this.p, r = p.rt, C = this.F.cards, V = this.vs, v = V?.p.rt;
+    if (!r) return `<div class="card empty">Χρειάζονται περισσότερα λεπτά για βαθμολογία και ραντάρ.</div>`;
+    const Q = this.F.players.filter((x) => x.rt?.q), rk = (a) => 1 + a.filter((x) => x.rt.o > r.o).length, role = C.roles[r.role[0][0]], same = Q.filter((x) => x.rt.role[0][0] === r.role[0][0]);
+    const W = (x) => Math.max(3, ((x - 40) / 59) * 100), avg = C.subs.map((_, i) => mean(Q.map((x) => x.rt.r[i]).filter(isNum)));
+    const bars = C.subs.map((n, i) => (r.r[i] == null ? "" : `<span class="sl">${n}</span><div class="tr2${v ? " two" : ""}"${tip(`${n}: ${p.n} ${r.r[i]}${v ? ` · ${V.p.n} ${v.r[i] ?? "–"}` : ""} · μ.ο. λίγκας ${Math.round(avg[i])}`)}><i style="width:${W(r.r[i])}%"></i>${v ? `<i class="v" style="width:${v.r[i] == null ? 0 : W(v.r[i])}%"></i>` : ""}<u style="left:${W(avg[i])}%"></u></div><b class="num">${r.r[i]}${v ? `<span class="vs"> / ${v.r[i] ?? "–"}</span>` : ""}</b>`)).join("");
+    const mix = r.role.length > 1 ? ` <span class="muted">(και ${esc(C.roles[r.role[1][0]].n)})</span>` : "";
+    const big = (x, lg, cls) => `<div class="ovr ${cls}"><b>${x.rt ? x.rt.o : "–"}</b><span>${esc(x.n)}<small>${esc(lgName(lg))}</small></span></div>`;
+    return `<div class="duo rt"><div class="card">
+        <div class="ovrs">${big(p, this.code, "a")}${V ? big(V.p, V.F.code, "b") : ""}</div>
+        <p>${r.q ? `<b>${rk(Q)}ος</b> από ${Q.length} στη λίγκα και <b>${rk(same)}ος</b> από ${same.length} στον ρόλο του.` : `<span class="warn">Λίγα λεπτά φέτος: βγαίνει κυρίως από προηγούμενες σεζόν.</span>`}</p>
+        <p><b>${esc(role.n)}</b>${mix}<br><span class="muted small">${esc(role.d)}</span></p>
+        ${r.tags.length ? `<div class="chips">${r.tags.map((i) => `<span class="badge acc">${esc(C.tags[i])}</span>`).join("")}</div>` : ""}
+        <div class="subs">${bars}</div><p class="muted small">Η κάθετη γραμμή είναι ο μέσος όρος της λίγκας.</p></div>
+      <div class="card"><div id="cmp"></div>${V ? `<p class="small">Σύγκριση με <a href="${playerUrl(V.F.code, V.p.id)}">${esc(V.p.n)}</a> · <a href="${playerUrl(this.code, p.id)}#rate">καθαρισμός</a>${v ? "" : ` <span class="warn">Δεν έχει αρκετά λεπτά για βαθμολογία.</span>`}</p>` : ""}
+        <div id="rad">${this.radarBox()}</div>
+        <h3>Πιο όμοιοι στο στιλ</h3><div class="sims">${r.sim.map(([n, l, s, k, id]) => `<div><span>${s === C.season && LEAGUES[l] ? `<a href="${playerUrl(l, id)}">${esc(n)}</a>` : esc(n)}</span><span class="muted">${esc(lgName(l))} ${s}-${String(s + 1).slice(2)}</span><b class="num">${k}%</b></div>`).join("")}</div></div></div>
+      <details class="how"><summary>Πώς βγαίνει η βαθμολογία</summary><p>Κάθε επιμέρους βαθμός συνδυάζει πόσο συχνά κάνει κάτι και πόσο καλά, σε σχέση με τη λίγκα. Η συνολική τα ζυγίζει ανάλογα με τον ρόλο του, και μετρούν και οι προηγούμενες σεζόν του (φετινό μερίδιο: ${pc(r.sh)}). Οι λίγκες έχουν διορθωθεί για το επίπεδό τους, ώστε να συγκρίνονται μεταξύ τους κατά προσέγγιση.</p>
+        <p>Στον έλεγχο με EuroLeague και EuroCup εξηγεί περίπου το ${pc(C.r2)} της πραγματικής επιρροής των παικτών στο σκορ. Η <b>άμυνα</b> βγαίνει μόνο από κλεψίματα, κοψίματα και φάουλ, οπότε είναι το πιο χονδρικό κομμάτι.${this.code === "GBL" ? " Στην GBL δεν υπάρχουν θέσεις σουτ, γι’ αυτό λείπουν η μέση απόσταση και το «δικό του σουτ», και το «Τελείωμα» είναι λιγότερο ακριβές." : ""}</p></details>`;
+  }
+  radarBox() {
+    const p = this.p, r = p.rt, C = this.F.cards, V = this.vs, v = V?.p.rt, st = this.radar === "style", role = C.roles[r.role[0][0]];
+    const val = (x) => (st ? x.ax : x.r.map((k) => (k == null ? null : Math.round(((k - 40) / 59) * 100)))), nm = st ? C.short : C.subs;
+    const I = nm.map((_, i) => i).filter((i) => val(r)[i] != null && (!v || val(v)[i] != null)), cut = (a) => I.map((i) => a[i]);
+    const Q = this.F.players.filter((x) => x.rt?.q), avg = nm.map((_, i) => Math.round(mean(Q.map((x) => val(x.rt)[i]).filter(isNum)) ?? 0));
+    const S = v ? [{ v: cut(val(r)), c: "var(--c1)", n: p.n }, { v: cut(val(v)), c: "var(--c2)", n: V.p.n }]
+      : [{ v: cut(st ? role.c : avg), c: "var(--muted)", n: st ? `τυπικός «${role.n}»` : "μ.ο. λίγκας", ref: 1 }, { v: cut(val(r)), c: "var(--c1)", n: p.n }];
+    return `<div class="chips"><button class="chip" data-rad="style" aria-pressed="${st}">Στιλ</button><button class="chip" data-rad="skill" aria-pressed="${!st}">Ποιότητα</button></div>
+      <p class="muted small">${st ? "Πώς παίζει, όχι πόσο καλός είναι: πόσο συχνά κάνει το καθένα σε σχέση με τους άλλους παίκτες." : "Πόσο καλός είναι σε κάθε κομμάτι, από τις επιμέρους βαθμολογίες."}</p>
+      <div class="lgd">${S.map((s) => `<span><i class="${s.ref ? "ds" : ""}" ${s.ref ? "" : `style="background:${s.c}"`}></i>${esc(s.n)}</span>`).join("")}</div>
+      ${this.ch.slot("rad", (W) => Charts.radar(W, cut(nm), S))}`;
   }
   head() {
     const p = this.p, T = this.F.teams[p.t] || {}, bio = [p.pos, p.age ? p.age + " ετών" : "", p.h ? (p.h / 100).toFixed(2) + " μ." : ""].filter(Boolean).join(" · ");
@@ -338,6 +394,8 @@ class PlayerPage extends ProfilePage {
     return `<div class="card ros"><div class="tbl"><table><thead><tr><th>Αγώνας</th>${C.map(([, l]) => `<th class="n">${l}</th>`).join("")}${this.foot ? "" : `<th class="n">Σουτ</th><th class="n">3π</th>`}</tr></thead><tbody>${[...this.L].reverse().map((g) => `<tr><td>${g.h ? "" : "@ "}${this.link(g.o)}<small><b class="${g.ts > g.os ? "good" : g.ts < g.os ? "bad" : ""}">${g.ts > g.os ? "Ν" : g.ts < g.os ? "Η" : "Ι"}</b> ${g.ts}-${g.os} · ${esc(shortDate(g.d))}</small></td>${C.map(([k]) => `<td class="n">${k === "pm" ? sg(g[k], 0) : isNum(g[k]) ? Math.round(g[k]) : "–"}</td>`).join("")}${this.foot ? "" : sh(g)}</tr>`).join("")}</tbody></table></div></div>`;
   }
   click(e) {
+    const r = e.target.closest("[data-rad]");
+    if (r) { this.radar = r.dataset.rad; $("#rad").innerHTML = this.radarBox(); this.ch.draw("rad"); return; }
     const s = e.target.closest("[data-stat]"), q = e.target.closest("[data-pos]");
     if (s) { this.stat = s.dataset.stat; $("#tr").innerHTML = this.trend(); this.ch.draw("tr"); }
     if (q) { this.samePos = q.dataset.pos === "1"; $("#pct").innerHTML = this.percentiles(); }
@@ -357,7 +415,11 @@ class PlayerPage extends ProfilePage {
   if (isTeam) { if (!F.teams[id]) return gone("Η ομάδα δεν βρέθηκε."); page = new TeamPage(D, F, id); }
   else {
     if (!F.players.some((p) => p.id === id)) return gone("Ο παίκτης δεν βρέθηκε στη φετινή σεζόν.");
-    page = new PlayerPage(D, F, id, logs, F.shots ? await J(`shots_${l}${F.season}`) : null);
+    // &vs=E:P003469: δεύτερος παίκτης, και από άλλη λίγκα
+    const [vl, vp] = (q.get("vs") || "").split(":"), ok = F.cards && vp && LEAGUES[vl]?.s === "basket" && !(vl === l && vp === id);
+    const [shots, VF] = await Promise.all([F.shots ? J(`shots_${l}${F.season}`) : null, !ok ? null : vl === l ? F : J("prof_" + vl)]);
+    const vsp = VF?.players.find((p) => p.id === vp);
+    page = new PlayerPage(D, F, id, logs, shots, vsp ? { p: vsp, F: VF } : null);
   }
   new Tip(); page.render(el); el.addEventListener("click", (e) => page.click(e));
 })();
