@@ -1,87 +1,77 @@
 {
-"NBA|2026-12-26|MIN|OKC": {
-"hash": "7daf6a8c8a66",
-"t": "Minnesota Timberwolves (5η, 21-10, εντός 10-7) – Oklahoma City Thunder (14η, 16-14, εκτός 8-9). Φόρμα στα τελευταία 5: Minnesota Timberwolves 2 νίκες, Oklahoma City Thunder 3 νίκες. Στο πρώτο φετινό ματς: Oklahoma City Thunder – Minnesota Timberwolves 106-113. Εκτός Minnesota Timberwolves: Anthony Edwards, Jonathan Kuminga, Terrence Shannon Jr., Bones Hyland. Εκτός Oklahoma City Thunder: Ajay Mitchell, Jalen Williams, Chet Holmgren. Το μοντέλο προτιμά Minnesota Timberwolves (64%, σκορ περίπου 115-110), όσο περίπου και η αγορά. Στους tipsters, 8 από 16 tipsters του OLBG επιλέγουν OKC Thunder. Το Betarades προτείνει «Θάντερ +5.5 (1.87)». Επιλογή με αξία κατά το μοντέλο: over 223.5 πόντων σε απόδοση 1.93.",
-"src": "template"
-},
-"NBA|2026-12-26|GS|DEN": {
-"hash": "35a753f3cf2c",
-"t": "Golden State Warriors (16η, 15-15, εντός 10-3) – Denver Nuggets (11η, 16-12, εκτός 11-6). Φόρμα στα τελευταία 5: Golden State Warriors μόνο μία νίκη, Denver Nuggets 3 νίκες. Στο πρώτο φετινό ματς: Golden State Warriors – Denver Nuggets 142-117. Εκτός Golden State Warriors: De'Anthony Melton. Εκτός Denver Nuggets: Rui Hachimura, DeMar DeRozan. Το μοντέλο προτιμά Denver Nuggets (61%, σκορ περίπου 116-120), όσο περίπου και η αγορά. Στους tipsters, 12 από 24 tipsters του OLBG επιλέγουν DEN Nuggets. Το Betarades προτείνει «Σάντος under 9.5 πόντοι (1.75)».",
-"src": "template"
-},
 "NBA|2026-12-26|WSH|POR": {
-"hash": "657f9ac5670a",
-"t": "Washington Wizards (25η, 11-20, εντός 6-9) – Portland Trail Blazers (13η, 17-13, εκτός 10-7). Φόρμα στα τελευταία 5: Washington Wizards 2 νίκες, Portland Trail Blazers 2 νίκες. Εκτός Washington Wizards: Justin Champagnie. Εκτός Portland Trail Blazers: Damian Lillard. Το μοντέλο προτιμά Portland Trail Blazers (69%, σκορ περίπου 109-115), όσο περίπου και η αγορά. Επιλογή με αξία κατά το μοντέλο: over 223.5 πόντων σε απόδοση 1.94.",
+"hash": "cc53b484d6c2",
+"t": "Washington Wizards (25η, 11-20, εντός 6-9) – Portland Trail Blazers (13η, 17-13, εκτός 10-7). Φόρμα στα τελευταία 5: Washington Wizards 2 νίκες, Portland Trail Blazers 2 νίκες. Εκτός Washington Wizards: Justin Champagnie. Εκτός Portland Trail Blazers: Damian Lillard. Το μοντέλο προτιμά Portland Trail Blazers (69%, σκορ περίπου 109-115), όσο περίπου και η αγορά. Στους tipsters, 2 από 3 tipsters του OLBG επιλέγουν WAS Wizards. Επιλογή με αξία κατά το μοντέλο: over 223.5 πόντων σε απόδοση 1.94.",
 "src": "template"
 },
 "NBA|2026-12-26|ATL|CHA": {
-"hash": "dbae514adc61",
-"t": "Atlanta Hawks (9η, 18-11, εντός 8-6) – Charlotte Hornets (23η, 11-18, εκτός 3-9). Φόρμα στα τελευταία 5: Atlanta Hawks 3 νίκες, Charlotte Hornets 4 νίκες. Στο πρώτο φετινό ματς: Atlanta Hawks – Charlotte Hornets 111-97. Εκτός Atlanta Hawks: Jalen Johnson, CJ McCollum, Aaron Wiggins. Εκτός Charlotte Hornets: Coby White, Moussa Diabate. Το μοντέλο προτιμά Atlanta Hawks (61%, σκορ περίπου 110-106), όσο περίπου και η αγορά.",
+"hash": "4ca9113ead54",
+"t": "Atlanta Hawks (9η, 18-11, εντός 8-6) – Charlotte Hornets (23η, 11-18, εκτός 3-9). Φόρμα στα τελευταία 5: Atlanta Hawks 3 νίκες, Charlotte Hornets 4 νίκες. Στο πρώτο φετινό ματς: Atlanta Hawks – Charlotte Hornets 111-97. Εκτός Atlanta Hawks: Jalen Johnson, CJ McCollum, Aaron Wiggins. Εκτός Charlotte Hornets: Coby White, Moussa Diabate. Το μοντέλο προτιμά Atlanta Hawks (61%, σκορ περίπου 110-106), όσο περίπου και η αγορά. Στους tipsters, 2 από 2 tipsters του OLBG επιλέγουν CHA Hornets. Επιλογή με αξία κατά το μοντέλο: νίκη Charlotte Hornets σε απόδοση 2.70.",
 "src": "template"
 },
 "E0|2026-12-26|Aston Villa|Leeds": {
-"hash": "13a5b76faeda",
-"t": "Aston Villa (7η, 25 βαθμοί) – Leeds (5η, 27 βαθμοί). Φόρμα στα τελευταία 5: Aston Villa 3 νίκες, Leeds 3 νίκες. Το μοντέλο προτιμά Aston Villa (44%, σκορ περίπου 1.6-1.2), όσο περίπου και η αγορά. Στους tipsters, 39 από 82 tipsters του OLBG επιλέγουν Aston Villa. Το Betarades προτείνει «Goal/Goal & Over 2.5 (2.15)».",
+"hash": "50c666847003",
+"t": "Aston Villa (7η, 25 βαθμοί) – Leeds (5η, 27 βαθμοί). Φόρμα στα τελευταία 5: Aston Villa 3 νίκες, Leeds 3 νίκες. Το μοντέλο προτιμά Aston Villa (44%, σκορ περίπου 1.6-1.2), όσο περίπου και η αγορά. Στους tipsters, 54 από 107 tipsters του OLBG επιλέγουν Aston Villa. Το Betarades προτείνει «Goal/Goal & Over 2.5 (2.15)».",
 "src": "template"
 },
 "E0|2026-12-26|Everton|Sunderland": {
-"hash": "65d68ff64e64",
-"t": "Everton (14η, 18 βαθμοί) – Sunderland (16η, 14 βαθμοί). Φόρμα στα τελευταία 5: Everton καμία νίκη, Sunderland μόνο μία νίκη. Το μοντέλο προτιμά Everton (48%, σκορ περίπου 1.5-1.0), όσο περίπου και η αγορά. Στους tipsters, 28 από 58 tipsters του OLBG επιλέγουν Everton. Επιλογή με αξία κατά το μοντέλο: 1Χ2: Sunderland σε απόδοση 4.30.",
+"hash": "449248a07b72",
+"t": "Everton (14η, 18 βαθμοί) – Sunderland (16η, 14 βαθμοί). Φόρμα στα τελευταία 5: Everton καμία νίκη, Sunderland μόνο μία νίκη. Το μοντέλο προτιμά Everton (48%, σκορ περίπου 1.5-1.0), όσο περίπου και η αγορά. Στους tipsters, 45 από 80 tipsters του OLBG επιλέγουν Everton. Επιλογή με αξία κατά το μοντέλο: 1Χ2: Sunderland σε απόδοση 4.30.",
 "src": "template"
 },
 "E0|2026-12-26|Fulham|Brighton": {
-"hash": "9b04ea4a98c5",
-"t": "Fulham (17η, 13 βαθμοί) – Brighton (3η, 30 βαθμοί). Φόρμα στα τελευταία 5: Fulham καμία νίκη, Brighton 2 νίκες. Το μοντέλο προτιμά Brighton (50%, σκορ περίπου 1.1-1.6), όσο περίπου και η αγορά. Στους tipsters, 26 από 48 tipsters του OLBG επιλέγουν Brighton. Το Betarades προτείνει «ΣΚΟΡ (1.90)».",
+"hash": "3dace32c0602",
+"t": "Fulham (17η, 13 βαθμοί) – Brighton (3η, 30 βαθμοί). Φόρμα στα τελευταία 5: Fulham καμία νίκη, Brighton 2 νίκες. Το μοντέλο προτιμά Brighton (50%, σκορ περίπου 1.1-1.6), όσο περίπου και η αγορά. Στους tipsters, 38 από 69 tipsters του OLBG επιλέγουν Brighton. Το Betarades προτείνει «ΣΚΟΡ (1.90)».",
 "src": "template"
 },
 "E0|2026-12-26|Ipswich|Brentford": {
-"hash": "50eb8e346b80",
-"t": "Ipswich (19η, 12 βαθμοί) – Brentford (6η, 25 βαθμοί). Φόρμα στα τελευταία 5: Ipswich καμία νίκη, Brentford 2 νίκες. Το μοντέλο προτιμά Brentford (46%, σκορ περίπου 1.2-1.6), λιγότερο σίγουρο από την αγορά (56%). Στα γκολ διαφωνεί με την αγορά: over 2.5 52% έναντι 59%. Στους tipsters, 38 από 50 tipsters του OLBG επιλέγουν Brentford. Επιλογή με αξία κατά το μοντέλο: 1Χ2: Ipswich σε απόδοση 4.47.",
+"hash": "acfc8d1f8a61",
+"t": "Ipswich (19η, 12 βαθμοί) – Brentford (6η, 25 βαθμοί). Φόρμα στα τελευταία 5: Ipswich καμία νίκη, Brentford 2 νίκες. Το μοντέλο προτιμά Brentford (46%, σκορ περίπου 1.2-1.6), λιγότερο σίγουρο από την αγορά (56%). Στα γκολ διαφωνεί με την αγορά: over 2.5 52% έναντι 59%. Στους tipsters, 56 από 73 tipsters του OLBG επιλέγουν Brentford. Επιλογή με αξία κατά το μοντέλο: 1Χ2: Ipswich σε απόδοση 4.47.",
 "src": "template"
 },
 "E0|2026-12-26|Tottenham|Bournemouth": {
-"hash": "2f19023155df",
-"t": "Tottenham (12η, 20 βαθμοί) – Bournemouth (11η, 23 βαθμοί). Φόρμα στα τελευταία 5: Tottenham μόνο μία νίκη, Bournemouth μόνο μία νίκη. Το μοντέλο προτιμά Tottenham (36%, σκορ περίπου 1.3-1.3), λιγότερο σίγουρο από την αγορά (42%). Στα γκολ διαφωνεί με την αγορά: over 2.5 50% έναντι 55%. Στους tipsters, 25 από 45 tipsters του OLBG επιλέγουν ισοπαλία. Το Betarades προτείνει «Goal/Goal & Over 2.5 (2.00)». Επιλογή με αξία κατά το μοντέλο: 1Χ2: Bournemouth σε απόδοση 3.02.",
+"hash": "cce62437ac9d",
+"t": "Tottenham (12η, 20 βαθμοί) – Bournemouth (11η, 23 βαθμοί). Φόρμα στα τελευταία 5: Tottenham μόνο μία νίκη, Bournemouth μόνο μία νίκη. Το μοντέλο προτιμά Tottenham (36%, σκορ περίπου 1.3-1.3), λιγότερο σίγουρο από την αγορά (42%). Στα γκολ διαφωνεί με την αγορά: over 2.5 50% έναντι 55%. Στους tipsters, 33 από 65 tipsters του OLBG επιλέγουν ισοπαλία. Το Betarades προτείνει «Goal/Goal & Over 2.5 (2.00)». Επιλογή με αξία κατά το μοντέλο: 1Χ2: Bournemouth σε απόδοση 3.02.",
 "src": "template"
 },
 "E0|2026-12-26|Hull|Liverpool": {
-"hash": "81ffd8149913",
-"t": "Hull (9η, 24 βαθμοί) – Liverpool (4η, 29 βαθμοί). Φόρμα στα τελευταία 5: Hull 3 νίκες, Liverpool 2 νίκες. Το μοντέλο προτιμά Liverpool (57%, σκορ περίπου 1.0-1.9), λιγότερο σίγουρο από την αγορά (62%). Στους tipsters, 17 από 35 tipsters του OLBG επιλέγουν Hull. Επιλογή με αξία κατά το μοντέλο: 1Χ2: ισοπαλία σε απόδοση 4.42.",
+"hash": "059f73fd2536",
+"t": "Hull (9η, 24 βαθμοί) – Liverpool (4η, 29 βαθμοί). Φόρμα στα τελευταία 5: Hull 3 νίκες, Liverpool 2 νίκες. Το μοντέλο προτιμά Liverpool (57%, σκορ περίπου 1.0-1.9), λιγότερο σίγουρο από την αγορά (62%). Στους tipsters, 22 από 50 tipsters του OLBG επιλέγουν Hull. Επιλογή με αξία κατά το μοντέλο: 1Χ2: ισοπαλία σε απόδοση 4.42.",
 "src": "template"
 },
 "E0|2026-12-26|Newcastle|Man City": {
-"hash": "3c0230ceac12",
-"t": "Newcastle (8η, 25 βαθμοί) – Man City (2η, 31 βαθμοί). Φόρμα στα τελευταία 5: Newcastle 4 νίκες, Man City 2 νίκες. Το μοντέλο προτιμά Man City (55%, σκορ περίπου 1.1-1.9), πιο σίγουρο από την αγορά (51%). Στους tipsters, 14 από 34 tipsters του OLBG επιλέγουν ισοπαλία. Επιλογή με αξία κατά το μοντέλο: under 2.5 γκολ σε απόδοση 2.48.",
+"hash": "9aea6959a4ba",
+"t": "Newcastle (8η, 25 βαθμοί) – Man City (2η, 31 βαθμοί). Φόρμα στα τελευταία 5: Newcastle 4 νίκες, Man City 2 νίκες. Το μοντέλο προτιμά Man City (55%, σκορ περίπου 1.1-1.9), πιο σίγουρο από την αγορά (51%). Στους tipsters, 18 από 52 tipsters του OLBG επιλέγουν ισοπαλία. Επιλογή με αξία κατά το μοντέλο: under 2.5 γκολ σε απόδοση 2.48.",
 "src": "template"
 },
 "NBA|2026-12-27|UTAH|IND": {
-"hash": "2dfee9129ada",
-"t": "Utah Jazz (26η, 8-23, εντός 3-12) – Indiana Pacers (20η, 13-17, εκτός 7-9). Φόρμα στα τελευταία 5: Utah Jazz μόνο μία νίκη, Indiana Pacers 3 νίκες. Εκτός Utah Jazz: Darryn Peterson. Εκτός Indiana Pacers: Tyrese Haliburton, Quenton Jackson. Το μοντέλο προτιμά Indiana Pacers (60%, σκορ περίπου 115-118), όσο περίπου και η αγορά.",
+"hash": "5a4efdbc24de",
+"t": "Utah Jazz (26η, 8-23, εντός 3-12) – Indiana Pacers (20η, 13-17, εκτός 7-9). Φόρμα στα τελευταία 5: Utah Jazz μόνο μία νίκη, Indiana Pacers 3 νίκες. Εκτός Utah Jazz: Darryn Peterson. Εκτός Indiana Pacers: Tyrese Haliburton, Quenton Jackson. Το μοντέλο προτιμά Indiana Pacers (60%, σκορ περίπου 115-118), όσο περίπου και η αγορά. Στους tipsters, 2 από 2 tipsters του OLBG επιλέγουν UTA Jazz.",
 "src": "template"
 },
 "NBA|2026-12-27|BKN|NO": {
-"hash": "11362ce0b77d",
-"t": "Brooklyn Nets (24η, 11-19, εντός 4-11) – New Orleans Pelicans (27η, 8-24, εκτός 4-9). Φόρμα στα τελευταία 5: Brooklyn Nets 2 νίκες, New Orleans Pelicans καμία νίκη. Στο πρώτο φετινό ματς: Brooklyn Nets – New Orleans Pelicans 121-116. Εκτός Brooklyn Nets: Nolan Traore. Το μοντέλο προτιμά Brooklyn Nets (55%, σκορ περίπου 114-112), όσο περίπου και η αγορά.",
+"hash": "03fb438ea3fc",
+"t": "Brooklyn Nets (24η, 11-19, εντός 4-11) – New Orleans Pelicans (27η, 8-24, εκτός 4-9). Φόρμα στα τελευταία 5: Brooklyn Nets 2 νίκες, New Orleans Pelicans καμία νίκη. Στο πρώτο φετινό ματς: Brooklyn Nets – New Orleans Pelicans 121-116. Εκτός Brooklyn Nets: Nolan Traore. Το μοντέλο προτιμά Brooklyn Nets (55%, σκορ περίπου 114-112), όσο περίπου και η αγορά. Στους tipsters, 1 από 1 tipsters του OLBG επιλέγουν NO Pelicans.",
 "src": "template"
 },
 "NBA|2026-12-27|ORL|TOR": {
-"hash": "e49ceda8ef2f",
-"t": "Orlando Magic (15η, 15-14, εντός 3-9) – Toronto Raptors (22η, 12-18, εκτός 5-10). Φόρμα στα τελευταία 5: Orlando Magic 2 νίκες, Toronto Raptors 2 νίκες. Στο πρώτο φετινό ματς: Toronto Raptors – Orlando Magic 114-121. Εκτός Orlando Magic: Franz Wagner, Goga Bitadze. Εκτός Toronto Raptors: Scottie Barnes, Jakob Poeltl. Το μοντέλο προτιμά Orlando Magic (57%, σκορ περίπου 110-107), όσο περίπου και η αγορά.",
+"hash": "3db050e3c836",
+"t": "Orlando Magic (15η, 15-14, εντός 3-9) – Toronto Raptors (22η, 12-18, εκτός 5-10). Φόρμα στα τελευταία 5: Orlando Magic 2 νίκες, Toronto Raptors 2 νίκες. Στο πρώτο φετινό ματς: Toronto Raptors – Orlando Magic 114-121. Εκτός Orlando Magic: Franz Wagner, Goga Bitadze. Εκτός Toronto Raptors: Scottie Barnes, Jakob Poeltl. Το μοντέλο προτιμά Orlando Magic (57%, σκορ περίπου 110-107), όσο περίπου και η αγορά. Επιλογή με αξία κατά το μοντέλο: νίκη Toronto Raptors σε απόδοση 2.40.",
 "src": "template"
 },
 "NBA|2026-12-27|CHI|DET": {
-"hash": "ba659aa8d0a0",
-"t": "Chicago Bulls (21η, 13-17, εντός 6-9) – Detroit Pistons (12η, 17-13, εκτός 10-6). Φόρμα στα τελευταία 5: Chicago Bulls 3 νίκες, Detroit Pistons 2 νίκες. Εκτός Chicago Bulls: Caleb Wilson, Jalen Smith. Εκτός Detroit Pistons: Cade Cunningham, Jalen Duren. Το μοντέλο προτιμά Detroit Pistons (64%, σκορ περίπου 111-116).",
+"hash": "87791e311d4c",
+"t": "Chicago Bulls (21η, 13-17, εντός 6-9) – Detroit Pistons (12η, 17-13, εκτός 10-6). Φόρμα στα τελευταία 5: Chicago Bulls 3 νίκες, Detroit Pistons 2 νίκες. Εκτός Chicago Bulls: Caleb Wilson, Jalen Smith. Εκτός Detroit Pistons: Cade Cunningham, Jalen Duren. Το μοντέλο προτιμά Detroit Pistons (64%, σκορ περίπου 111-116), πιο σίγουρο από την αγορά (59%). Στους tipsters, 1 από 1 tipsters του OLBG επιλέγουν CHI Bulls +3.50. Επιλογή με αξία κατά το μοντέλο: νίκη Detroit Pistons σε απόδοση 1.62.",
 "src": "template"
 },
 "NBA|2026-12-27|DAL|PHX": {
-"hash": "9c7e416e4bda",
-"t": "Dallas Mavericks (10η, 18-11, εντός 10-5) – Phoenix Suns (17η, 15-15, εκτός 8-6). Φόρμα στα τελευταία 5: Dallas Mavericks 4 νίκες, Phoenix Suns 4 νίκες. Στο πρώτο φετινό ματς: Phoenix Suns – Dallas Mavericks 109-113. Εκτός Dallas Mavericks: Kyrie Irving, P.J. Washington. Εκτός Phoenix Suns: Dillon Brooks, Collin Gillespie. Το μοντέλο προτιμά Dallas Mavericks (58%, σκορ περίπου 113-110), όσο περίπου και η αγορά.",
+"hash": "b4b03adf2a2e",
+"t": "Dallas Mavericks (10η, 18-11, εντός 10-5) – Phoenix Suns (16η, 15-15, εκτός 8-6). Φόρμα στα τελευταία 5: Dallas Mavericks 4 νίκες, Phoenix Suns 4 νίκες. Στο πρώτο φετινό ματς: Phoenix Suns – Dallas Mavericks 109-113. Εκτός Dallas Mavericks: Kyrie Irving, P.J. Washington. Εκτός Phoenix Suns: Dillon Brooks, Collin Gillespie. Το μοντέλο προτιμά Dallas Mavericks (58%, σκορ περίπου 113-110), όσο περίπου και η αγορά.",
 "src": "template"
 },
 "NBA|2026-12-27|LAC|MEM": {
-"hash": "aaba41baf092",
-"t": "LA Clippers (28η, 6-23, εντός 5-9) – Memphis Grizzlies (6η, 21-11, εκτός 12-3). Φόρμα στα τελευταία 5: LA Clippers μόνο μία νίκη, Memphis Grizzlies 3 νίκες. Στο πρώτο φετινό ματς: Memphis Grizzlies – LA Clippers 115-97. Εκτός LA Clippers: Darius Garland, Isaiah Jackson. Εκτός Memphis Grizzlies: Ty Jerome. Το μοντέλο προτιμά Memphis Grizzlies (77%, σκορ περίπου 106-115), όσο περίπου και η αγορά.",
+"hash": "7eb2773099ab",
+"t": "LA Clippers (28η, 6-23, εντός 5-9) – Memphis Grizzlies (5η, 21-11, εκτός 12-3). Φόρμα στα τελευταία 5: LA Clippers μόνο μία νίκη, Memphis Grizzlies 3 νίκες. Στο πρώτο φετινό ματς: Memphis Grizzlies – LA Clippers 115-97. Εκτός LA Clippers: Darius Garland, Isaiah Jackson. Εκτός Memphis Grizzlies: Ty Jerome. Το μοντέλο προτιμά Memphis Grizzlies (77%, σκορ περίπου 106-115), όσο περίπου και η αγορά.",
 "src": "template"
 },
 "GBL|2026-12-27|00000002|BB4B460F": {
@@ -95,8 +85,8 @@
 "src": "template"
 },
 "E0|2026-12-27|Coventry|Chelsea": {
-"hash": "bb9e8f71b522",
-"t": "Coventry (15η, 16 βαθμοί) – Chelsea (10η, 23 βαθμοί). Φόρμα στα τελευταία 5: Coventry μόνο μία νίκη, Chelsea 2 νίκες. Το μοντέλο προτιμά Chelsea (52%, σκορ περίπου 1.3-1.9), λιγότερο σίγουρο από την αγορά (58%). Στους tipsters, 6 από 10 tipsters του OLBG επιλέγουν Chelsea.",
+"hash": "0cc6ccac69ae",
+"t": "Coventry (15η, 16 βαθμοί) – Chelsea (10η, 23 βαθμοί). Φόρμα στα τελευταία 5: Coventry μόνο μία νίκη, Chelsea 2 νίκες. Το μοντέλο προτιμά Chelsea (52%, σκορ περίπου 1.3-1.9), λιγότερο σίγουρο από την αγορά (58%). Στους tipsters, 11 από 17 tipsters του OLBG επιλέγουν Chelsea.",
 "src": "template"
 },
 "GBL|2026-12-27|0000000F|0000000A": {
@@ -120,8 +110,8 @@
 "src": "template"
 },
 "E0|2026-12-27|Man United|Nott'm Forest": {
-"hash": "486f535d8872",
-"t": "Man United (20η, 11 βαθμοί) – Nott'm Forest (13η, 18 βαθμοί). Φόρμα στα τελευταία 5: Man United μόνο μία νίκη, Nott'm Forest 2 νίκες. Το μοντέλο προτιμά Man United (51%, σκορ περίπου 1.7-1.1), πιο σίγουρο από την αγορά (47%). Στους tipsters, 6 από 12 tipsters του OLBG επιλέγουν ισοπαλία. Επιλογή με αξία κατά το μοντέλο: under 2.5 γκολ σε απόδοση 2.23.",
+"hash": "faf59aebc3e4",
+"t": "Man United (20η, 11 βαθμοί) – Nott'm Forest (13η, 18 βαθμοί). Φόρμα στα τελευταία 5: Man United μόνο μία νίκη, Nott'm Forest 2 νίκες. Το μοντέλο προτιμά Man United (51%, σκορ περίπου 1.7-1.1), πιο σίγουρο από την αγορά (47%). Στους tipsters, 7 από 17 tipsters του OLBG επιλέγουν Man Utd. Επιλογή με αξία κατά το μοντέλο: under 2.5 γκολ σε απόδοση 2.23.",
 "src": "template"
 },
 "GBL|2026-12-27|2A25C696|00000010": {
@@ -130,18 +120,18 @@
 "src": "template"
 },
 "E0|2026-12-27|Crystal Palace|Arsenal": {
-"hash": "a85101032821",
-"t": "Crystal Palace (18η, 12 βαθμοί) – Arsenal (1η, 37 βαθμοί). Φόρμα στα τελευταία 5: Crystal Palace μόνο μία νίκη, Arsenal 2 νίκες. Το μοντέλο προτιμά Arsenal (65%, σκορ περίπου 0.9-2.0), όσο περίπου και η αγορά. Στους tipsters, 3 από 6 tipsters του OLBG επιλέγουν Crystal Palace.",
+"hash": "49eabacb957b",
+"t": "Crystal Palace (18η, 12 βαθμοί) – Arsenal (1η, 37 βαθμοί). Φόρμα στα τελευταία 5: Crystal Palace μόνο μία νίκη, Arsenal 2 νίκες. Το μοντέλο προτιμά Arsenal (65%, σκορ περίπου 0.9-2.0), όσο περίπου και η αγορά. Στους tipsters, 5 από 10 tipsters του OLBG επιλέγουν Arsenal.",
 "src": "template"
 },
 "NBA|2026-12-27|HOU|OKC": {
-"hash": "5a26b281a307",
-"t": "Houston Rockets (4η, 22-8, εντός 14-2) – Oklahoma City Thunder (14η, 16-14, εκτός 8-9). Φόρμα στα τελευταία 5: Houston Rockets 3 νίκες, Oklahoma City Thunder 3 νίκες. Στο πρώτο φετινό ματς: Houston Rockets – Oklahoma City Thunder 119-98. Εκτός Houston Rockets: Jabari Smith Jr.. Εκτός Oklahoma City Thunder: Ajay Mitchell, Jalen Williams, Chet Holmgren. Το μοντέλο προτιμά Houston Rockets (64%, σκορ περίπου 114-110).",
+"hash": "f7b21df83f2d",
+"t": "Houston Rockets (4η, 22-8, εντός 14-2) – Oklahoma City Thunder (14η, 17-14, εκτός 9-9). Φόρμα στα τελευταία 5: Houston Rockets 3 νίκες, Oklahoma City Thunder 3 νίκες. Στο πρώτο φετινό ματς: Houston Rockets – Oklahoma City Thunder 119-98. Εκτός Houston Rockets: Jabari Smith Jr.. Εκτός Oklahoma City Thunder: Ajay Mitchell, Jalen Williams, Chet Holmgren. Το μοντέλο προτιμά Houston Rockets (64%, σκορ περίπου 114-110).",
 "src": "template"
 },
 "NBA|2026-12-28|NY|BKN": {
-"hash": "945c2cd07314",
-"t": "New York Knicks (18η, 15-16, εντός 7-8) – Brooklyn Nets (24η, 11-19, εκτός 7-8). Φόρμα στα τελευταία 5: New York Knicks μόνο μία νίκη, Brooklyn Nets 2 νίκες. Στο πρώτο φετινό ματς: New York Knicks – Brooklyn Nets 103-90. Εκτός New York Knicks: Landry Shamet, Miles McBride. Εκτός Brooklyn Nets: Nolan Traore. Το μοντέλο προτιμά New York Knicks (70%, σκορ περίπου 111-104).",
+"hash": "f56b5526d78c",
+"t": "New York Knicks (17η, 15-16, εντός 7-8) – Brooklyn Nets (24η, 11-19, εκτός 7-8). Φόρμα στα τελευταία 5: New York Knicks μόνο μία νίκη, Brooklyn Nets 2 νίκες. Στο πρώτο φετινό ματς: New York Knicks – Brooklyn Nets 103-90. Εκτός New York Knicks: Landry Shamet, Miles McBride. Εκτός Brooklyn Nets: Nolan Traore. Το μοντέλο προτιμά New York Knicks (70%, σκορ περίπου 111-104).",
 "src": "template"
 },
 "NBA|2026-12-28|ORL|MIL": {
@@ -175,18 +165,18 @@
 "src": "template"
 },
 "NBA|2026-12-28|DEN|IND": {
-"hash": "c3a5bb70b67f",
-"t": "Denver Nuggets (11η, 16-12, εντός 5-6) – Indiana Pacers (20η, 13-17, εκτός 7-9). Φόρμα στα τελευταία 5: Denver Nuggets 3 νίκες, Indiana Pacers 3 νίκες. Στο πρώτο φετινό ματς: Indiana Pacers – Denver Nuggets 102-114. Εκτός Denver Nuggets: Rui Hachimura, DeMar DeRozan. Εκτός Indiana Pacers: Tyrese Haliburton, Quenton Jackson. Το μοντέλο προτιμά Denver Nuggets (53%, σκορ περίπου 116-115).",
+"hash": "4ca3400fac71",
+"t": "Denver Nuggets (11η, 17-12, εντός 5-6) – Indiana Pacers (20η, 13-17, εκτός 7-9). Φόρμα στα τελευταία 5: Denver Nuggets 3 νίκες, Indiana Pacers 3 νίκες. Στο πρώτο φετινό ματς: Indiana Pacers – Denver Nuggets 102-114. Εκτός Denver Nuggets: Rui Hachimura, DeMar DeRozan. Εκτός Indiana Pacers: Tyrese Haliburton, Quenton Jackson. Το μοντέλο προτιμά Denver Nuggets (53%, σκορ περίπου 116-115).",
 "src": "template"
 },
 "NBA|2026-12-28|GS|MIN": {
-"hash": "b31640220e9a",
-"t": "Golden State Warriors (16η, 15-15, εντός 10-3) – Minnesota Timberwolves (5η, 21-10, εκτός 11-3). Φόρμα στα τελευταία 5: Golden State Warriors μόνο μία νίκη, Minnesota Timberwolves 2 νίκες. Στο πρώτο φετινό ματς: Minnesota Timberwolves – Golden State Warriors 114-119. Εκτός Golden State Warriors: De'Anthony Melton. Εκτός Minnesota Timberwolves: Anthony Edwards, Jonathan Kuminga, Terrence Shannon Jr., Bones Hyland. Το μοντέλο προτιμά Golden State Warriors (51%, σκορ περίπου 112-112).",
+"hash": "c25ec058d543",
+"t": "Golden State Warriors (18η, 15-16, εντός 10-4) – Minnesota Timberwolves (6η, 21-11, εκτός 11-3). Φόρμα στα τελευταία 5: Golden State Warriors μόνο μία νίκη, Minnesota Timberwolves μόνο μία νίκη. Στο πρώτο φετινό ματς: Minnesota Timberwolves – Golden State Warriors 114-119. Εκτός Golden State Warriors: De'Anthony Melton. Εκτός Minnesota Timberwolves: Anthony Edwards. Το μοντέλο προτιμά Golden State Warriors (51%, σκορ περίπου 112-112).",
 "src": "template"
 },
 "NBA|2026-12-28|LAL|MEM": {
-"hash": "722709e1c2d5",
-"t": "Los Angeles Lakers (3η, 23-8, εντός 10-5) – Memphis Grizzlies (6η, 21-11, εκτός 12-3). Φόρμα στα τελευταία 5: Los Angeles Lakers 3 νίκες, Memphis Grizzlies 3 νίκες. Στο πρώτο φετινό ματς: Memphis Grizzlies – Los Angeles Lakers 95-103. Εκτός Los Angeles Lakers: Luka Doncic. Εκτός Memphis Grizzlies: Ty Jerome. Το μοντέλο προτιμά Memphis Grizzlies (62%, σκορ περίπου 111-115).",
+"hash": "922eea3787c7",
+"t": "Los Angeles Lakers (3η, 23-8, εντός 10-5) – Memphis Grizzlies (5η, 21-11, εκτός 12-3). Φόρμα στα τελευταία 5: Los Angeles Lakers 3 νίκες, Memphis Grizzlies 3 νίκες. Στο πρώτο φετινό ματς: Memphis Grizzlies – Los Angeles Lakers 95-103. Εκτός Los Angeles Lakers: Luka Doncic. Εκτός Memphis Grizzlies: Ty Jerome. Το μοντέλο προτιμά Memphis Grizzlies (62%, σκορ περίπου 111-115).",
 "src": "template"
 },
 "NBA|2026-12-28|LAC|PHI": {
