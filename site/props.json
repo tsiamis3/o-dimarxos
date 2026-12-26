@@ -1,32 +1,32 @@
 {
- "made": "26/12 05:44",
+ "made": "26/12 12:40",
  "version": 2,
  "mae": {
   "Μέσος όρος σεζόν": [
-   4.896,
-   1.952,
-   1.444
+   4.892,
+   1.951,
+   1.445
   ],
   "Χρονοσειρά": [
-   4.82,
+   4.817,
    1.933,
-   1.432
+   1.433
   ],
   "Feedforward": [
-   4.77,
-   1.917,
-   1.423
+   4.769,
+   1.913,
+   1.424
   ],
   "GNN": [
    4.971,
-   1.931,
-   1.411
+   1.928,
+   1.413
   ]
  },
  "diff": {
   "Χρονοσειρά": [
    [
-    -0.076,
+    -0.075,
     0.012
    ],
    [
@@ -40,51 +40,35 @@
   ],
   "Feedforward": [
    [
-    -0.126,
+    -0.123,
     0.016
    ],
    [
-    -0.035,
+    -0.039,
     0.006
    ],
    [
-    -0.021,
+    -0.02,
     0.005
    ]
   ],
   "GNN": [
    [
-    0.075,
+    0.079,
     0.021
    ],
    [
-    -0.021,
+    -0.023,
     0.007
    ],
    [
-    -0.033,
+    -0.031,
     0.004
    ]
   ]
  },
- "n_eval": 6398,
+ "n_eval": 6426,
  "outliers": [
-  {
-   "stat": "pts",
-   "player": "Brandon Miller",
-   "team": "CHA",
-   "opp": "ATL",
-   "time": "22:30",
-   "d": "2026-12-26",
-   "avg": 19.5,
-   "l5": 19.4,
-   "abs": "Coby White, Moussa Diabate",
-   "Χρονοσειρά": 20.6,
-   "Feedforward": 22.4,
-   "GNN": 24.5,
-   "agree": 2,
-   "md": 1.19
-  },
   {
    "stat": "pts",
    "player": "Corey Kispert",
@@ -96,58 +80,10 @@
    "l5": 12.6,
    "abs": "Aaron Wiggins, CJ McCollum, Jalen Johnson",
    "Χρονοσειρά": 12.2,
-   "Feedforward": 12.4,
-   "GNN": 14.5,
-   "agree": 1,
-   "md": 1.24
-  },
-  {
-   "stat": "pts",
-   "player": "Jalen Suggs",
-   "team": "ORL",
-   "opp": "TOR",
-   "time": "02:00",
-   "d": "2026-12-27",
-   "avg": 13.4,
-   "l5": 22.8,
-   "abs": "Franz Wagner, Goga Bitadze",
-   "Χρονοσειρά": 14.8,
-   "Feedforward": 15.2,
-   "GNN": 18.5,
-   "agree": 1,
-   "md": 1.1
-  },
-  {
-   "stat": "pts",
-   "player": "Cooper Flagg",
-   "team": "DAL",
-   "opp": "PHX",
-   "time": "03:00",
-   "d": "2026-12-27",
-   "avg": 27.1,
-   "l5": 34.0,
-   "abs": "Kyrie Irving, P.J. Washington",
-   "Χρονοσειρά": 29.2,
-   "Feedforward": 29.0,
-   "GNN": 31.2,
-   "agree": 1,
-   "md": 1.06
-  },
-  {
-   "stat": "pts",
-   "player": "Kingston Flemings",
-   "team": "ATL",
-   "opp": "CHA",
-   "time": "22:30",
-   "d": "2026-12-26",
-   "avg": 8.8,
-   "l5": 14.8,
-   "abs": "Aaron Wiggins, CJ McCollum, Jalen Johnson",
-   "Χρονοσειρά": 11.0,
-   "Feedforward": 10.8,
-   "GNN": 12.3,
-   "agree": 1,
-   "md": 1.01
+   "Feedforward": 12.6,
+   "GNN": 14.4,
+   "agree": 2,
+   "md": 1.25
   },
   {
    "stat": "pts",
@@ -160,58 +96,74 @@
    "l5": 11.8,
    "abs": "Kyrie Irving, P.J. Washington",
    "Χρονοσειρά": 9.8,
-   "Feedforward": 10.1,
-   "GNN": 9.8,
-   "agree": 1,
-   "md": 1.01
-  },
-  {
-   "stat": "reb",
-   "player": "Corey Kispert",
-   "team": "ATL",
-   "opp": "CHA",
-   "time": "22:30",
-   "d": "2026-12-26",
-   "avg": 3.0,
-   "l5": 3.2,
-   "abs": "Aaron Wiggins, CJ McCollum, Jalen Johnson",
-   "Χρονοσειρά": 3.7,
-   "Feedforward": 3.9,
-   "GNN": 4.2,
-   "agree": 1,
-   "md": 0.82
-  },
-  {
-   "stat": "reb",
-   "player": "Naz Reid",
-   "team": "CHA",
-   "opp": "ATL",
-   "time": "22:30",
-   "d": "2026-12-26",
-   "avg": 8.6,
-   "l5": 9.4,
-   "abs": "Coby White, Moussa Diabate",
-   "Χρονοσειρά": 9.2,
-   "Feedforward": 9.6,
-   "GNN": 10.0,
-   "agree": 1,
-   "md": 0.79
+   "Feedforward": 10.3,
+   "GNN": 10.1,
+   "agree": 2,
+   "md": 1.08
   },
   {
    "stat": "pts",
-   "player": "Aaron Nesmith",
+   "player": "T.J. McConnell",
    "team": "IND",
    "opp": "UTAH",
    "time": "00:00",
    "d": "2026-12-27",
-   "avg": 13.5,
-   "l5": 19.6,
+   "avg": 7.6,
+   "l5": 8.2,
    "abs": "Quenton Jackson, Tyrese Haliburton",
-   "Χρονοσειρά": 15.1,
-   "Feedforward": 14.6,
-   "GNN": 16.2,
+   "Χρονοσειρά": 7.9,
+   "Feedforward": 10.1,
+   "GNN": 10.2,
+   "agree": 2,
+   "md": 0.73
+  },
+  {
+   "stat": "pts",
+   "player": "Jalen Suggs",
+   "team": "ORL",
+   "opp": "TOR",
+   "time": "02:00",
+   "d": "2026-12-27",
+   "avg": 13.4,
+   "l5": 22.8,
+   "abs": "Franz Wagner, Goga Bitadze",
+   "Χρονοσειρά": 14.8,
+   "Feedforward": 15.5,
+   "GNN": 19.0,
    "agree": 1,
-   "md": 0.74
+   "md": 1.2
+  },
+  {
+   "stat": "pts",
+   "player": "Kingston Flemings",
+   "team": "ATL",
+   "opp": "CHA",
+   "time": "22:30",
+   "d": "2026-12-26",
+   "avg": 8.8,
+   "l5": 14.8,
+   "abs": "Aaron Wiggins, CJ McCollum, Jalen Johnson",
+   "Χρονοσειρά": 11.0,
+   "Feedforward": 11.3,
+   "GNN": 12.2,
+   "agree": 1,
+   "md": 1.07
+  },
+  {
+   "stat": "pts",
+   "player": "Brandon Miller",
+   "team": "CHA",
+   "opp": "ATL",
+   "time": "22:30",
+   "d": "2026-12-26",
+   "avg": 19.5,
+   "l5": 19.4,
+   "abs": "Coby White, Moussa Diabate",
+   "Χρονοσειρά": 20.6,
+   "Feedforward": 22.0,
+   "GNN": 23.3,
+   "agree": 1,
+   "md": 0.98
   },
   {
    "stat": "pts",
@@ -224,10 +176,10 @@
    "l5": 19.0,
    "abs": "Nolan Traore",
    "Χρονοσειρά": 16.3,
-   "Feedforward": 16.4,
-   "GNN": 17.6,
+   "Feedforward": 16.8,
+   "GNN": 18.1,
    "agree": 1,
-   "md": 0.74
+   "md": 0.87
   },
   {
    "stat": "pts",
@@ -241,9 +193,9 @@
    "abs": "Cade Cunningham, Jalen Duren",
    "Χρονοσειρά": 11.1,
    "Feedforward": 13.5,
-   "GNN": 14.8,
+   "GNN": 14.6,
    "agree": 1,
-   "md": 0.73
+   "md": 0.71
   },
   {
    "stat": "pts",
@@ -257,9 +209,25 @@
    "abs": "Cade Cunningham, Jalen Duren",
    "Χρονοσειρά": 15.5,
    "Feedforward": 17.3,
-   "GNN": 18.1,
+   "GNN": 17.9,
    "agree": 1,
-   "md": 0.66
+   "md": 0.64
+  },
+  {
+   "stat": "pts",
+   "player": "Devin Booker",
+   "team": "PHX",
+   "opp": "DAL",
+   "time": "03:00",
+   "d": "2026-12-27",
+   "avg": 26.5,
+   "l5": 35.0,
+   "abs": "Collin Gillespie, Dillon Brooks",
+   "Χρονοσειρά": 27.2,
+   "Feedforward": 26.2,
+   "GNN": 30.9,
+   "agree": 1,
+   "md": 0.63
   }
  ]
 }
