@@ -171,19 +171,7 @@ dialog.mpop::backdrop { background: rgb(0 0 0 / .55); backdrop-filter: blur(2px)
   .mcols { grid-template-columns: 1fr; }
 }
 
-/* ----------------------------------------------------------------- picks της ημέρας */
-.phero { padding: 20px; margin-top: 8px; }
-.phero h1 { font-size: clamp(26px, 4vw, 38px); letter-spacing: -.03em; margin: 0 0 6px; }
-.phero p { color: var(--muted); max-width: 70ch; margin: 4px 0; }
-.phero .warn { color: var(--fg); background: var(--surface-2); border-radius: 8px; padding: 8px 10px; font-size: 13px; }
-.picks-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 12px; margin-top: 14px; }
-.pick { display: flex; flex-direction: column; gap: 8px; cursor: pointer; }
-.pick:hover { border-color: var(--accent); }
-.pick .hd { display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--muted); }
-.pick .hd .badge { margin-left: auto; }
-.pick .pm { font-weight: 700; font-size: 15px; }
-.pick .psel { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; font-size: 16px; }
-.pick .odds { font: 700 20px var(--font-mono, monospace); color: var(--accent); }
+/* ----------------------------------------------------------------- αρχική */
 .go { display: grid; grid-template-columns: 1.4fr 1fr; gap: 12px; margin-top: 18px; }
 .go .cta.alt { background: var(--surface); color: var(--fg); border: 1px solid var(--line); }
 .go .cta.alt p { color: var(--muted); }
@@ -192,33 +180,10 @@ dialog.mpop::backdrop { background: rgb(0 0 0 / .55); backdrop-filter: blur(2px)
 .note { margin: 0; font-size: 14px; line-height: 1.55; }
 .note.clamp { font-size: 13px; color: var(--muted); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 
-/* ----------------------------------------------------------------- NBA τριάδα */
-.treble { margin-top: 14px; padding: 16px; display: grid; gap: 10px; }
-.treble .th { display: flex; justify-content: space-between; align-items: baseline; }
-.treble h2 { margin: 0; font-size: 18px; }
-.treble .odds { font: 700 22px var(--font-mono, monospace); color: var(--accent); }
-.treble .tl { display: grid; gap: 6px; }
-.treble .leg { display: grid; grid-template-columns: 44px 1fr auto auto; gap: 10px; align-items: center; text-align: left; width: 100%;
-  padding: 10px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface-2); color: var(--fg); font: inherit; cursor: pointer; }
-.treble .leg:hover { border-color: var(--accent); }
-.treble .lt { font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
-.treble .lm { display: flex; flex-direction: column; font-size: 13px; color: var(--muted); }
-.treble .lm b { color: var(--fg); font-size: 15px; }
-.treble .lo { font: 700 16px var(--font-mono, monospace); }
-.treble .lw { font-size: 12px; color: var(--accent); font-weight: 600; }
-.treble .small { font-size: 11px; }
+/* ----------------------------------------------------------------- «γιατί» μιας επιλογής */
 ul.why { margin: 0; padding-left: 18px; display: grid; gap: 6px; font-size: 14px; line-height: 1.5; }
 .mbox .psel { display: flex; justify-content: space-between; align-items: baseline; font-size: 17px; }
 .mbox .psel .odds { font: 700 22px var(--font-mono, monospace); color: var(--accent); }
-.propsc { margin-top: 14px; padding: 16px; display: grid; gap: 8px; }
-.propsc h2 { margin: 0; font-size: 18px; } .propsc h3 { margin: 6px 0 0; font-size: 14px; }
-.propsc .th { display: flex; justify-content: space-between; align-items: baseline; }
-.propsc table { width: 100%; border-collapse: collapse; font-size: 13px; }
-.propsc th, .propsc td { padding: 5px 4px; text-align: right; font-variant-numeric: tabular-nums; }
-.propsc th:first-child, .propsc td:first-child { text-align: left; }
-.propsc td.good { color: var(--good); font-weight: 700; }
-.propsc tr.abs td { font-size: 11px; color: var(--muted); text-align: left; border-bottom: 1px solid var(--line); padding-top: 0; }
-.propsc .small { font-size: 11px; margin: 0; } .ptips { margin: 0; padding-left: 18px; font-size: 13px; display: grid; gap: 3px; }
 
 /* ----------------------------------------------------------------- αναζήτηση */
 .srch { position: relative; order: 2; width: 260px; }
@@ -301,3 +266,7 @@ ul.why { margin: 0; padding-left: 18px; display: grid; gap: 6px; font-size: 14px
   .sr { grid-template-columns: 104px 1fr 50px 28px; gap: 6px; font-size: 12px; } .pctl { grid-template-columns: 104px 1fr 50px 22px; gap: 9px 6px; font-size: 12px; }
 }
 @media (max-width: 480px) { .brand small { display: none; } }
+.game .ko { font-size: 16px; color: var(--fg); } .game .hd .badge { margin-left: auto; }
+.sec h1 { font-size: 26px; letter-spacing: -.02em; }
+.gtips { list-style: none; margin: 0; padding: 8px 0 0; border-top: 1px dashed var(--line); display: grid; gap: 5px; font-size: 13px; }
+.lnk { all: unset; cursor: pointer; color: var(--accent); font-weight: 600; } .lnk:focus-visible { outline: 2px solid var(--accent); }
