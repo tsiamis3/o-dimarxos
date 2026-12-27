@@ -287,7 +287,7 @@ class Night:
     def pack(self, x, nm, note):
         legs = [{"pid": c["pid"], "n": self.D.name[c["pid"]], "t": c["team"], "s": c["s"], "line": c["line"], "p": round(c["p"], 3),
                  "mu": round(c["mu"], 1), "h": c["h10"], "of": c["n10"]} for c in x["legs"]]
-        top = sorted(x["legs"], key=lambda c: -c["star"])[:2]
+        top = sorted([c for c in x["legs"] if x["win"] in (None, c["team"])], key=lambda c: -c["star"])[:2]
         who = " και ".join(dict.fromkeys(self.D.name[c["pid"]] for c in top))
         auto = {"fav": f"Κερδίζουν οι {nm.get(x['win'])} με οδηγό {who}.", "dog": f"Έκπληξη από τους {nm.get(x['win'])}, με μεγάλη βραδιά από {who}.",
                 "duel": f"Ανοιχτό ματς, οι σταρ και των δύο ομάδων πιάνουν τα νούμερά τους ({who})."}[x["k"]]
