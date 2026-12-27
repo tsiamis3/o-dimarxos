@@ -8,6 +8,7 @@ Bet builder ανά αγώνα NBA: 3 σενάρια απόδοσης παικτ�
               διαφορά σκορ) μετρώνται στα φετινά ματς. Τα σκέλη ΔΕΝ είναι ανεξάρτητα, άρα δεν πολλαπλασιάζονται.
   Scenarios   φαβορί / μονομαχία των σταρ / ανατροπή, το καθένα με δίκαιη απόδοση γύρω στο 20-35, ώστε ΔΥΟ μαζί να
               δίνουν 500-1000 (οι αποδόσεις δύο builder στο ίδιο δελτίο πολλαπλασιάζονται).
+  poisson2k   ο αγώνας παιγμένος 6000 φορές κατοχή-κατοχή με ζάρια (poisson2k.py), για το pop up του αγώνα
   Ledger      βαθμολόγηση παλιών προτάσεων: τι βγήκε και πόσα περίμενε το μοντέλο -> data/betbuilder/history.json
 
 Οι αποδόσεις είναι ΔΙΚΑΙΕΣ (1/πιθανότητα μοντέλου), όχι τιμές στοιχηματικής.
@@ -26,6 +27,8 @@ from zoneinfo import ZoneInfo
 import numpy as np
 import pandas as pd
 from scipy.stats import nbinom, norm
+
+from poisson2k import League, Poisson2k
 
 ROOT = Path(__file__).resolve().parents[2]
 RAW, BB, OUT = ROOT / "data" / "raw", ROOT / "data" / "betbuilder", ROOT / "site" / "builders.json"
@@ -256,6 +259,7 @@ class Night:
         D = self.D
         J, odds = Joint(D.box), D.odds()
         S, pr = Scenarios(J), Projection(D.box, "9999")
+        P2K = Poisson2k(League(D.box))
         games, missing = {}, []
         for g in D.games[~D.games.played].itertuples():
             t = datetime.fromisoformat(f"{g.date}T{g.time}").replace(tzinfo=ET).astimezone(ATH)
@@ -272,6 +276,7 @@ class Night:
             sc = [self.pack(x, nm, D.notes.get(f"{key}|{x['k']}")) for x in S.build(pH, g.homecode, g.awaycode, *c)]
             gone = [D.name[p] for x in (g.homecode, g.awaycode) for p in pr.roster(x) if p in D.out]
             games[key] = {"gc": int(g.gameCode), "tm": t.strftime("%H:%M"), "hn": g.hometeam, "an": g.awayteam, "out": gone,
+                          "p2k": P2K.summary(g.homecode, g.awaycode, D.name, D.out),
                           "doubt": [D.name[p] for x in (g.homecode, g.awaycode) for p in pr.roster(x) if p in D.doubt], "sc": sc}
         combo, led = self.combo(games), Ledger(D.box, D.games)
         led.grade()
@@ -391,6 +396,9 @@ if __name__ == "__main__":
     else:
         r = Night(a.hours).run()
         for k, g in r["games"].items():
+            k2 = g.get("p2k")
+            if k2:
+                print(f"\npoisson2k: {g['hn']} {k2['h']} - {k2['a']} {g['an']} (νίκη γηπεδούχου {k2['p']:.0%})", end="")
             print(f"\n{g['tm']} {g['an']} – {g['hn']}  | εκτός: {', '.join(g['out']) or '-'} | αμφίβολοι: {', '.join(g['doubt']) or '-'}")
             for s in g["sc"]:
                 print(f"  [{s['k']}] {s['title']} · δίκαιη {s['fair']}" + (f" · νίκη {s['wn']}" if s["win"] else ""))

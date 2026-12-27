@@ -50,6 +50,7 @@ class MatchPopup {
       </header>
       ${note ? sec("Σύνοψη", `<p class="note">${esc(note.t)}</p><div class="muted small">${note.src === "llm" ? "Γραμμένο αυτόματα από μικρό LLM (Qwen2.5 3B), μόνο από τα στοιχεία αυτής της σελίδας· οι αριθμοί ελέγχονται αυτόματα." : "Αυτόματο κείμενο από τα στοιχεία αυτής της σελίδας."}</div>`) : ""}
       ${sec("Bet builder", this.builders(bb))}
+      ${sec("poisson2k", this.p2k(g, bb?.p2k))}
       ${sec("Πρόβλεψη μοντέλου vs αγορά", this.markets(g, foot))}
       ${D ? sec("Σύγκριση ομάδων", this.compare(g, D, foot)) : ""}
       ${D ? sec("Τελευταίοι αγώνες", this.form(g, D)) : ""}
@@ -69,6 +70,16 @@ class MatchPopup {
       `<div class="muted small">Ο αριθμός δεξιά είναι η δίκαιη απόδοση (1 / πιθανότητα του μοντέλου), όχι τιμή στοιχηματικής. 6/10 = πόσες φορές το έπιασε στα τελευταία 10.
         ${bb.out.length ? `Εκτός: ${bb.out.map(esc).join(", ")}. ` : ""}${bb.doubt.length ? `Αμφίβολοι: ${bb.doubt.map(esc).join(", ")}. ` : ""}Ενημέρωση ${esc(bb.updated)}.
         ${R && R.n ? `Ρεκόρ: ${R.won}/${R.n} σενάρια (αναμενόμενα ${f1(R.exp)}), ${R.legs_won}/${R.legs} σκέλη.` : ""}</div>`;
+  }
+
+  // poisson2k: ο αγώνας παιγμένος χιλιάδες φορές με ζάρια (scripts/betbuilder/poisson2k.py)
+  p2k(g, k) {
+    if (!k) return "";
+    const L = (t) => k.pl.filter((p) => p.t === t).slice(0, 5).map((p) => `<tr><td>${esc(p.n)}</td><td><b>${f1(p.pts)}</b></td><td>${f1(p.reb)}</td><td>${f1(p.ast)}</td><td>${f1(p.fg3)}</td></tr>`).join("");
+    const T = (t, n) => `<tr><th>${esc(n)}</th><th>Π</th><th>Ρ</th><th>Α</th><th>3Π</th></tr>${L(t)}`;
+    return `<div class="psel"><span>${esc(g.hn)} <b>${Math.round(k.h)}</b> – <b>${Math.round(k.a)}</b> ${esc(g.an)}</span><span class="odds">${pc(k.p)}</span></div>
+      <div class="tbl"><table><tbody>${T(g.h, g.hn)}${T(g.a, g.an)}</tbody></table></div>
+      <div class="muted small">Το ματς παιγμένο ${k.n} φορές με ζάρια, κατοχή-κατοχή. Το ποσοστό είναι η νίκη του γηπεδούχου. Στα 8 από τα 10 ματς το σύνολο βγήκε ${k.tot[0]}-${k.tot[1]}.</div>`;
   }
 
   // πίνακας: αγορά | μοντέλο | αγορά (χωρίς γκανιότα) | απόδοση | EV

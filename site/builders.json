@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 01:01",
+ "updated": "2026-12-28 01:06",
  "inj_at": "2026-12-27 12:03",
  "checked": true,
  "night": "2026-12-27",
@@ -1077,6 +1077,220 @@
     "Cade Cunningham",
     "Damian Lillard"
    ],
+   "p2k": {
+    "p": 0.499,
+    "h": 108.4,
+    "a": 108.7,
+    "n": 6000,
+    "tot": [
+     191,
+     243
+    ],
+    "margin": [
+     -22,
+     21
+    ],
+    "pl": [
+     {
+      "pid": "ESPN4683021",
+      "n": "Deni Avdija",
+      "t": "POR",
+      "pts": 18.7,
+      "reb": 7.2,
+      "ast": 5.1,
+      "fg3": 1.7
+     },
+     {
+      "pid": "ESPN4279888",
+      "n": "Ja Morant",
+      "t": "POR",
+      "pts": 15.9,
+      "reb": 3.7,
+      "ast": 4.3,
+      "fg3": 1.6
+     },
+     {
+      "pid": "ESPN4395702",
+      "n": "Isaiah Joe",
+      "t": "DET",
+      "pts": 14.8,
+      "reb": 3.1,
+      "ast": 3.1,
+      "fg3": 2.8
+     },
+     {
+      "pid": "ESPN5107199",
+      "n": "Daniss Jenkins",
+      "t": "DET",
+      "pts": 14.6,
+      "reb": 3.8,
+      "ast": 4.1,
+      "fg3": 2.3
+     },
+     {
+      "pid": "ESPN3157465",
+      "n": "Duncan Robinson",
+      "t": "DET",
+      "pts": 14.0,
+      "reb": 2.7,
+      "ast": 2.4,
+      "fg3": 2.8
+     },
+     {
+      "pid": "ESPN4431736",
+      "n": "Toumani Camara",
+      "t": "POR",
+      "pts": 13.2,
+      "reb": 4.8,
+      "ast": 1.7,
+      "fg3": 2.7
+     },
+     {
+      "pid": "ESPN3995",
+      "n": "Jrue Holiday",
+      "t": "POR",
+      "pts": 12.2,
+      "reb": 4.1,
+      "ast": 4.1,
+      "fg3": 1.9
+     },
+     {
+      "pid": "ESPN4683678",
+      "n": "Scoot Henderson",
+      "t": "POR",
+      "pts": 11.3,
+      "reb": 3.1,
+      "ast": 2.1,
+      "fg3": 1.6
+     },
+     {
+      "pid": "ESPN4066372",
+      "n": "Kevin Huerter",
+      "t": "DET",
+      "pts": 10.7,
+      "reb": 3.4,
+      "ast": 3.0,
+      "fg3": 1.6
+     },
+     {
+      "pid": "ESPN4684742",
+      "n": "Ausar Thompson",
+      "t": "DET",
+      "pts": 10.6,
+      "reb": 7.6,
+      "ast": 4.7,
+      "fg3": 0.3
+     },
+     {
+      "pid": "ESPN3908845",
+      "n": "John Collins",
+      "t": "DET",
+      "pts": 10.4,
+      "reb": 4.9,
+      "ast": 1.1,
+      "fg3": 1.4
+     },
+     {
+      "pid": "ESPN5105565",
+      "n": "Donovan Clingan",
+      "t": "POR",
+      "pts": 9.6,
+      "reb": 9.1,
+      "ast": 1.9,
+      "fg3": 0.7
+     },
+     {
+      "pid": "ESPN4278562",
+      "n": "Paul Reed",
+      "t": "DET",
+      "pts": 8.0,
+      "reb": 5.1,
+      "ast": 1.7,
+      "fg3": 0.4
+     },
+     {
+      "pid": "ESPN5258459",
+      "n": "Ebuka Okorie",
+      "t": "DET",
+      "pts": 7.5,
+      "reb": 1.7,
+      "ast": 1.3,
+      "fg3": 0.7
+     },
+     {
+      "pid": "ESPN4277843",
+      "n": "Gary Trent Jr.",
+      "t": "POR",
+      "pts": 7.5,
+      "reb": 1.8,
+      "ast": 1.1,
+      "fg3": 1.2
+     },
+     {
+      "pid": "ESPN4683771",
+      "n": "Ronald Holland II",
+      "t": "DET",
+      "pts": 7.1,
+      "reb": 3.6,
+      "ast": 1.7,
+      "fg3": 0.8
+     },
+     {
+      "pid": "ESPN4703889",
+      "n": "Jayson Kent",
+      "t": "POR",
+      "pts": 6.2,
+      "reb": 2.6,
+      "ast": 0.9,
+      "fg3": 1.2
+     },
+     {
+      "pid": "ESPN4397882",
+      "n": "Tolu Smith",
+      "t": "DET",
+      "pts": 6.0,
+      "reb": 5.2,
+      "ast": 1.4,
+      "fg3": 0.4
+     },
+     {
+      "pid": "ESPN5081727",
+      "n": "Sidy Cissoko",
+      "t": "POR",
+      "pts": 5.9,
+      "reb": 3.0,
+      "ast": 1.6,
+      "fg3": 1.0
+     },
+     {
+      "pid": "ESPN4066211",
+      "n": "Robert Williams III",
+      "t": "POR",
+      "pts": 4.9,
+      "reb": 5.1,
+      "ast": 1.0,
+      "fg3": 0.2
+     },
+     {
+      "pid": "ESPN4397449",
+      "n": "Elijah Harkless",
+      "t": "DET",
+      "pts": 4.6,
+      "reb": 1.8,
+      "ast": 2.1,
+      "fg3": 0.5
+     },
+     {
+      "pid": "ESPN4066399",
+      "n": "Micah Potter",
+      "t": "POR",
+      "pts": 3.3,
+      "reb": 2.1,
+      "ast": 0.8,
+      "fg3": 0.5
+     }
+    ]
+   },
    "doubt": [
     "John Collins"
    ],
@@ -1274,6 +1488,202 @@
     "Jalen Johnson",
     "Aaron Wiggins"
    ],
+   "p2k": {
+    "p": 0.686,
+    "h": 116.6,
+    "a": 108.8,
+    "n": 6000,
+    "tot": [
+     200,
+     251
+    ],
+    "margin": [
+     -14,
+     29
+    ],
+    "pl": [
+     {
+      "pid": "ESPN5104157",
+      "n": "Victor Wembanyama",
+      "t": "SA",
+      "pts": 27.3,
+      "reb": 11.2,
+      "ast": 2.7,
+      "fg3": 1.9
+     },
+     {
+      "pid": "ESPN4278039",
+      "n": "Nickeil Alexander-Walker",
+      "t": "ATL",
+      "pts": 21.5,
+      "reb": 4.1,
+      "ast": 3.2,
+      "fg3": 3.3
+     },
+     {
+      "pid": "ESPN5037871",
+      "n": "Dylan Harper",
+      "t": "SA",
+      "pts": 17.7,
+      "reb": 4.7,
+      "ast": 4.4,
+      "fg3": 1.2
+     },
+     {
+      "pid": "ESPN4845367",
+      "n": "Stephon Castle",
+      "t": "SA",
+      "pts": 16.7,
+      "reb": 5.0,
+      "ast": 6.5,
+      "fg3": 2.2
+     },
+     {
+      "pid": "ESPN4431680",
+      "n": "Onyeka Okongwu",
+      "t": "ATL",
+      "pts": 15.5,
+      "reb": 7.8,
+      "ast": 2.8,
+      "fg3": 2.2
+     },
+     {
+      "pid": "ESPN4397020",
+      "n": "Luguentz Dort",
+      "t": "ATL",
+      "pts": 13.1,
+      "reb": 4.3,
+      "ast": 2.0,
+      "fg3": 2.2
+     },
+     {
+      "pid": "ESPN4280151",
+      "n": "Corey Kispert",
+      "t": "ATL",
+      "pts": 12.9,
+      "reb": 4.3,
+      "ast": 2.1,
+      "fg3": 2.4
+     },
+     {
+      "pid": "ESPN5149077",
+      "n": "Kingston Flemings",
+      "t": "ATL",
+      "pts": 12.7,
+      "reb": 4.4,
+      "ast": 6.1,
+      "fg3": 1.1
+     },
+     {
+      "pid": "ESPN4395630",
+      "n": "Devin Vassell",
+      "t": "SA",
+      "pts": 12.3,
+      "reb": 3.9,
+      "ast": 3.2,
+      "fg3": 1.8
+     },
+     {
+      "pid": "ESPN4869342",
+      "n": "Dyson Daniels",
+      "t": "ATL",
+      "pts": 11.6,
+      "reb": 8.6,
+      "ast": 5.9,
+      "fg3": 0.8
+     },
+     {
+      "pid": "ESPN4592479",
+      "n": "Julian Champagnie",
+      "t": "SA",
+      "pts": 11.4,
+      "reb": 5.1,
+      "ast": 2.3,
+      "fg3": 2.6
+     },
+     {
+      "pid": "ESPN6440",
+      "n": "Tobias Harris",
+      "t": "SA",
+      "pts": 9.5,
+      "reb": 5.0,
+      "ast": 2.3,
+      "fg3": 1.0
+     },
+     {
+      "pid": "ESPN5106262",
+      "n": "Zuby Ejiofor",
+      "t": "ATL",
+      "pts": 8.1,
+      "reb": 4.5,
+      "ast": 1.8,
+      "fg3": 1.0
+     },
+     {
+      "pid": "ESPN3146557",
+      "n": "Jock Landale",
+      "t": "ATL",
+      "pts": 7.8,
+      "reb": 4.4,
+      "ast": 2.0,
+      "fg3": 1.0
+     },
+     {
+      "pid": "ESPN5061568",
+      "n": "Carter Bryant",
+      "t": "SA",
+      "pts": 7.4,
+      "reb": 3.4,
+      "ast": 1.6,
+      "fg3": 1.4
+     },
+     {
+      "pid": "ESPN4431941",
+      "n": "RayJ Dennis",
+      "t": "ATL",
+      "pts": 5.6,
+      "reb": 2.1,
+      "ast": 1.8,
+      "fg3": 0.7
+     },
+     {
+      "pid": "ESPN6578",
+      "n": "Harrison Barnes",
+      "t": "SA",
+      "pts": 3.9,
+      "reb": 1.2,
+      "ast": 0.9,
+      "fg3": 0.6
+     },
+     {
+      "pid": "ESPN3064560",
+      "n": "Luke Kornet",
+      "t": "SA",
+      "pts": 3.5,
+      "reb": 2.8,
+      "ast": 1.2,
+      "fg3": 0.2
+     },
+     {
+      "pid": "ESPN3134916",
+      "n": "Jordan McLaughlin",
+      "t": "SA",
+      "pts": 3.5,
+      "reb": 1.7,
+      "ast": 1.5,
+      "fg3": 0.4
+     },
+     {
+      "pid": "ESPN5105809",
+      "n": "Tarris Reed Jr.",
+      "t": "SA",
+      "pts": 3.5,
+      "reb": 2.9,
+      "ast": 0.8,
+      "fg3": 0.3
+     }
+    ]
+   },
    "doubt": [
     "Victor Wembanyama"
    ],
@@ -1505,6 +1915,220 @@
     "Quenton Jackson",
     "Tyrese Haliburton"
    ],
+   "p2k": {
+    "p": 0.561,
+    "h": 114.5,
+    "a": 112.2,
+    "n": 6000,
+    "tot": [
+     202,
+     251
+    ],
+    "margin": [
+     -19,
+     23
+    ],
+    "pl": [
+     {
+      "pid": "ESPN3936299",
+      "n": "Jamal Murray",
+      "t": "DEN",
+      "pts": 23.3,
+      "reb": 4.8,
+      "ast": 5.3,
+      "fg3": 2.9
+     },
+     {
+      "pid": "ESPN3112335",
+      "n": "Nikola Jokic",
+      "t": "DEN",
+      "pts": 21.8,
+      "reb": 9.7,
+      "ast": 8.0,
+      "fg3": 1.4
+     },
+     {
+      "pid": "ESPN3149673",
+      "n": "Pascal Siakam",
+      "t": "IND",
+      "pts": 20.5,
+      "reb": 5.5,
+      "ast": 3.3,
+      "fg3": 1.8
+     },
+     {
+      "pid": "ESPN4396909",
+      "n": "Aaron Nesmith",
+      "t": "IND",
+      "pts": 13.9,
+      "reb": 4.0,
+      "ast": 2.8,
+      "fg3": 2.0
+     },
+     {
+      "pid": "ESPN4395712",
+      "n": "Andrew Nembhard",
+      "t": "IND",
+      "pts": 13.5,
+      "reb": 3.1,
+      "ast": 7.0,
+      "fg3": 1.8
+     },
+     {
+      "pid": "ESPN3133603",
+      "n": "Kelly Oubre Jr.",
+      "t": "IND",
+      "pts": 12.9,
+      "reb": 4.1,
+      "ast": 1.4,
+      "fg3": 1.7
+     },
+     {
+      "pid": "ESPN4017837",
+      "n": "Ivica Zubac",
+      "t": "IND",
+      "pts": 12.5,
+      "reb": 9.9,
+      "ast": 2.3,
+      "fg3": 0.3
+     },
+     {
+      "pid": "ESPN4431767",
+      "n": "Christian Braun",
+      "t": "DEN",
+      "pts": 11.7,
+      "reb": 4.3,
+      "ast": 2.8,
+      "fg3": 1.5
+     },
+     {
+      "pid": "ESPN3138196",
+      "n": "Cameron Johnson",
+      "t": "DEN",
+      "pts": 11.7,
+      "reb": 3.6,
+      "ast": 2.7,
+      "fg3": 1.9
+     },
+     {
+      "pid": "ESPN4432181",
+      "n": "Julian Strawther",
+      "t": "DEN",
+      "pts": 10.6,
+      "reb": 3.4,
+      "ast": 2.4,
+      "fg3": 1.5
+     },
+     {
+      "pid": "ESPN4278355",
+      "n": "Obi Toppin",
+      "t": "IND",
+      "pts": 10.6,
+      "reb": 3.8,
+      "ast": 1.7,
+      "fg3": 1.6
+     },
+     {
+      "pid": "ESPN3936099",
+      "n": "Derrick Jones Jr.",
+      "t": "DEN",
+      "pts": 10.0,
+      "reb": 4.5,
+      "ast": 1.6,
+      "fg3": 1.3
+     },
+     {
+      "pid": "ESPN2530530",
+      "n": "T.J. McConnell",
+      "t": "IND",
+      "pts": 8.8,
+      "reb": 2.6,
+      "ast": 4.1,
+      "fg3": 0.4
+     },
+     {
+      "pid": "ESPN4277848",
+      "n": "Marvin Bagley III",
+      "t": "DEN",
+      "pts": 7.0,
+      "reb": 3.8,
+      "ast": 1.1,
+      "fg3": 0.5
+     },
+     {
+      "pid": "ESPN2991139",
+      "n": "Kris Dunn",
+      "t": "DEN",
+      "pts": 6.4,
+      "reb": 3.4,
+      "ast": 3.8,
+      "fg3": 0.8
+     },
+     {
+      "pid": "ESPN4683935",
+      "n": "Blake Wesley",
+      "t": "IND",
+      "pts": 5.8,
+      "reb": 2.6,
+      "ast": 2.1,
+      "fg3": 0.7
+     },
+     {
+      "pid": "ESPN4433629",
+      "n": "Ryan Nembhard",
+      "t": "DEN",
+      "pts": 5.5,
+      "reb": 1.8,
+      "ast": 2.6,
+      "fg3": 0.6
+     },
+     {
+      "pid": "ESPN5105854",
+      "n": "Braden Smith",
+      "t": "IND",
+      "pts": 5.0,
+      "reb": 1.8,
+      "ast": 2.7,
+      "fg3": 0.6
+     },
+     {
+      "pid": "ESPN4398207",
+      "n": "Jalen Slawson",
+      "t": "IND",
+      "pts": 4.4,
+      "reb": 3.1,
+      "ast": 1.6,
+      "fg3": 0.5
+     },
+     {
+      "pid": "ESPN2580365",
+      "n": "Larry Nance Jr.",
+      "t": "IND",
+      "pts": 4.3,
+      "reb": 2.1,
+      "ast": 0.9,
+      "fg3": 0.7
+     },
+     {
+      "pid": "ESPN4565698",
+      "n": "Bryce Hopkins",
+      "t": "DEN",
+      "pts": 4.2,
+      "reb": 1.9,
+      "ast": 0.9,
+      "fg3": 0.4
+     },
+     {
+      "pid": "ESPN3135046",
+      "n": "Tyus Jones",
+      "t": "DEN",
+      "pts": 2.4,
+      "reb": 0.8,
+      "ast": 1.3,
+      "fg3": 0.3
+     }
+    ]
+   },
    "doubt": [],
    "sc": [
     {
@@ -1700,6 +2324,184 @@
     "Bones Hyland",
     "Jaylen Clark"
    ],
+   "p2k": {
+    "p": 0.469,
+    "h": 110.3,
+    "a": 111.4,
+    "n": 6000,
+    "tot": [
+     197,
+     247
+    ],
+    "margin": [
+     -23,
+     20
+    ],
+    "pl": [
+     {
+      "pid": "ESPN4432816",
+      "n": "LaMelo Ball",
+      "t": "MIN",
+      "pts": 24.2,
+      "reb": 5.6,
+      "ast": 7.2,
+      "fg3": 4.2
+     },
+     {
+      "pid": "ESPN3975",
+      "n": "Stephen Curry",
+      "t": "GS",
+      "pts": 21.3,
+      "reb": 4.1,
+      "ast": 3.3,
+      "fg3": 3.4
+     },
+     {
+      "pid": "ESPN4397002",
+      "n": "Ayo Dosunmu",
+      "t": "MIN",
+      "pts": 20.3,
+      "reb": 4.9,
+      "ast": 4.3,
+      "fg3": 2.3
+     },
+     {
+      "pid": "ESPN4431671",
+      "n": "Jaden McDaniels",
+      "t": "MIN",
+      "pts": 19.1,
+      "reb": 6.7,
+      "ast": 4.3,
+      "fg3": 1.8
+     },
+     {
+      "pid": "ESPN4433247",
+      "n": "Jonathan Kuminga",
+      "t": "MIN",
+      "pts": 16.9,
+      "reb": 6.3,
+      "ast": 3.5,
+      "fg3": 1.9
+     },
+     {
+      "pid": "ESPN5175737",
+      "n": "Yaxel Lendeborg",
+      "t": "GS",
+      "pts": 16.5,
+      "reb": 6.6,
+      "ast": 3.8,
+      "fg3": 1.7
+     },
+     {
+      "pid": "ESPN4709138",
+      "n": "Brandin Podziemski",
+      "t": "GS",
+      "pts": 15.5,
+      "reb": 4.9,
+      "ast": 3.7,
+      "fg3": 2.5
+     },
+     {
+      "pid": "ESPN3032976",
+      "n": "Rudy Gobert",
+      "t": "MIN",
+      "pts": 11.7,
+      "reb": 11.6,
+      "ast": 3.5,
+      "fg3": 0.3
+     },
+     {
+      "pid": "ESPN3136196",
+      "n": "Trey Lyles",
+      "t": "MIN",
+      "pts": 11.3,
+      "reb": 6.4,
+      "ast": 2.5,
+      "fg3": 1.9
+     },
+     {
+      "pid": "ESPN4397040",
+      "n": "Brandon Williams",
+      "t": "GS",
+      "pts": 9.7,
+      "reb": 2.2,
+      "ast": 2.1,
+      "fg3": 0.9
+     },
+     {
+      "pid": "ESPN4997536",
+      "n": "Gui Santos",
+      "t": "GS",
+      "pts": 9.5,
+      "reb": 4.1,
+      "ast": 2.5,
+      "fg3": 1.1
+     },
+     {
+      "pid": "ESPN4397886",
+      "n": "Charles Bassey",
+      "t": "GS",
+      "pts": 9.0,
+      "reb": 6.2,
+      "ast": 1.4,
+      "fg3": 0.3
+     },
+     {
+      "pid": "ESPN4592979",
+      "n": "Zyon Pullin",
+      "t": "MIN",
+      "pts": 7.9,
+      "reb": 2.6,
+      "ast": 3.0,
+      "fg3": 0.6
+     },
+     {
+      "pid": "ESPN2990969",
+      "n": "Georges Niang",
+      "t": "GS",
+      "pts": 6.2,
+      "reb": 2.2,
+      "ast": 1.4,
+      "fg3": 1.1
+     },
+     {
+      "pid": "ESPN3134903",
+      "n": "Gary Payton II",
+      "t": "GS",
+      "pts": 6.1,
+      "reb": 2.6,
+      "ast": 1.3,
+      "fg3": 0.7
+     },
+     {
+      "pid": "ESPN6589",
+      "n": "Draymond Green",
+      "t": "GS",
+      "pts": 6.0,
+      "reb": 4.3,
+      "ast": 5.3,
+      "fg3": 0.8
+     },
+     {
+      "pid": "ESPN3213",
+      "n": "Al Horford",
+      "t": "GS",
+      "pts": 5.7,
+      "reb": 3.5,
+      "ast": 1.9,
+      "fg3": 1.1
+     },
+     {
+      "pid": "ESPN4897262",
+      "n": "Will Richard",
+      "t": "GS",
+      "pts": 4.9,
+      "reb": 2.0,
+      "ast": 1.1,
+      "fg3": 0.7
+     }
+    ]
+   },
    "doubt": [
     "Jonathan Kuminga"
    ],
@@ -1926,6 +2728,220 @@
    "out": [
     "Joel Embiid"
    ],
+   "p2k": {
+    "p": 0.368,
+    "h": 107.3,
+    "a": 113.3,
+    "n": 6000,
+    "tot": [
+     196,
+     246
+    ],
+    "margin": [
+     -27,
+     15
+    ],
+    "pl": [
+     {
+      "pid": "ESPN4431678",
+      "n": "Tyrese Maxey",
+      "t": "PHI",
+      "pts": 21.9,
+      "reb": 3.7,
+      "ast": 4.5,
+      "fg3": 2.0
+     },
+     {
+      "pid": "ESPN1966",
+      "n": "LeBron James",
+      "t": "PHI",
+      "pts": 17.7,
+      "reb": 6.8,
+      "ast": 5.8,
+      "fg3": 1.8
+     },
+     {
+      "pid": "ESPN3917376",
+      "n": "Jaylen Brown",
+      "t": "PHI",
+      "pts": 16.5,
+      "reb": 4.9,
+      "ast": 2.9,
+      "fg3": 1.4
+     },
+     {
+      "pid": "ESPN4396907",
+      "n": "Darius Garland",
+      "t": "LAC",
+      "pts": 15.6,
+      "reb": 2.4,
+      "ast": 4.9,
+      "fg3": 1.9
+     },
+     {
+      "pid": "ESPN5124612",
+      "n": "VJ Edgecombe",
+      "t": "PHI",
+      "pts": 14.5,
+      "reb": 5.8,
+      "ast": 4.5,
+      "fg3": 1.7
+     },
+     {
+      "pid": "ESPN3913176",
+      "n": "Brandon Ingram",
+      "t": "LAC",
+      "pts": 14.1,
+      "reb": 4.5,
+      "ast": 3.2,
+      "fg3": 1.3
+     },
+     {
+      "pid": "ESPN3448",
+      "n": "Brook Lopez",
+      "t": "LAC",
+      "pts": 11.3,
+      "reb": 4.7,
+      "ast": 1.7,
+      "fg3": 1.5
+     },
+     {
+      "pid": "ESPN5254165",
+      "n": "Keaton Wagler",
+      "t": "LAC",
+      "pts": 11.2,
+      "reb": 4.0,
+      "ast": 2.5,
+      "fg3": 1.4
+     },
+     {
+      "pid": "ESPN3064290",
+      "n": "Aaron Gordon",
+      "t": "LAC",
+      "pts": 9.9,
+      "reb": 4.9,
+      "ast": 2.3,
+      "fg3": 1.0
+     },
+     {
+      "pid": "ESPN4065778",
+      "n": "Max Strus",
+      "t": "LAC",
+      "pts": 9.8,
+      "reb": 4.9,
+      "ast": 2.8,
+      "fg3": 2.0
+     },
+     {
+      "pid": "ESPN5075626",
+      "n": "Baba Miller",
+      "t": "LAC",
+      "pts": 9.3,
+      "reb": 5.3,
+      "ast": 2.2,
+      "fg3": 0.8
+     },
+     {
+      "pid": "ESPN4351851",
+      "n": "Anfernee Simons",
+      "t": "PHI",
+      "pts": 8.9,
+      "reb": 1.8,
+      "ast": 1.4,
+      "fg3": 1.8
+     },
+     {
+      "pid": "ESPN4870562",
+      "n": "Dominick Barlow",
+      "t": "PHI",
+      "pts": 8.2,
+      "reb": 4.0,
+      "ast": 1.1,
+      "fg3": 0.5
+     },
+     {
+      "pid": "ESPN4702352",
+      "n": "Kobe Sanders",
+      "t": "LAC",
+      "pts": 8.1,
+      "reb": 3.0,
+      "ast": 2.0,
+      "fg3": 1.4
+     },
+     {
+      "pid": "ESPN5106258",
+      "n": "Gradey Dick",
+      "t": "LAC",
+      "pts": 6.4,
+      "reb": 3.3,
+      "ast": 1.2,
+      "fg3": 0.7
+     },
+     {
+      "pid": "ESPN5108024",
+      "n": "Yanic Konan Niederhauser",
+      "t": "LAC",
+      "pts": 6.3,
+      "reb": 3.6,
+      "ast": 1.1,
+      "fg3": 0.5
+     },
+     {
+      "pid": "ESPN2581018",
+      "n": "Kentavious Caldwell-Pope",
+      "t": "PHI",
+      "pts": 6.3,
+      "reb": 2.7,
+      "ast": 1.7,
+      "fg3": 1.2
+     },
+     {
+      "pid": "ESPN3912848",
+      "n": "Dean Wade",
+      "t": "PHI",
+      "pts": 6.2,
+      "reb": 4.3,
+      "ast": 2.3,
+      "fg3": 1.1
+     },
+     {
+      "pid": "ESPN4398390",
+      "n": "Jalen Pickett",
+      "t": "LAC",
+      "pts": 5.4,
+      "reb": 1.9,
+      "ast": 2.2,
+      "fg3": 0.7
+     },
+     {
+      "pid": "ESPN5105637",
+      "n": "Adem Bona",
+      "t": "PHI",
+      "pts": 4.7,
+      "reb": 4.0,
+      "ast": 1.2,
+      "fg3": 0.3
+     },
+     {
+      "pid": "ESPN4432446",
+      "n": "Jabari Walker",
+      "t": "PHI",
+      "pts": 4.6,
+      "reb": 2.9,
+      "ast": 0.9,
+      "fg3": 0.5
+     },
+     {
+      "pid": "ESPN4711297",
+      "n": "Justin Edwards",
+      "t": "PHI",
+      "pts": 3.9,
+      "reb": 1.5,
+      "ast": 0.7,
+      "fg3": 0.6
+     }
+    ]
+   },
    "doubt": [
     "Darius Garland"
    ],
@@ -2142,6 +3158,220 @@
     "Luka Doncic",
     "Ty Jerome"
    ],
+   "p2k": {
+    "p": 0.473,
+    "h": 110.8,
+    "a": 112.1,
+    "n": 6000,
+    "tot": [
+     199,
+     248
+    ],
+    "margin": [
+     -23,
+     20
+    ],
+    "pl": [
+     {
+      "pid": "ESPN4066457",
+      "n": "Austin Reaves",
+      "t": "LAL",
+      "pts": 26.0,
+      "reb": 4.6,
+      "ast": 4.3,
+      "fg3": 2.6
+     },
+     {
+      "pid": "ESPN4903027",
+      "n": "Cedric Coward",
+      "t": "MEM",
+      "pts": 16.9,
+      "reb": 6.8,
+      "ast": 3.3,
+      "fg3": 2.4
+     },
+     {
+      "pid": "ESPN4433083",
+      "n": "Cam Spencer",
+      "t": "MEM",
+      "pts": 15.9,
+      "reb": 4.0,
+      "ast": 6.5,
+      "fg3": 2.3
+     },
+     {
+      "pid": "ESPN4397014",
+      "n": "Quentin Grimes",
+      "t": "LAL",
+      "pts": 14.0,
+      "reb": 3.6,
+      "ast": 3.3,
+      "fg3": 2.0
+     },
+     {
+      "pid": "ESPN4433136",
+      "n": "Walker Kessler",
+      "t": "LAL",
+      "pts": 13.4,
+      "reb": 10.7,
+      "ast": 2.2,
+      "fg3": 0.3
+     },
+     {
+      "pid": "ESPN5041935",
+      "n": "Cameron Boozer",
+      "t": "MEM",
+      "pts": 12.7,
+      "reb": 6.1,
+      "ast": 3.8,
+      "fg3": 1.4
+     },
+     {
+      "pid": "ESPN4277811",
+      "n": "Collin Sexton",
+      "t": "LAL",
+      "pts": 10.9,
+      "reb": 2.1,
+      "ast": 2.3,
+      "fg3": 1.2
+     },
+     {
+      "pid": "ESPN4592691",
+      "n": "Jake LaRavia",
+      "t": "LAL",
+      "pts": 9.8,
+      "reb": 4.9,
+      "ast": 2.4,
+      "fg3": 1.3
+     },
+     {
+      "pid": "ESPN4433137",
+      "n": "Ziaire Williams",
+      "t": "LAL",
+      "pts": 9.8,
+      "reb": 3.1,
+      "ast": 1.7,
+      "fg3": 1.7
+     },
+     {
+      "pid": "ESPN4432810",
+      "n": "Isaiah Stewart",
+      "t": "MEM",
+      "pts": 9.5,
+      "reb": 3.7,
+      "ast": 0.9,
+      "fg3": 0.8
+     },
+     {
+      "pid": "ESPN2991070",
+      "n": "Jerami Grant",
+      "t": "MEM",
+      "pts": 9.3,
+      "reb": 2.1,
+      "ast": 1.9,
+      "fg3": 1.3
+     },
+     {
+      "pid": "ESPN5112087",
+      "n": "Jaylen Wells",
+      "t": "MEM",
+      "pts": 9.0,
+      "reb": 2.9,
+      "ast": 1.4,
+      "fg3": 1.5
+     },
+     {
+      "pid": "ESPN4431785",
+      "n": "Scotty Pippen Jr.",
+      "t": "MEM",
+      "pts": 8.5,
+      "reb": 2.5,
+      "ast": 2.1,
+      "fg3": 1.0
+     },
+     {
+      "pid": "ESPN4600663",
+      "n": "Zach Edey",
+      "t": "MEM",
+      "pts": 8.2,
+      "reb": 5.7,
+      "ast": 1.3,
+      "fg3": 0.3
+     },
+     {
+      "pid": "ESPN4684806",
+      "n": "Taylor Hendricks",
+      "t": "MEM",
+      "pts": 7.6,
+      "reb": 2.9,
+      "ast": 1.0,
+      "fg3": 0.9
+     },
+     {
+      "pid": "ESPN3907498",
+      "n": "Matisse Thybulle",
+      "t": "LAL",
+      "pts": 7.5,
+      "reb": 2.5,
+      "ast": 1.2,
+      "fg3": 1.5
+     },
+     {
+      "pid": "ESPN4278580",
+      "n": "Sandro Mamukelashvili",
+      "t": "LAL",
+      "pts": 7.3,
+      "reb": 2.9,
+      "ast": 1.2,
+      "fg3": 1.0
+     },
+     {
+      "pid": "ESPN4594326",
+      "n": "Kris Murray",
+      "t": "MEM",
+      "pts": 7.3,
+      "reb": 3.9,
+      "ast": 2.3,
+      "fg3": 1.1
+     },
+     {
+      "pid": "ESPN4781746",
+      "n": "Javon Small",
+      "t": "MEM",
+      "pts": 7.3,
+      "reb": 2.3,
+      "ast": 3.4,
+      "fg3": 1.0
+     },
+     {
+      "pid": "ESPN5060631",
+      "n": "Adou Thiero",
+      "t": "LAL",
+      "pts": 4.9,
+      "reb": 2.0,
+      "ast": 1.1,
+      "fg3": 0.4
+     },
+     {
+      "pid": "ESPN5105817",
+      "n": "Carson Cooper",
+      "t": "LAL",
+      "pts": 4.3,
+      "reb": 1.9,
+      "ast": 1.3,
+      "fg3": 0.4
+     },
+     {
+      "pid": "ESPN4278077",
+      "n": "Jarred Vanderbilt",
+      "t": "LAL",
+      "pts": 2.9,
+      "reb": 2.8,
+      "ast": 1.0,
+      "fg3": 0.2
+     }
+    ]
+   },
    "doubt": [],
    "sc": [
     {
