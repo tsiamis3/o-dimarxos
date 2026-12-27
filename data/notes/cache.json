@@ -1,7 +1,7 @@
 {
 "NBA|2026-12-28|NY|BKN": {
-"hash": "6d77e6c4c3fe",
-"t": "New York Knicks (16η, 15-16, εντός 7-8) – Brooklyn Nets (24η, 12-19, εκτός 7-8). Φόρμα στα τελευταία 5: New York Knicks μόνο μία νίκη, Brooklyn Nets 3 νίκες. Στο πρώτο φετινό ματς: New York Knicks – Brooklyn Nets 103-90. Εκτός New York Knicks: Landry Shamet, Miles McBride. Εκτός Brooklyn Nets: Nolan Traore. Το μοντέλο προτιμά New York Knicks (81%, σκορ περίπου 113-102), όσο περίπου και η αγορά. Στους tipsters, 12 από 17 tipsters του OLBG επιλέγουν BKN Nets. Επιλογή με αξία κατά το μοντέλο: over 212.5 πόντων σε απόδοση 1.91.",
+"hash": "01fad430d91f",
+"t": "New York Knicks (16η, 15-16, εντός 7-8) – Brooklyn Nets (24η, 12-19, εκτός 7-8). Φόρμα στα τελευταία 5: New York Knicks μόνο μία νίκη, Brooklyn Nets 3 νίκες. Στο πρώτο φετινό ματς: New York Knicks – Brooklyn Nets 103-90. Εκτός New York Knicks: Miles McBride. Εκτός Brooklyn Nets: Nolan Traore. Το μοντέλο προτιμά New York Knicks (81%, σκορ περίπου 113-102), όσο περίπου και η αγορά. Στους tipsters, 12 από 17 tipsters του OLBG επιλέγουν BKN Nets. Επιλογή με αξία κατά το μοντέλο: over 212.5 πόντων σε απόδοση 1.91.",
 "src": "template"
 },
 "NBA|2026-12-28|ORL|MIL": {
@@ -10,13 +10,13 @@
 "src": "template"
 },
 "NBA|2026-12-28|CLE|WSH": {
-"hash": "e2b4e6a60996",
-"t": "Cleveland Cavaliers (20η, 14-17, εντός 9-8) – Washington Wizards (25η, 12-20, εκτός 5-11). Φόρμα στα τελευταία 5: Cleveland Cavaliers 4 νίκες, Washington Wizards 3 νίκες. Στο πρώτο φετινό ματς: Washington Wizards – Cleveland Cavaliers 112-125. Εκτός Washington Wizards: Justin Champagnie. Το μοντέλο προτιμά Cleveland Cavaliers (80%, σκορ περίπου 119-108), όσο περίπου και η αγορά. Στους tipsters, 6 από 11 tipsters του OLBG επιλέγουν CLE Cavaliers. Επιλογή με αξία κατά το μοντέλο: χάντικαπ Cleveland Cavaliers σε απόδοση 1.96.",
+"hash": "60f171ffed5a",
+"t": "Cleveland Cavaliers (20η, 14-17, εντός 9-8) – Washington Wizards (25η, 12-20, εκτός 5-11). Φόρμα στα τελευταία 5: Cleveland Cavaliers 4 νίκες, Washington Wizards 3 νίκες. Στο πρώτο φετινό ματς: Washington Wizards – Cleveland Cavaliers 112-125. Εκτός Washington Wizards: Kyshawn George, Justin Champagnie. Το μοντέλο προτιμά Cleveland Cavaliers (80%, σκορ περίπου 119-108), όσο περίπου και η αγορά. Στους tipsters, 6 από 11 tipsters του OLBG επιλέγουν CLE Cavaliers. Επιλογή με αξία κατά το μοντέλο: χάντικαπ Cleveland Cavaliers σε απόδοση 1.96.",
 "src": "template"
 },
 "NBA|2026-12-28|MIA|CHA": {
-"hash": "cabb48eb76fb",
-"t": "Miami Heat (7η, 20-11, εντός 13-4) – Charlotte Hornets (22η, 12-18, εκτός 4-9). Φόρμα στα τελευταία 5: Miami Heat 3 νίκες, Charlotte Hornets 4 νίκες. Στο πρώτο φετινό ματς: Charlotte Hornets – Miami Heat 115-110. Το μοντέλο προτιμά Miami Heat (76%, σκορ περίπου 114-105), όσο περίπου και η αγορά. Στους tipsters, 11 από 14 tipsters του OLBG επιλέγουν CHA Hornets. Επιλογή με αξία κατά το μοντέλο: over 216.5 πόντων σε απόδοση 1.93.",
+"hash": "a3a1da6a47dd",
+"t": "Miami Heat (7η, 20-11, εντός 13-4) – Charlotte Hornets (22η, 12-18, εκτός 4-9). Φόρμα στα τελευταία 5: Miami Heat 3 νίκες, Charlotte Hornets 4 νίκες. Στο πρώτο φετινό ματς: Charlotte Hornets – Miami Heat 115-110. Εκτός Charlotte Hornets: Coby White, Naz Reid, Moussa Diabate. Το μοντέλο προτιμά Miami Heat (76%, σκορ περίπου 114-105), όσο περίπου και η αγορά. Στους tipsters, 11 από 14 tipsters του OLBG επιλέγουν CHA Hornets. Επιλογή με αξία κατά το μοντέλο: over 216.5 πόντων σε απόδοση 1.93.",
 "src": "template"
 },
 "NBA|2026-12-28|SAC|UTAH": {
@@ -25,18 +25,18 @@
 "src": "template"
 },
 "NBA|2026-12-28|DET|POR": {
-"hash": "0af98c44d9ba",
-"t": "Detroit Pistons (12η, 18-13, εντός 7-7) – Portland Trail Blazers (14η, 17-14, εκτός 10-8). Φόρμα στα τελευταία 5: Detroit Pistons 3 νίκες, Portland Trail Blazers 2 νίκες. Εκτός Detroit Pistons: Cade Cunningham, Jalen Duren. Εκτός Portland Trail Blazers: Damian Lillard. Το μοντέλο προτιμά Detroit Pistons (57%, σκορ περίπου 111-108), όσο περίπου και η αγορά. Στους tipsters, 6 από 8 tipsters του OLBG επιλέγουν DET Pistons. Επιλογή με αξία κατά το μοντέλο: χάντικαπ Detroit Pistons σε απόδοση 1.89.",
+"hash": "3abeea938e1b",
+"t": "Detroit Pistons (12η, 18-13, εντός 7-7) – Portland Trail Blazers (14η, 17-14, εκτός 10-8). Φόρμα στα τελευταία 5: Detroit Pistons 3 νίκες, Portland Trail Blazers 2 νίκες. Εκτός Detroit Pistons: Cade Cunningham, Jalen Duren, John Collins. Εκτός Portland Trail Blazers: Damian Lillard. Το μοντέλο προτιμά Detroit Pistons (57%, σκορ περίπου 111-108), όσο περίπου και η αγορά. Στους tipsters, 7 από 9 tipsters του OLBG επιλέγουν DET Pistons. Επιλογή με αξία κατά το μοντέλο: χάντικαπ Detroit Pistons σε απόδοση 1.89.",
 "src": "template"
 },
 "NBA|2026-12-28|SA|ATL": {
-"hash": "4252ab182e24",
-"t": "San Antonio Spurs (1η, 27-7, εντός 12-4) – Atlanta Hawks (10η, 18-12, εκτός 10-5). Φόρμα στα τελευταία 5: San Antonio Spurs 4 νίκες, Atlanta Hawks 3 νίκες. Εκτός San Antonio Spurs: De'Aaron Fox, Keldon Johnson. Εκτός Atlanta Hawks: Jalen Johnson, CJ McCollum, Aaron Wiggins. Το μοντέλο προτιμά San Antonio Spurs (66%, σκορ περίπου 114-108), όσο περίπου και η αγορά. Στους tipsters, 6 από 10 tipsters του OLBG επιλέγουν SA Spurs. Επιλογή με αξία κατά το μοντέλο: over 219.5 πόντων σε απόδοση 1.93.",
+"hash": "aab274751ebb",
+"t": "San Antonio Spurs (1η, 27-7, εντός 12-4) – Atlanta Hawks (10η, 18-12, εκτός 10-5). Φόρμα στα τελευταία 5: San Antonio Spurs 4 νίκες, Atlanta Hawks 3 νίκες. Εκτός San Antonio Spurs: Victor Wembanyama, De'Aaron Fox, Keldon Johnson. Εκτός Atlanta Hawks: Jalen Johnson, CJ McCollum, Aaron Wiggins, Corey Kispert. Το μοντέλο προτιμά San Antonio Spurs (66%, σκορ περίπου 114-108), όσο περίπου και η αγορά. Στους tipsters, 9 από 13 tipsters του OLBG επιλέγουν SA Spurs. Επιλογή με αξία κατά το μοντέλο: over 219.5 πόντων σε απόδοση 1.93.",
 "src": "template"
 },
 "NBA|2026-12-28|DEN|IND": {
-"hash": "e09f92006bf8",
-"t": "Denver Nuggets (11η, 17-12, εντός 5-6) – Indiana Pacers (19η, 14-17, εκτός 8-9). Φόρμα στα τελευταία 5: Denver Nuggets 3 νίκες, Indiana Pacers 3 νίκες. Στο πρώτο φετινό ματς: Indiana Pacers – Denver Nuggets 102-114. Εκτός Denver Nuggets: DeMar DeRozan. Εκτός Indiana Pacers: Tyrese Haliburton, Quenton Jackson. Το μοντέλο προτιμά Denver Nuggets (77%, σκορ περίπου 121-112), όσο περίπου και η αγορά. Στους tipsters, 6 από 6 tipsters του OLBG επιλέγουν IND Pacers +12.50. Επιλογή με αξία κατά το μοντέλο: χάντικαπ Indiana Pacers σε απόδοση 1.94.",
+"hash": "4b902e1f2021",
+"t": "Denver Nuggets (11η, 17-12, εντός 5-6) – Indiana Pacers (19η, 14-17, εκτός 8-9). Φόρμα στα τελευταία 5: Denver Nuggets 3 νίκες, Indiana Pacers 3 νίκες. Στο πρώτο φετινό ματς: Indiana Pacers – Denver Nuggets 102-114. Εκτός Denver Nuggets: DeMar DeRozan. Εκτός Indiana Pacers: Pascal Siakam, Tyrese Haliburton, Aaron Nesmith, Quenton Jackson. Το μοντέλο προτιμά Denver Nuggets (77%, σκορ περίπου 121-112), όσο περίπου και η αγορά. Στους tipsters, 6 από 6 tipsters του OLBG επιλέγουν IND Pacers +12.50. Επιλογή με αξία κατά το μοντέλο: χάντικαπ Indiana Pacers σε απόδοση 1.94.",
 "src": "template"
 },
 "NBA|2026-12-28|GS|MIN": {
@@ -50,8 +50,8 @@
 "src": "template"
 },
 "NBA|2026-12-28|LAC|PHI": {
-"hash": "14714ed655ff",
-"t": "LA Clippers (28η, 6-24, εντός 5-10) – Philadelphia 76ers (8η, 20-11, εκτός 9-5). Φόρμα στα τελευταία 5: LA Clippers μόνο μία νίκη, Philadelphia 76ers 2 νίκες. Εκτός LA Clippers: Isaiah Jackson. Εκτός Philadelphia 76ers: Joel Embiid. Το μοντέλο προτιμά Philadelphia 76ers (77%, σκορ περίπου 106-115), όσο περίπου και η αγορά. Στους tipsters, 6 από 9 tipsters του OLBG επιλέγουν LA Clippers.",
+"hash": "2291fb30b6a9",
+"t": "LA Clippers (28η, 6-24, εντός 5-10) – Philadelphia 76ers (8η, 20-11, εκτός 9-5). Φόρμα στα τελευταία 5: LA Clippers μόνο μία νίκη, Philadelphia 76ers 2 νίκες. Εκτός LA Clippers: Darius Garland, Brandon Ingram, Isaiah Jackson. Εκτός Philadelphia 76ers: Joel Embiid, LeBron James. Το μοντέλο προτιμά Philadelphia 76ers (77%, σκορ περίπου 106-115), όσο περίπου και η αγορά. Στους tipsters, 6 από 9 tipsters του OLBG επιλέγουν LA Clippers.",
 "src": "template"
 },
 "NBA|2026-12-29|TOR|NO": {
