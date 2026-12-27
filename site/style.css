@@ -288,3 +288,13 @@ a.chip[aria-current] { background: var(--accent); border-color: var(--accent); c
 #cmp .srch { width: 100%; margin-bottom: 10px; } #cmp .sres { left: 0; right: 0; width: 100%; }
 #rate { scroll-margin-top: 110px; }
 .sims > div { display: grid; grid-template-columns: 1fr auto 44px; gap: 10px; font-size: 13px; padding: 5px 0; border-bottom: 1px solid var(--line); } .sims .num { text-align: right; } .sims > div:last-child { border: 0; }
+
+/* bet builder (pop up αγώνα + κάρτα αρχικής) */
+.bb { border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; margin-bottom: 10px; }
+.bbh { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.bbh .odds { margin-left: auto; font: 700 18px var(--font-mono, monospace); color: var(--accent); }
+.bb p { margin: 6px 0; font-size: 14px; line-height: 1.5; }
+.bb ul { list-style: none; margin: 0; padding: 0; font-size: 14px; }
+.bb li { display: flex; justify-content: space-between; gap: 10px; padding: 5px 0; border-top: 1px dashed var(--line); }
+.bb li .muted { white-space: nowrap; }
+.bbtag { font-size: 13px; padding-top: 6px; }

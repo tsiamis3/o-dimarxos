@@ -31,16 +31,16 @@ class MatchPopup {
     if (!this.dlg.open) { this.dlg.showModal(); history.pushState({ mpop: 1 }, ""); }
   }
 
-  async open(g, tips, note) {
+  async open(g, tips, note, bb) {
     this.dlg.innerHTML = `<div class="mbox"><div class="empty">Φόρτωση…</div></div>`;
     if (!this.dlg.open) { this.dlg.showModal(); history.pushState({ mpop: 1 }, ""); }
     const D = await loadLeague(g.lg);
-    this.dlg.innerHTML = `<div class="mbox">${this.html(g, D, tips, note)}</div>`;
+    this.dlg.innerHTML = `<div class="mbox">${this.html(g, D, tips, note, bb)}</div>`;
     this.dlg.querySelector(".mbox").scrollTop = 0;
   }
 
   // ------------------------------------------------------------------ κομμάτια
-  html(g, D, tips, note) {
+  html(g, D, tips, note, bb) {
     const foot = (LEAGUES[g.lg] || {}).s === "football";
     const sec = (t, body) => (body ? `<section><h4>${t}</h4>${body}</section>` : "");
     return `<header class="mhd">
@@ -49,6 +49,7 @@ class MatchPopup {
         <h3><a href="${teamUrl(g.lg, g.h)}">${esc(g.hn)}</a> <span class="muted">–</span> <a href="${teamUrl(g.lg, g.a)}">${esc(g.an)}</a></h3>
       </header>
       ${note ? sec("Σύνοψη", `<p class="note">${esc(note.t)}</p><div class="muted small">${note.src === "llm" ? "Γραμμένο αυτόματα από μικρό LLM (Qwen2.5 3B), μόνο από τα στοιχεία αυτής της σελίδας· οι αριθμοί ελέγχονται αυτόματα." : "Αυτόματο κείμενο από τα στοιχεία αυτής της σελίδας."}</div>`) : ""}
+      ${sec("Bet builder", this.builders(bb))}
       ${sec("Πρόβλεψη μοντέλου vs αγορά", this.markets(g, foot))}
       ${D ? sec("Σύγκριση ομάδων", this.compare(g, D, foot)) : ""}
       ${D ? sec("Τελευταίοι αγώνες", this.form(g, D)) : ""}
@@ -56,6 +57,18 @@ class MatchPopup {
       ${D && !foot ? sec("Κορυφαίοι παίκτες", this.players(g, D)) : ""}
       ${sec("Tipsters", tips.length ? `<div class="tipsline">${tips.map((t) => tipAny(t)).join("<br>")}</div><div class="muted small">OLBG: πόσοι tipsters διάλεξαν τη δημοφιλέστερη επιλογή (σχεδόν πάντα για τον νικητή). Betarades: συγκεκριμένα tips με απόδοση· ✓/✗ = αποτέλεσμα.</div>` : "")}
       ${D ? "" : `<div class="muted">Δεν βρέθηκαν στατιστικά για αυτή τη λίγκα.</div>`}`;
+  }
+
+  // σενάρια bet builder (site/builders.json, scripts/betbuilder/builder.py)
+  builders(bb) {
+    if (!bb) return "";
+    const ST = { pts: "πόντοι", reb: "ριμπάουντ", ast: "ασίστ", fg3: "τρίποντα" }, R = bb.record;
+    return bb.sc.map((s) => `<div class="bb"><div class="bbh"><b>${esc(s.title)}</b>${s.combo ? `<span class="badge acc">Διπλό της ημέρας</span>` : ""}<span class="odds" title="1 / πιθανότητα μοντέλου">${f1(s.fair)}</span></div>
+        <p>${esc(s.t)}</p>
+        <ul>${s.wn ? `<li>Νίκη ${esc(s.wn)}<span class="muted">${pc(s.pw)}</span></li>` : ""}${s.legs.map((l) => `<li>${esc(l.n)} ${l.line}+ ${ST[l.s]}<span class="muted">${l.h}/${l.of} · ${pc(l.p)}</span></li>`).join("")}</ul></div>`).join("") +
+      `<div class="muted small">Ο αριθμός δεξιά είναι η δίκαιη απόδοση (1 / πιθανότητα του μοντέλου), όχι τιμή στοιχηματικής. 6/10 = πόσες φορές το έπιασε στα τελευταία 10.
+        ${bb.out.length ? `Εκτός: ${bb.out.map(esc).join(", ")}. ` : ""}${bb.doubt.length ? `Αμφίβολοι: ${bb.doubt.map(esc).join(", ")}. ` : ""}Ενημέρωση ${esc(bb.updated)}.
+        ${R && R.n ? `Ρεκόρ: ${R.won}/${R.n} σενάρια (αναμενόμενα ${f1(R.exp)}), ${R.legs_won}/${R.legs} σκέλη.` : ""}</div>`;
   }
 
   // πίνακας: αγορά | μοντέλο | αγορά (χωρίς γκανιότα) | απόδοση | EV

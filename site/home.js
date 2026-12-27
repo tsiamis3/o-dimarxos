@@ -5,7 +5,7 @@
    ============================================================================= */
 "use strict";
 const HUI = { day: null, lg: "all", home: null, night: null };
-let HOME = null, HTIPS = { items: [] }, SHOWN = [], NOTES = {}, PROPS = null;
+let HOME = null, HTIPS = { items: [] }, SHOWN = [], NOTES = {}, PROPS = null, BBS = null;
 const POP = new MatchPopup();
 
 // picks με θετικό EV· «με ιστορικό» μόνο όπου το backtest του μοντέλου είναι θετικό (π.χ. NBA over/under)
@@ -121,10 +121,10 @@ function nightTips(g) {
   return out;
 }
 function nightCard(g, i) {
-  const T = nightTips(g);
+  const T = nightTips(g), bb = gameBB(g);
   return `<article class="card game click" data-gi="${i}" tabindex="0" title="Λεπτομέρειες αγώνα"><div class="hd"><b class="num ko">${esc(g.tm || "–")}</b>${T.length ? `<span class="badge acc">${T.length} tip${T.length > 1 ? "s" : ""}</span>` : ""}</div>
     ${gameBody(g)}
-    ${T.length ? `<ul class="gtips">${T.map((t) => `<li>${t}</li>`).join("")}</ul>` : ""}<div class="more">Λεπτομέρειες ›</div></article>`;
+    ${T.length ? `<ul class="gtips">${T.map((t) => `<li>${t}</li>`).join("")}</ul>` : ""}${bb?.sc.length ? `<div class="bbtag"><b>${bb.sc.length} bet builder</b>${bb.sc.some((s) => s.combo) ? ` <span class="badge acc">στο διπλό της ημέρας</span>` : ""}</div>` : ""}<div class="more">Λεπτομέρειες ›</div></article>`;
 }
 /** λίγκα χωρίς προβλέψεις ακόμη: σκέτο πρόγραμμα της επόμενης αγωνιστικής */
 function fixtures(lg) {
@@ -178,7 +178,7 @@ document.addEventListener("click", (e) => {
   const lg = e.target.closest("[data-leg]");
   if (lg) {
     const l = HOME.nba_treble.legs[+lg.dataset.leg], key = [l.lg, l.d, l.h, l.a].join("|");
-    POP.why(l, legLabel(l), () => { const g = HOME.games.find((x) => gkey(x) === key); if (g) POP.open(g, gameTips(g, HTIPS), NOTES[key]); });
+    POP.why(l, legLabel(l), () => { const g = HOME.games.find((x) => gkey(x) === key); if (g) POP.open(g, gameTips(g, HTIPS), NOTES[key], gameBB(g)); });
     return;
   }
   const c = e.target.closest("[data-gi]"); if (c) { openGame(+c.dataset.gi); return; }
@@ -188,9 +188,16 @@ document.addEventListener("keydown", (e) => {
   const c = e.target.closest?.("[data-gi]");
   if (c && e.target === c) { e.preventDefault(); openGame(+c.dataset.gi); }
 });
+/** σενάρια bet builder ενός αγώνα, με σήμανση όσων είναι στο διπλό της ημέρας */
+function gameBB(g) {
+  const k = gkey(g), b = BBS?.games?.[k];
+  if (!b) return null;
+  const cb = (BBS.combo?.legs || []).filter((x) => x[0] === k).map((x) => x[1]);
+  return { ...b, sc: b.sc.map((s, i) => ({ ...s, combo: cb.includes(i) })), updated: BBS.updated, record: BBS.record };
+}
 const gkey = (g) => [g.lg, g.d, g.h, g.a].join("|");
-function openGame(i) { const g = SHOWN[i]; if (g) POP.open(g, gameTips(g, HTIPS), NOTES[gkey(g)]); }
+function openGame(i) { const g = SHOWN[i]; if (g) POP.open(g, gameTips(g, HTIPS), NOTES[gkey(g)], gameBB(g)); }
 $("#theme").addEventListener("click", themeToggle);
 Promise.all([getJSON("data/home.json?v=__BUILD__").catch(() => null), loadTips(), getJSON("notes.json?v=__BUILD__").catch(() => null),
-  getJSON("props.json?v=__BUILD__").catch(() => null)])
-  .then(([h, t, n, p]) => { HOME = h; HTIPS = t || { items: [] }; NOTES = n?.notes || {}; PROPS = p; render(); });
+  getJSON("props.json?v=__BUILD__").catch(() => null), getJSON("builders.json?v=__BUILD__").catch(() => null)])
+  .then(([h, t, n, p, b]) => { BBS = b; HOME = h; HTIPS = t || { items: [] }; NOTES = n?.notes || {}; PROPS = p; render(); });

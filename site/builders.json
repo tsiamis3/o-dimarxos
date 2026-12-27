@@ -1,0 +1,2384 @@
+{
+ "updated": "2026-12-28 01:01",
+ "inj_at": "2026-12-27 12:03",
+ "checked": true,
+ "night": "2026-12-27",
+ "games": {
+  "NBA|2026-12-28|CLE|WSH": {
+   "gc": 401910196,
+   "tm": "01:00",
+   "hn": "Cleveland Cavaliers",
+   "an": "Washington Wizards",
+   "out": [
+    "Jaylon Tyson"
+   ],
+   "doubt": [
+    "Anthony Davis",
+    "Kyshawn George"
+   ],
+   "sc": [
+    {
+     "k": "fav",
+     "title": "Το φαβορί επιβάλλεται",
+     "win": "CLE",
+     "wn": "Cleveland Cavaliers",
+     "pw": 0.767,
+     "legs": [
+      {
+       "pid": "ESPN3908809",
+       "n": "Donovan Mitchell",
+       "t": "CLE",
+       "s": "pts",
+       "line": 20,
+       "p": 0.634,
+       "mu": 23.1,
+       "h": 8,
+       "of": 10
+      },
+      {
+       "pid": "ESPN3992",
+       "n": "James Harden",
+       "t": "CLE",
+       "s": "fg3",
+       "line": 3,
+       "p": 0.559,
+       "mu": 3.0,
+       "h": 8,
+       "of": 10
+      },
+      {
+       "pid": "ESPN3992",
+       "n": "James Harden",
+       "t": "CLE",
+       "s": "ast",
+       "line": 6,
+       "p": 0.672,
+       "mu": 7.0,
+       "h": 8,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4432158",
+       "n": "Evan Mobley",
+       "t": "CLE",
+       "s": "reb",
+       "line": 8,
+       "p": 0.528,
+       "mu": 8.0,
+       "h": 6,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4277905",
+       "n": "Trae Young",
+       "t": "WSH",
+       "s": "ast",
+       "line": 8,
+       "p": 0.6,
+       "mu": 8.6,
+       "h": 7,
+       "of": 10
+      },
+      {
+       "pid": "ESPN5142718",
+       "n": "AJ Dybantsa",
+       "t": "WSH",
+       "s": "pts",
+       "line": 15,
+       "p": 0.584,
+       "mu": 16.8,
+       "h": 8,
+       "of": 10
+      }
+     ],
+     "p": 0.0369,
+     "fair": 27.1,
+     "t": "Κερδίζουν οι Cleveland Cavaliers με οδηγό Trae Young και Donovan Mitchell."
+    },
+    {
+     "k": "duel",
+     "title": "Μονομαχία των σταρ",
+     "win": null,
+     "wn": null,
+     "pw": null,
+     "legs": [
+      {
+       "pid": "ESPN3908809",
+       "n": "Donovan Mitchell",
+       "t": "CLE",
+       "s": "pts",
+       "line": 20,
+       "p": 0.634,
+       "mu": 23.1,
+       "h": 8,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4277905",
+       "n": "Trae Young",
+       "t": "WSH",
+       "s": "ast",
+       "line": 8,
+       "p": 0.6,
+       "mu": 8.6,
+       "h": 7,
+       "of": 10
+      },
+      {
+       "pid": "ESPN3992",
+       "n": "James Harden",
+       "t": "CLE",
+       "s": "fg3",
+       "line": 3,
+       "p": 0.559,
+       "mu": 3.0,
+       "h": 8,
+       "of": 10
+      },
+      {
+       "pid": "ESPN5142718",
+       "n": "AJ Dybantsa",
+       "t": "WSH",
+       "s": "pts",
+       "line": 15,
+       "p": 0.584,
+       "mu": 16.8,
+       "h": 8,
+       "of": 10
+      },
+      {
+       "pid": "ESPN3992",
+       "n": "James Harden",
+       "t": "CLE",
+       "s": "ast",
+       "line": 6,
+       "p": 0.672,
+       "mu": 7.0,
+       "h": 8,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4277905",
+       "n": "Trae Young",
+       "t": "WSH",
+       "s": "pts",
+       "line": 15,
+       "p": 0.521,
+       "mu": 15.7,
+       "h": 7,
+       "of": 10
+      }
+     ],
+     "p": 0.0485,
+     "fair": 20.6,
+     "t": "Ανοιχτό ματς, οι σταρ και των δύο ομάδων πιάνουν τα νούμερά τους (Trae Young και Donovan Mitchell)."
+    },
+    {
+     "k": "dog",
+     "title": "Ανατροπή",
+     "win": "WSH",
+     "wn": "Washington Wizards",
+     "pw": 0.233,
+     "legs": [
+      {
+       "pid": "ESPN4277905",
+       "n": "Trae Young",
+       "t": "WSH",
+       "s": "ast",
+       "line": 8,
+       "p": 0.6,
+       "mu": 8.6,
+       "h": 7,
+       "of": 10
+      },
+      {
+       "pid": "ESPN5142718",
+       "n": "AJ Dybantsa",
+       "t": "WSH",
+       "s": "pts",
+       "line": 15,
+       "p": 0.584,
+       "mu": 16.8,
+       "h": 8,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4277905",
+       "n": "Trae Young",
+       "t": "WSH",
+       "s": "pts",
+       "line": 15,
+       "p": 0.521,
+       "mu": 15.7,
+       "h": 7,
+       "of": 10
+      },
+      {
+       "pid": "ESPN5142718",
+       "n": "AJ Dybantsa",
+       "t": "WSH",
+       "s": "reb",
+       "line": 6,
+       "p": 0.555,
+       "mu": 6.2,
+       "h": 6,
+       "of": 10
+      }
+     ],
+     "p": 0.041,
+     "fair": 24.4,
+     "t": "Έκπληξη από τους Washington Wizards, με μεγάλη βραδιά από Trae Young και AJ Dybantsa."
+    }
+   ]
+  },
+  "NBA|2026-12-28|MIA|CHA": {
+   "gc": 401910197,
+   "tm": "01:00",
+   "hn": "Miami Heat",
+   "an": "Charlotte Hornets",
+   "out": [
+    "Moussa Diabate",
+    "Coby White",
+    "Naz Reid"
+   ],
+   "doubt": [
+    "Grayson Allen"
+   ],
+   "sc": [
+    {
+     "k": "fav",
+     "title": "Το φαβορί επιβάλλεται",
+     "win": "MIA",
+     "wn": "Miami Heat",
+     "pw": 0.772,
+     "legs": [
+      {
+       "pid": "ESPN3032977",
+       "n": "Giannis Antetokounmpo",
+       "t": "MIA",
+       "s": "pts",
+       "line": 25,
+       "p": 0.481,
+       "mu": 25.0,
+       "h": 5,
+       "of": 10
+      },
+      {
+       "pid": "ESPN3032977",
+       "n": "Giannis Antetokounmpo",
+       "t": "MIA",
+       "s": "reb",
+       "line": 10,
+       "p": 0.598,
+       "mu": 10.7,
+       "h": 6,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4278053",
+       "n": "Davion Mitchell",
+       "t": "MIA",
+       "s": "ast",
+       "line": 8,
+       "p": 0.521,
+       "mu": 7.9,
+       "h": 7,
+       "of": 10
+      },
+      {
+       "pid": "ESPN6475",
+       "n": "Klay Thompson",
+       "t": "MIA",
+       "s": "fg3",
+       "line": 3,
+       "p": 0.537,
+       "mu": 2.9,
+       "h": 8,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4066261",
+       "n": "Bam Adebayo",
+       "t": "MIA",
+       "s": "reb",
+       "line": 8,
+       "p": 0.533,
+       "mu": 8.1,
+       "h": 5,
+       "of": 10
+      }
+     ],
+     "p": 0.0439,
+     "fair": 22.8,
+     "t": "Κερδίζουν οι Miami Heat με οδηγό Giannis Antetokounmpo."
+    },
+    {
+     "k": "duel",
+     "title": "Μονομαχία των σταρ",
+     "win": null,
+     "wn": null,
+     "pw": null,
+     "legs": [
+      {
+       "pid": "ESPN3032977",
+       "n": "Giannis Antetokounmpo",
+       "t": "MIA",
+       "s": "pts",
+       "line": 25,
+       "p": 0.481,
+       "mu": 25.0,
+       "h": 5,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4433287",
+       "n": "Brandon Miller",
+       "t": "CHA",
+       "s": "pts",
+       "line": 20,
+       "p": 0.541,
+       "mu": 21.2,
+       "h": 4,
+       "of": 10
+      },
+      {
+       "pid": "ESPN3032977",
+       "n": "Giannis Antetokounmpo",
+       "t": "MIA",
+       "s": "reb",
+       "line": 10,
+       "p": 0.598,
+       "mu": 10.7,
+       "h": 6,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4278053",
+       "n": "Davion Mitchell",
+       "t": "MIA",
+       "s": "ast",
+       "line": 8,
+       "p": 0.521,
+       "mu": 7.9,
+       "h": 7,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4576060",
+       "n": "Ryan Kalkbrenner",
+       "t": "CHA",
+       "s": "reb",
+       "line": 6,
+       "p": 0.645,
+       "mu": 6.9,
+       "h": 5,
+       "of": 10
+      },
+      {
+       "pid": "ESPN6475",
+       "n": "Klay Thompson",
+       "t": "MIA",
+       "s": "fg3",
+       "line": 3,
+       "p": 0.537,
+       "mu": 2.9,
+       "h": 8,
+       "of": 10
+      }
+     ],
+     "p": 0.0321,
+     "fair": 31.2,
+     "t": "Ανοιχτό ματς, οι σταρ και των δύο ομάδων πιάνουν τα νούμερά τους (Giannis Antetokounmpo)."
+    },
+    {
+     "k": "dog",
+     "title": "Ανατροπή",
+     "win": "CHA",
+     "wn": "Charlotte Hornets",
+     "pw": 0.228,
+     "legs": [
+      {
+       "pid": "ESPN4433287",
+       "n": "Brandon Miller",
+       "t": "CHA",
+       "s": "pts",
+       "line": 20,
+       "p": 0.541,
+       "mu": 21.2,
+       "h": 4,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4576060",
+       "n": "Ryan Kalkbrenner",
+       "t": "CHA",
+       "s": "reb",
+       "line": 6,
+       "p": 0.645,
+       "mu": 6.9,
+       "h": 5,
+       "of": 10
+      },
+      {
+       "pid": "ESPN3032979",
+       "n": "Dennis Schroder",
+       "t": "CHA",
+       "s": "ast",
+       "line": 4,
+       "p": 0.6,
+       "mu": 4.3,
+       "h": 5,
+       "of": 10
+      },
+      {
+       "pid": "ESPN5060701",
+       "n": "Christian Anderson",
+       "t": "CHA",
+       "s": "fg3",
+       "line": 2,
+       "p": 0.515,
+       "mu": 1.8,
+       "h": 6,
+       "of": 10
+      }
+     ],
+     "p": 0.0358,
+     "fair": 27.9,
+     "t": "Έκπληξη από τους Charlotte Hornets, με μεγάλη βραδιά από Brandon Miller και Ryan Kalkbrenner."
+    }
+   ]
+  },
+  "NBA|2026-12-28|NY|BKN": {
+   "gc": 401910198,
+   "tm": "01:00",
+   "hn": "New York Knicks",
+   "an": "Brooklyn Nets",
+   "out": [
+    "Miles McBride",
+    "Landry Shamet",
+    "Nolan Traore"
+   ],
+   "doubt": [],
+   "sc": [
+    {
+     "k": "fav",
+     "title": "Το φαβορί επιβάλλεται",
+     "win": "NY",
+     "wn": "New York Knicks",
+     "pw": 0.783,
+     "legs": [
+      {
+       "pid": "ESPN3136195",
+       "n": "Karl-Anthony Towns",
+       "t": "NY",
+       "s": "reb",
+       "line": 12,
+       "p": 0.63,
+       "mu": 13.1,
+       "h": 7,
+       "of": 10
+      },
+      {
+       "pid": "ESPN3934672",
+       "n": "Jalen Brunson",
+       "t": "NY",
+       "s": "pts",
+       "line": 25,
+       "p": 0.49,
+       "mu": 25.2,
+       "h": 6,
+       "of": 10
+      },
+      {
+       "pid": "ESPN3136195",
+       "n": "Karl-Anthony Towns",
+       "t": "NY",
+       "s": "pts",
+       "line": 20,
+       "p": 0.488,
+       "mu": 20.1,
+       "h": 6,
+       "of": 10
+      },
+      {
+       "pid": "ESPN3934672",
+       "n": "Jalen Brunson",
+       "t": "NY",
+       "s": "ast",
+       "line": 6,
+       "p": 0.544,
+       "mu": 6.0,
+       "h": 6,
+       "of": 10
+      },
+      {
+       "pid": "ESPN3147657",
+       "n": "Mikal Bridges",
+       "t": "NY",
+       "s": "fg3",
+       "line": 2,
+       "p": 0.647,
+       "mu": 2.3,
+       "h": 6,
+       "of": 10
+      },
+      {
+       "pid": "ESPN5101761",
+       "n": "Mikel Brown Jr.",
+       "t": "BKN",
+       "s": "fg3",
+       "line": 3,
+       "p": 0.595,
+       "mu": 3.2,
+       "h": 8,
+       "of": 10
+      }
+     ],
+     "p": 0.0332,
+     "fair": 30.2,
+     "t": "Κερδίζουν οι New York Knicks με οδηγό Karl-Anthony Towns και Jalen Brunson."
+    },
+    {
+     "k": "duel",
+     "title": "Μονομαχία των σταρ",
+     "win": null,
+     "wn": null,
+     "pw": null,
+     "legs": [
+      {
+       "pid": "ESPN3136195",
+       "n": "Karl-Anthony Towns",
+       "t": "NY",
+       "s": "reb",
+       "line": 12,
+       "p": 0.63,
+       "mu": 13.1,
+       "h": 7,
+       "of": 10
+      },
+      {
+       "pid": "ESPN5101761",
+       "n": "Mikel Brown Jr.",
+       "t": "BKN",
+       "s": "fg3",
+       "line": 3,
+       "p": 0.595,
+       "mu": 3.2,
+       "h": 8,
+       "of": 10
+      },
+      {
+       "pid": "ESPN3934672",
+       "n": "Jalen Brunson",
+       "t": "NY",
+       "s": "pts",
+       "line": 25,
+       "p": 0.49,
+       "mu": 25.2,
+       "h": 6,
+       "of": 10
+      },
+      {
+       "pid": "ESPN3064514",
+       "n": "Julius Randle",
+       "t": "BKN",
+       "s": "pts",
+       "line": 20,
+       "p": 0.529,
+       "mu": 20.9,
+       "h": 7,
+       "of": 10
+      },
+      {
+       "pid": "ESPN3136195",
+       "n": "Karl-Anthony Towns",
+       "t": "NY",
+       "s": "pts",
+       "line": 20,
+       "p": 0.488,
+       "mu": 20.1,
+       "h": 6,
+       "of": 10
+      }
+     ],
+     "p": 0.0515,
+     "fair": 19.4,
+     "t": "Ανοιχτό ματς, οι σταρ και των δύο ομάδων πιάνουν τα νούμερά τους (Karl-Anthony Towns και Jalen Brunson)."
+    },
+    {
+     "k": "dog",
+     "title": "Ανατροπή",
+     "win": "BKN",
+     "wn": "Brooklyn Nets",
+     "pw": 0.217,
+     "legs": [
+      {
+       "pid": "ESPN5101761",
+       "n": "Mikel Brown Jr.",
+       "t": "BKN",
+       "s": "fg3",
+       "line": 3,
+       "p": 0.595,
+       "mu": 3.2,
+       "h": 8,
+       "of": 10
+      },
+      {
+       "pid": "ESPN3064514",
+       "n": "Julius Randle",
+       "t": "BKN",
+       "s": "pts",
+       "line": 20,
+       "p": 0.529,
+       "mu": 20.9,
+       "h": 7,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4397688",
+       "n": "Trey Murphy III",
+       "t": "BKN",
+       "s": "fg3",
+       "line": 3,
+       "p": 0.56,
+       "mu": 3.0,
+       "h": 8,
+       "of": 10
+      }
+     ],
+     "p": 0.0492,
+     "fair": 20.3,
+     "t": "Έκπληξη από τους Brooklyn Nets, με μεγάλη βραδιά από Mikel Brown Jr. και Julius Randle."
+    }
+   ]
+  },
+  "NBA|2026-12-28|ORL|MIL": {
+   "gc": 401910199,
+   "tm": "01:00",
+   "hn": "Orlando Magic",
+   "an": "Milwaukee Bucks",
+   "out": [
+    "Franz Wagner",
+    "Goga Bitadze",
+    "Myles Turner",
+    "Jaime Jaquez Jr.",
+    "Kyle Kuzma",
+    "Ousmane Dieng"
+   ],
+   "doubt": [
+    "Kevin Porter Jr.",
+    "Kel'el Ware"
+   ],
+   "sc": [
+    {
+     "k": "fav",
+     "title": "Το φαβορί επιβάλλεται",
+     "win": "ORL",
+     "wn": "Orlando Magic",
+     "pw": 0.735,
+     "legs": [
+      {
+       "pid": "ESPN4066320",
+       "n": "Desmond Bane",
+       "t": "ORL",
+       "s": "fg3",
+       "line": 4,
+       "p": 0.581,
+       "mu": 4.2,
+       "h": 7,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4702382",
+       "n": "Tristan da Silva",
+       "t": "ORL",
+       "s": "fg3",
+       "line": 3,
+       "p": 0.549,
+       "mu": 3.0,
+       "h": 7,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4277847",
+       "n": "Wendell Carter Jr.",
+       "t": "ORL",
+       "s": "reb",
+       "line": 8,
+       "p": 0.544,
+       "mu": 8.2,
+       "h": 6,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4432165",
+       "n": "Jalen Suggs",
+       "t": "ORL",
+       "s": "pts",
+       "line": 15,
+       "p": 0.579,
+       "mu": 16.7,
+       "h": 6,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4432165",
+       "n": "Jalen Suggs",
+       "t": "ORL",
+       "s": "ast",
+       "line": 6,
+       "p": 0.463,
+       "mu": 5.5,
+       "h": 5,
+       "of": 10
+      }
+     ],
+     "p": 0.0427,
+     "fair": 23.4,
+     "t": "Κερδίζουν οι Orlando Magic με οδηγό Desmond Bane και Tristan da Silva."
+    },
+    {
+     "k": "duel",
+     "title": "Μονομαχία των σταρ",
+     "win": null,
+     "wn": null,
+     "pw": null,
+     "legs": [
+      {
+       "pid": "ESPN4066320",
+       "n": "Desmond Bane",
+       "t": "ORL",
+       "s": "fg3",
+       "line": 4,
+       "p": 0.581,
+       "mu": 4.2,
+       "h": 7,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4395725",
+       "n": "Tyler Herro",
+       "t": "MIL",
+       "s": "fg3",
+       "line": 3,
+       "p": 0.589,
+       "mu": 3.2,
+       "h": 7,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4702382",
+       "n": "Tristan da Silva",
+       "t": "ORL",
+       "s": "fg3",
+       "line": 3,
+       "p": 0.549,
+       "mu": 3.0,
+       "h": 7,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4591725",
+       "n": "Ryan Rollins",
+       "t": "MIL",
+       "s": "pts",
+       "line": 15,
+       "p": 0.528,
+       "mu": 15.8,
+       "h": 6,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4277847",
+       "n": "Wendell Carter Jr.",
+       "t": "ORL",
+       "s": "reb",
+       "line": 8,
+       "p": 0.544,
+       "mu": 8.2,
+       "h": 6,
+       "of": 10
+      }
+     ],
+     "p": 0.0522,
+     "fair": 19.2,
+     "t": "Ανοιχτό ματς, οι σταρ και των δύο ομάδων πιάνουν τα νούμερά τους (Desmond Bane και Tyler Herro)."
+    },
+    {
+     "k": "dog",
+     "title": "Ανατροπή",
+     "win": "MIL",
+     "wn": "Milwaukee Bucks",
+     "pw": 0.265,
+     "legs": [
+      {
+       "pid": "ESPN4395725",
+       "n": "Tyler Herro",
+       "t": "MIL",
+       "s": "fg3",
+       "line": 3,
+       "p": 0.589,
+       "mu": 3.2,
+       "h": 7,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4591725",
+       "n": "Ryan Rollins",
+       "t": "MIL",
+       "s": "pts",
+       "line": 15,
+       "p": 0.528,
+       "mu": 15.8,
+       "h": 6,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4397475",
+       "n": "AJ Green",
+       "t": "MIL",
+       "s": "fg3",
+       "line": 2,
+       "p": 0.639,
+       "mu": 2.3,
+       "h": 8,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4066320",
+       "n": "Desmond Bane",
+       "t": "ORL",
+       "s": "fg3",
+       "line": 4,
+       "p": 0.581,
+       "mu": 4.2,
+       "h": 7,
+       "of": 10
+      }
+     ],
+     "p": 0.0362,
+     "fair": 27.6,
+     "t": "Έκπληξη από τους Milwaukee Bucks, με μεγάλη βραδιά από Desmond Bane και Tyler Herro."
+    }
+   ]
+  },
+  "NBA|2026-12-28|SAC|UTAH": {
+   "gc": 401910200,
+   "tm": "01:00",
+   "hn": "Sacramento Kings",
+   "an": "Utah Jazz",
+   "out": [
+    "Keegan Murray",
+    "Leaky Black",
+    "Josh Green",
+    "Darryn Peterson",
+    "Jusuf Nurkic"
+   ],
+   "doubt": [],
+   "sc": [
+    {
+     "k": "fav",
+     "title": "Το φαβορί επιβάλλεται",
+     "win": "UTAH",
+     "wn": "Utah Jazz",
+     "pw": 0.571,
+     "legs": [
+      {
+       "pid": "ESPN4066336",
+       "n": "Lauri Markkanen",
+       "t": "UTAH",
+       "s": "fg3",
+       "line": 4,
+       "p": 0.475,
+       "mu": 3.6,
+       "h": 4,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4433627",
+       "n": "Keyonte George",
+       "t": "UTAH",
+       "s": "ast",
+       "line": 8,
+       "p": 0.505,
+       "mu": 7.8,
+       "h": 6,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4433627",
+       "n": "Keyonte George",
+       "t": "UTAH",
+       "s": "pts",
+       "line": 15,
+       "p": 0.672,
+       "mu": 18.5,
+       "h": 8,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4873138",
+       "n": "Ace Bailey",
+       "t": "UTAH",
+       "s": "pts",
+       "line": 15,
+       "p": 0.536,
+       "mu": 16.0,
+       "h": 5,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4066336",
+       "n": "Lauri Markkanen",
+       "t": "UTAH",
+       "s": "reb",
+       "line": 6,
+       "p": 0.556,
+       "mu": 6.2,
+       "h": 5,
+       "of": 10
+      }
+     ],
+     "p": 0.0391,
+     "fair": 25.6,
+     "t": "Κερδίζουν οι Utah Jazz με οδηγό Lauri Markkanen και Keyonte George."
+    },
+    {
+     "k": "duel",
+     "title": "Μονομαχία των σταρ",
+     "win": null,
+     "wn": null,
+     "pw": null,
+     "legs": [
+      {
+       "pid": "ESPN4066336",
+       "n": "Lauri Markkanen",
+       "t": "UTAH",
+       "s": "fg3",
+       "line": 4,
+       "p": 0.475,
+       "mu": 3.6,
+       "h": 4,
+       "of": 10
+      },
+      {
+       "pid": "ESPN3155942",
+       "n": "Domantas Sabonis",
+       "t": "SAC",
+       "s": "reb",
+       "line": 12,
+       "p": 0.488,
+       "mu": 11.7,
+       "h": 4,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4433627",
+       "n": "Keyonte George",
+       "t": "UTAH",
+       "s": "ast",
+       "line": 8,
+       "p": 0.505,
+       "mu": 7.8,
+       "h": 6,
+       "of": 10
+      },
+      {
+       "pid": "ESPN5142620",
+       "n": "Darius Acuff Jr.",
+       "t": "SAC",
+       "s": "pts",
+       "line": 20,
+       "p": 0.623,
+       "mu": 22.9,
+       "h": 8,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4433627",
+       "n": "Keyonte George",
+       "t": "UTAH",
+       "s": "pts",
+       "line": 15,
+       "p": 0.672,
+       "mu": 18.5,
+       "h": 8,
+       "of": 10
+      }
+     ],
+     "p": 0.0503,
+     "fair": 19.9,
+     "t": "Ανοιχτό ματς, οι σταρ και των δύο ομάδων πιάνουν τα νούμερά τους (Domantas Sabonis και Lauri Markkanen)."
+    },
+    {
+     "k": "dog",
+     "title": "Ανατροπή",
+     "win": "SAC",
+     "wn": "Sacramento Kings",
+     "pw": 0.429,
+     "legs": [
+      {
+       "pid": "ESPN3155942",
+       "n": "Domantas Sabonis",
+       "t": "SAC",
+       "s": "reb",
+       "line": 12,
+       "p": 0.488,
+       "mu": 11.7,
+       "h": 4,
+       "of": 10
+      },
+      {
+       "pid": "ESPN5142620",
+       "n": "Darius Acuff Jr.",
+       "t": "SAC",
+       "s": "pts",
+       "line": 20,
+       "p": 0.623,
+       "mu": 22.9,
+       "h": 8,
+       "of": 10
+      },
+      {
+       "pid": "ESPN5142620",
+       "n": "Darius Acuff Jr.",
+       "t": "SAC",
+       "s": "ast",
+       "line": 8,
+       "p": 0.509,
+       "mu": 7.8,
+       "h": 3,
+       "of": 10
+      },
+      {
+       "pid": "ESPN3064440",
+       "n": "Zach LaVine",
+       "t": "SAC",
+       "s": "fg3",
+       "line": 3,
+       "p": 0.511,
+       "mu": 2.8,
+       "h": 5,
+       "of": 10
+      }
+     ],
+     "p": 0.0469,
+     "fair": 21.3,
+     "t": "Έκπληξη από τους Sacramento Kings, με μεγάλη βραδιά από Domantas Sabonis και Darius Acuff Jr.."
+    }
+   ]
+  },
+  "NBA|2026-12-28|DET|POR": {
+   "gc": 401910201,
+   "tm": "02:00",
+   "hn": "Detroit Pistons",
+   "an": "Portland Trail Blazers",
+   "out": [
+    "Cade Cunningham",
+    "Damian Lillard"
+   ],
+   "doubt": [
+    "John Collins"
+   ],
+   "sc": [
+    {
+     "k": "fav",
+     "title": "Το φαβορί επιβάλλεται",
+     "win": "DET",
+     "wn": "Detroit Pistons",
+     "pw": 0.532,
+     "legs": [
+      {
+       "pid": "ESPN3157465",
+       "n": "Duncan Robinson",
+       "t": "DET",
+       "s": "fg3",
+       "line": 3,
+       "p": 0.586,
+       "mu": 3.1,
+       "h": 7,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4395702",
+       "n": "Isaiah Joe",
+       "t": "DET",
+       "s": "fg3",
+       "line": 3,
+       "p": 0.528,
+       "mu": 2.9,
+       "h": 6,
+       "of": 10
+      },
+      {
+       "pid": "ESPN5107199",
+       "n": "Daniss Jenkins",
+       "t": "DET",
+       "s": "fg3",
+       "line": 3,
+       "p": 0.475,
+       "mu": 2.6,
+       "h": 7,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4684742",
+       "n": "Ausar Thompson",
+       "t": "DET",
+       "s": "reb",
+       "line": 8,
+       "p": 0.482,
+       "mu": 7.6,
+       "h": 8,
+       "of": 10
+      }
+     ],
+     "p": 0.0437,
+     "fair": 22.9,
+     "t": "Κερδίζουν οι Detroit Pistons με οδηγό Duncan Robinson και Isaiah Joe."
+    },
+    {
+     "k": "duel",
+     "title": "Μονομαχία των σταρ",
+     "win": null,
+     "wn": null,
+     "pw": null,
+     "legs": [
+      {
+       "pid": "ESPN3157465",
+       "n": "Duncan Robinson",
+       "t": "DET",
+       "s": "fg3",
+       "line": 3,
+       "p": 0.586,
+       "mu": 3.1,
+       "h": 7,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4431736",
+       "n": "Toumani Camara",
+       "t": "POR",
+       "s": "fg3",
+       "line": 3,
+       "p": 0.657,
+       "mu": 3.5,
+       "h": 8,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4395702",
+       "n": "Isaiah Joe",
+       "t": "DET",
+       "s": "fg3",
+       "line": 3,
+       "p": 0.528,
+       "mu": 2.9,
+       "h": 6,
+       "of": 10
+      },
+      {
+       "pid": "ESPN5105565",
+       "n": "Donovan Clingan",
+       "t": "POR",
+       "s": "reb",
+       "line": 10,
+       "p": 0.458,
+       "mu": 9.4,
+       "h": 5,
+       "of": 10
+      },
+      {
+       "pid": "ESPN5107199",
+       "n": "Daniss Jenkins",
+       "t": "DET",
+       "s": "fg3",
+       "line": 3,
+       "p": 0.475,
+       "mu": 2.6,
+       "h": 7,
+       "of": 10
+      }
+     ],
+     "p": 0.0428,
+     "fair": 23.3,
+     "t": "Ανοιχτό ματς, οι σταρ και των δύο ομάδων πιάνουν τα νούμερά τους (Toumani Camara και Duncan Robinson)."
+    },
+    {
+     "k": "dog",
+     "title": "Ανατροπή",
+     "win": "POR",
+     "wn": "Portland Trail Blazers",
+     "pw": 0.468,
+     "legs": [
+      {
+       "pid": "ESPN4431736",
+       "n": "Toumani Camara",
+       "t": "POR",
+       "s": "fg3",
+       "line": 3,
+       "p": 0.657,
+       "mu": 3.5,
+       "h": 8,
+       "of": 10
+      },
+      {
+       "pid": "ESPN5105565",
+       "n": "Donovan Clingan",
+       "t": "POR",
+       "s": "reb",
+       "line": 10,
+       "p": 0.458,
+       "mu": 9.4,
+       "h": 5,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4683021",
+       "n": "Deni Avdija",
+       "t": "POR",
+       "s": "pts",
+       "line": 20,
+       "p": 0.469,
+       "mu": 19.8,
+       "h": 7,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4279888",
+       "n": "Ja Morant",
+       "t": "POR",
+       "s": "pts",
+       "line": 20,
+       "p": 0.457,
+       "mu": 19.5,
+       "h": 6,
+       "of": 10
+      }
+     ],
+     "p": 0.0364,
+     "fair": 27.5,
+     "t": "Έκπληξη από τους Portland Trail Blazers, με μεγάλη βραδιά από Toumani Camara και Donovan Clingan."
+    }
+   ]
+  },
+  "NBA|2026-12-28|SA|ATL": {
+   "gc": 401910202,
+   "tm": "02:00",
+   "hn": "San Antonio Spurs",
+   "an": "Atlanta Hawks",
+   "out": [
+    "Keldon Johnson",
+    "De'Aaron Fox",
+    "CJ McCollum",
+    "Jalen Johnson",
+    "Aaron Wiggins"
+   ],
+   "doubt": [
+    "Victor Wembanyama"
+   ],
+   "sc": [
+    {
+     "k": "fav",
+     "title": "Το φαβορί επιβάλλεται",
+     "win": "SA",
+     "wn": "San Antonio Spurs",
+     "pw": 0.631,
+     "legs": [
+      {
+       "pid": "ESPN4845367",
+       "n": "Stephon Castle",
+       "t": "SA",
+       "s": "ast",
+       "line": 6,
+       "p": 0.666,
+       "mu": 7.0,
+       "h": 8,
+       "of": 10
+      },
+      {
+       "pid": "ESPN5037871",
+       "n": "Dylan Harper",
+       "t": "SA",
+       "s": "pts",
+       "line": 15,
+       "p": 0.631,
+       "mu": 17.7,
+       "h": 6,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4845367",
+       "n": "Stephon Castle",
+       "t": "SA",
+       "s": "pts",
+       "line": 15,
+       "p": 0.524,
+       "mu": 15.8,
+       "h": 8,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4592479",
+       "n": "Julian Champagnie",
+       "t": "SA",
+       "s": "fg3",
+       "line": 2,
+       "p": 0.644,
+       "mu": 2.3,
+       "h": 7,
+       "of": 10
+      },
+      {
+       "pid": "ESPN6440",
+       "n": "Tobias Harris",
+       "t": "SA",
+       "s": "reb",
+       "line": 6,
+       "p": 0.605,
+       "mu": 6.5,
+       "h": 4,
+       "of": 6
+      },
+      {
+       "pid": "ESPN4278039",
+       "n": "Nickeil Alexander-Walker",
+       "t": "ATL",
+       "s": "pts",
+       "line": 20,
+       "p": 0.484,
+       "mu": 20.0,
+       "h": 6,
+       "of": 10
+      }
+     ],
+     "p": 0.0309,
+     "fair": 32.4,
+     "t": "Κερδίζουν οι San Antonio Spurs με οδηγό Nickeil Alexander-Walker και Stephon Castle."
+    },
+    {
+     "k": "duel",
+     "title": "Μονομαχία των σταρ",
+     "win": null,
+     "wn": null,
+     "pw": null,
+     "legs": [
+      {
+       "pid": "ESPN4845367",
+       "n": "Stephon Castle",
+       "t": "SA",
+       "s": "ast",
+       "line": 6,
+       "p": 0.666,
+       "mu": 7.0,
+       "h": 8,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4278039",
+       "n": "Nickeil Alexander-Walker",
+       "t": "ATL",
+       "s": "pts",
+       "line": 20,
+       "p": 0.484,
+       "mu": 20.0,
+       "h": 6,
+       "of": 10
+      },
+      {
+       "pid": "ESPN5037871",
+       "n": "Dylan Harper",
+       "t": "SA",
+       "s": "pts",
+       "line": 15,
+       "p": 0.631,
+       "mu": 17.7,
+       "h": 6,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4869342",
+       "n": "Dyson Daniels",
+       "t": "ATL",
+       "s": "reb",
+       "line": 8,
+       "p": 0.585,
+       "mu": 8.5,
+       "h": 6,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4845367",
+       "n": "Stephon Castle",
+       "t": "SA",
+       "s": "pts",
+       "line": 15,
+       "p": 0.524,
+       "mu": 15.8,
+       "h": 8,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4592479",
+       "n": "Julian Champagnie",
+       "t": "SA",
+       "s": "fg3",
+       "line": 2,
+       "p": 0.644,
+       "mu": 2.3,
+       "h": 7,
+       "of": 10
+      }
+     ],
+     "p": 0.0413,
+     "fair": 24.2,
+     "t": "Ανοιχτό ματς, οι σταρ και των δύο ομάδων πιάνουν τα νούμερά τους (Nickeil Alexander-Walker και Stephon Castle)."
+    },
+    {
+     "k": "dog",
+     "title": "Ανατροπή",
+     "win": "ATL",
+     "wn": "Atlanta Hawks",
+     "pw": 0.369,
+     "legs": [
+      {
+       "pid": "ESPN4278039",
+       "n": "Nickeil Alexander-Walker",
+       "t": "ATL",
+       "s": "pts",
+       "line": 20,
+       "p": 0.484,
+       "mu": 20.0,
+       "h": 6,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4869342",
+       "n": "Dyson Daniels",
+       "t": "ATL",
+       "s": "reb",
+       "line": 8,
+       "p": 0.585,
+       "mu": 8.5,
+       "h": 6,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4431680",
+       "n": "Onyeka Okongwu",
+       "t": "ATL",
+       "s": "pts",
+       "line": 15,
+       "p": 0.601,
+       "mu": 17.1,
+       "h": 7,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4869342",
+       "n": "Dyson Daniels",
+       "t": "ATL",
+       "s": "ast",
+       "line": 6,
+       "p": 0.512,
+       "mu": 5.8,
+       "h": 6,
+       "of": 10
+      }
+     ],
+     "p": 0.0488,
+     "fair": 20.5,
+     "t": "Έκπληξη από τους Atlanta Hawks, με μεγάλη βραδιά από Nickeil Alexander-Walker και Dyson Daniels."
+    }
+   ]
+  },
+  "NBA|2026-12-28|DEN|IND": {
+   "gc": 401910203,
+   "tm": "03:00",
+   "hn": "Denver Nuggets",
+   "an": "Indiana Pacers",
+   "out": [
+    "Trevon Brazile",
+    "Rui Hachimura",
+    "Spencer Jones",
+    "DeMar DeRozan",
+    "Quenton Jackson",
+    "Tyrese Haliburton"
+   ],
+   "doubt": [],
+   "sc": [
+    {
+     "k": "fav",
+     "title": "Το φαβορί επιβάλλεται",
+     "win": "DEN",
+     "wn": "Denver Nuggets",
+     "pw": 0.783,
+     "legs": [
+      {
+       "pid": "ESPN3112335",
+       "n": "Nikola Jokic",
+       "t": "DEN",
+       "s": "ast",
+       "line": 10,
+       "p": 0.497,
+       "mu": 9.7,
+       "h": 6,
+       "of": 10
+      },
+      {
+       "pid": "ESPN3936299",
+       "n": "Jamal Murray",
+       "t": "DEN",
+       "s": "pts",
+       "line": 25,
+       "p": 0.586,
+       "mu": 27.3,
+       "h": 6,
+       "of": 10
+      },
+      {
+       "pid": "ESPN3112335",
+       "n": "Nikola Jokic",
+       "t": "DEN",
+       "s": "pts",
+       "line": 20,
+       "p": 0.579,
+       "mu": 21.9,
+       "h": 4,
+       "of": 10
+      },
+      {
+       "pid": "ESPN3936299",
+       "n": "Jamal Murray",
+       "t": "DEN",
+       "s": "ast",
+       "line": 6,
+       "p": 0.595,
+       "mu": 6.4,
+       "h": 6,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4017837",
+       "n": "Ivica Zubac",
+       "t": "IND",
+       "s": "reb",
+       "line": 10,
+       "p": 0.518,
+       "mu": 10.0,
+       "h": 6,
+       "of": 10
+      }
+     ],
+     "p": 0.0512,
+     "fair": 19.5,
+     "t": "Κερδίζουν οι Denver Nuggets με οδηγό Nikola Jokic και Jamal Murray."
+    },
+    {
+     "k": "duel",
+     "title": "Μονομαχία των σταρ",
+     "win": null,
+     "wn": null,
+     "pw": null,
+     "legs": [
+      {
+       "pid": "ESPN3112335",
+       "n": "Nikola Jokic",
+       "t": "DEN",
+       "s": "ast",
+       "line": 10,
+       "p": 0.497,
+       "mu": 9.7,
+       "h": 6,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4017837",
+       "n": "Ivica Zubac",
+       "t": "IND",
+       "s": "reb",
+       "line": 10,
+       "p": 0.518,
+       "mu": 10.0,
+       "h": 6,
+       "of": 10
+      },
+      {
+       "pid": "ESPN3936299",
+       "n": "Jamal Murray",
+       "t": "DEN",
+       "s": "pts",
+       "line": 25,
+       "p": 0.586,
+       "mu": 27.3,
+       "h": 6,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4395712",
+       "n": "Andrew Nembhard",
+       "t": "IND",
+       "s": "ast",
+       "line": 8,
+       "p": 0.485,
+       "mu": 7.6,
+       "h": 6,
+       "of": 10
+      },
+      {
+       "pid": "ESPN3149673",
+       "n": "Pascal Siakam",
+       "t": "IND",
+       "s": "pts",
+       "line": 20,
+       "p": 0.491,
+       "mu": 20.2,
+       "h": 7,
+       "of": 10
+      }
+     ],
+     "p": 0.0367,
+     "fair": 27.3,
+     "t": "Ανοιχτό ματς, οι σταρ και των δύο ομάδων πιάνουν τα νούμερά τους (Nikola Jokic και Jamal Murray)."
+    },
+    {
+     "k": "dog",
+     "title": "Ανατροπή",
+     "win": "IND",
+     "wn": "Indiana Pacers",
+     "pw": 0.217,
+     "legs": [
+      {
+       "pid": "ESPN4017837",
+       "n": "Ivica Zubac",
+       "t": "IND",
+       "s": "reb",
+       "line": 10,
+       "p": 0.518,
+       "mu": 10.0,
+       "h": 6,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4395712",
+       "n": "Andrew Nembhard",
+       "t": "IND",
+       "s": "ast",
+       "line": 8,
+       "p": 0.485,
+       "mu": 7.6,
+       "h": 6,
+       "of": 10
+      },
+      {
+       "pid": "ESPN3149673",
+       "n": "Pascal Siakam",
+       "t": "IND",
+       "s": "pts",
+       "line": 20,
+       "p": 0.491,
+       "mu": 20.2,
+       "h": 7,
+       "of": 10
+      }
+     ],
+     "p": 0.0378,
+     "fair": 26.4,
+     "t": "Έκπληξη από τους Indiana Pacers, με μεγάλη βραδιά από Ivica Zubac και Andrew Nembhard."
+    }
+   ]
+  },
+  "NBA|2026-12-28|GS|MIN": {
+   "gc": 401910204,
+   "tm": "03:30",
+   "hn": "Golden State Warriors",
+   "an": "Minnesota Timberwolves",
+   "out": [
+    "De'Anthony Melton",
+    "Joan Beringer",
+    "Terrence Shannon Jr.",
+    "Bones Hyland",
+    "Jaylen Clark"
+   ],
+   "doubt": [
+    "Jonathan Kuminga"
+   ],
+   "sc": [
+    {
+     "k": "fav",
+     "title": "Το φαβορί επιβάλλεται",
+     "win": "MIN",
+     "wn": "Minnesota Timberwolves",
+     "pw": 0.501,
+     "legs": [
+      {
+       "pid": "ESPN3032976",
+       "n": "Rudy Gobert",
+       "t": "MIN",
+       "s": "reb",
+       "line": 10,
+       "p": 0.637,
+       "mu": 11.1,
+       "h": 7,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4432816",
+       "n": "LaMelo Ball",
+       "t": "MIN",
+       "s": "fg3",
+       "line": 3,
+       "p": 0.652,
+       "mu": 3.5,
+       "h": 6,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4432816",
+       "n": "LaMelo Ball",
+       "t": "MIN",
+       "s": "ast",
+       "line": 8,
+       "p": 0.463,
+       "mu": 7.5,
+       "h": 5,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4397002",
+       "n": "Ayo Dosunmu",
+       "t": "MIN",
+       "s": "pts",
+       "line": 15,
+       "p": 0.614,
+       "mu": 17.4,
+       "h": 6,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4431671",
+       "n": "Jaden McDaniels",
+       "t": "MIN",
+       "s": "pts",
+       "line": 15,
+       "p": 0.569,
+       "mu": 16.6,
+       "h": 5,
+       "of": 10
+      }
+     ],
+     "p": 0.0462,
+     "fair": 21.6,
+     "t": "Κερδίζουν οι Minnesota Timberwolves με οδηγό Rudy Gobert και LaMelo Ball."
+    },
+    {
+     "k": "duel",
+     "title": "Μονομαχία των σταρ",
+     "win": null,
+     "wn": null,
+     "pw": null,
+     "legs": [
+      {
+       "pid": "ESPN3032976",
+       "n": "Rudy Gobert",
+       "t": "MIN",
+       "s": "reb",
+       "line": 10,
+       "p": 0.637,
+       "mu": 11.1,
+       "h": 7,
+       "of": 10
+      },
+      {
+       "pid": "ESPN3975",
+       "n": "Stephen Curry",
+       "t": "GS",
+       "s": "fg3",
+       "line": 4,
+       "p": 0.648,
+       "mu": 4.6,
+       "h": 7,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4432816",
+       "n": "LaMelo Ball",
+       "t": "MIN",
+       "s": "fg3",
+       "line": 3,
+       "p": 0.652,
+       "mu": 3.5,
+       "h": 6,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4432816",
+       "n": "LaMelo Ball",
+       "t": "MIN",
+       "s": "ast",
+       "line": 8,
+       "p": 0.463,
+       "mu": 7.5,
+       "h": 5,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4709138",
+       "n": "Brandin Podziemski",
+       "t": "GS",
+       "s": "fg3",
+       "line": 3,
+       "p": 0.584,
+       "mu": 3.1,
+       "h": 7,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4397002",
+       "n": "Ayo Dosunmu",
+       "t": "MIN",
+       "s": "pts",
+       "line": 15,
+       "p": 0.614,
+       "mu": 17.4,
+       "h": 6,
+       "of": 10
+      }
+     ],
+     "p": 0.0463,
+     "fair": 21.6,
+     "t": "Ανοιχτό ματς, οι σταρ και των δύο ομάδων πιάνουν τα νούμερά τους (Stephen Curry και Rudy Gobert)."
+    },
+    {
+     "k": "dog",
+     "title": "Ανατροπή",
+     "win": "GS",
+     "wn": "Golden State Warriors",
+     "pw": 0.499,
+     "legs": [
+      {
+       "pid": "ESPN3975",
+       "n": "Stephen Curry",
+       "t": "GS",
+       "s": "fg3",
+       "line": 4,
+       "p": 0.648,
+       "mu": 4.6,
+       "h": 7,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4709138",
+       "n": "Brandin Podziemski",
+       "t": "GS",
+       "s": "fg3",
+       "line": 3,
+       "p": 0.584,
+       "mu": 3.1,
+       "h": 7,
+       "of": 10
+      },
+      {
+       "pid": "ESPN5175737",
+       "n": "Yaxel Lendeborg",
+       "t": "GS",
+       "s": "pts",
+       "line": 15,
+       "p": 0.508,
+       "mu": 15.5,
+       "h": 5,
+       "of": 10
+      },
+      {
+       "pid": "ESPN3032976",
+       "n": "Rudy Gobert",
+       "t": "MIN",
+       "s": "reb",
+       "line": 10,
+       "p": 0.637,
+       "mu": 11.1,
+       "h": 7,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4432816",
+       "n": "LaMelo Ball",
+       "t": "MIN",
+       "s": "fg3",
+       "line": 3,
+       "p": 0.652,
+       "mu": 3.5,
+       "h": 6,
+       "of": 10
+      }
+     ],
+     "p": 0.0412,
+     "fair": 24.3,
+     "t": "Έκπληξη από τους Golden State Warriors, με μεγάλη βραδιά από Stephen Curry και Rudy Gobert."
+    }
+   ]
+  },
+  "NBA|2026-12-28|LAC|PHI": {
+   "gc": 401910205,
+   "tm": "04:00",
+   "hn": "LA Clippers",
+   "an": "Philadelphia 76ers",
+   "out": [
+    "Joel Embiid"
+   ],
+   "doubt": [
+    "Darius Garland"
+   ],
+   "sc": [
+    {
+     "k": "fav",
+     "title": "Το φαβορί επιβάλλεται",
+     "win": "PHI",
+     "wn": "Philadelphia 76ers",
+     "pw": 0.766,
+     "legs": [
+      {
+       "pid": "ESPN4431678",
+       "n": "Tyrese Maxey",
+       "t": "PHI",
+       "s": "pts",
+       "line": 20,
+       "p": 0.609,
+       "mu": 22.6,
+       "h": 5,
+       "of": 10
+      },
+      {
+       "pid": "ESPN1966",
+       "n": "LeBron James",
+       "t": "PHI",
+       "s": "pts",
+       "line": 15,
+       "p": 0.67,
+       "mu": 18.5,
+       "h": 8,
+       "of": 10
+      },
+      {
+       "pid": "ESPN1966",
+       "n": "LeBron James",
+       "t": "PHI",
+       "s": "ast",
+       "line": 6,
+       "p": 0.579,
+       "mu": 6.3,
+       "h": 7,
+       "of": 10
+      },
+      {
+       "pid": "ESPN3917376",
+       "n": "Jaylen Brown",
+       "t": "PHI",
+       "s": "pts",
+       "line": 15,
+       "p": 0.621,
+       "mu": 17.5,
+       "h": 6,
+       "of": 10
+      },
+      {
+       "pid": "ESPN3913176",
+       "n": "Brandon Ingram",
+       "t": "LAC",
+       "s": "pts",
+       "line": 15,
+       "p": 0.449,
+       "mu": 14.5,
+       "h": 6,
+       "of": 10
+      },
+      {
+       "pid": "ESPN3448",
+       "n": "Brook Lopez",
+       "t": "LAC",
+       "s": "fg3",
+       "line": 2,
+       "p": 0.599,
+       "mu": 2.1,
+       "h": 5,
+       "of": 10
+      }
+     ],
+     "p": 0.0341,
+     "fair": 29.3,
+     "t": "Κερδίζουν οι Philadelphia 76ers με οδηγό Tyrese Maxey και LeBron James."
+    },
+    {
+     "k": "duel",
+     "title": "Μονομαχία των σταρ",
+     "win": null,
+     "wn": null,
+     "pw": null,
+     "legs": [
+      {
+       "pid": "ESPN4431678",
+       "n": "Tyrese Maxey",
+       "t": "PHI",
+       "s": "pts",
+       "line": 20,
+       "p": 0.609,
+       "mu": 22.6,
+       "h": 5,
+       "of": 10
+      },
+      {
+       "pid": "ESPN3913176",
+       "n": "Brandon Ingram",
+       "t": "LAC",
+       "s": "pts",
+       "line": 15,
+       "p": 0.449,
+       "mu": 14.5,
+       "h": 6,
+       "of": 10
+      },
+      {
+       "pid": "ESPN1966",
+       "n": "LeBron James",
+       "t": "PHI",
+       "s": "pts",
+       "line": 15,
+       "p": 0.67,
+       "mu": 18.5,
+       "h": 8,
+       "of": 10
+      },
+      {
+       "pid": "ESPN3448",
+       "n": "Brook Lopez",
+       "t": "LAC",
+       "s": "fg3",
+       "line": 2,
+       "p": 0.599,
+       "mu": 2.1,
+       "h": 5,
+       "of": 10
+      },
+      {
+       "pid": "ESPN1966",
+       "n": "LeBron James",
+       "t": "PHI",
+       "s": "ast",
+       "line": 6,
+       "p": 0.579,
+       "mu": 6.3,
+       "h": 7,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4065778",
+       "n": "Max Strus",
+       "t": "LAC",
+       "s": "fg3",
+       "line": 2,
+       "p": 0.579,
+       "mu": 2.0,
+       "h": 3,
+       "of": 10
+      }
+     ],
+     "p": 0.0373,
+     "fair": 26.8,
+     "t": "Ανοιχτό ματς, οι σταρ και των δύο ομάδων πιάνουν τα νούμερά τους (Tyrese Maxey και LeBron James)."
+    },
+    {
+     "k": "dog",
+     "title": "Ανατροπή",
+     "win": "LAC",
+     "wn": "LA Clippers",
+     "pw": 0.234,
+     "legs": [
+      {
+       "pid": "ESPN3913176",
+       "n": "Brandon Ingram",
+       "t": "LAC",
+       "s": "pts",
+       "line": 15,
+       "p": 0.449,
+       "mu": 14.5,
+       "h": 6,
+       "of": 10
+      },
+      {
+       "pid": "ESPN3448",
+       "n": "Brook Lopez",
+       "t": "LAC",
+       "s": "fg3",
+       "line": 2,
+       "p": 0.599,
+       "mu": 2.1,
+       "h": 5,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4065778",
+       "n": "Max Strus",
+       "t": "LAC",
+       "s": "fg3",
+       "line": 2,
+       "p": 0.579,
+       "mu": 2.0,
+       "h": 3,
+       "of": 10
+      }
+     ],
+     "p": 0.0474,
+     "fair": 21.1,
+     "t": "Έκπληξη από τους LA Clippers, με μεγάλη βραδιά από Brandon Ingram και Brook Lopez."
+    }
+   ]
+  },
+  "NBA|2026-12-28|LAL|MEM": {
+   "gc": 401910206,
+   "tm": "04:00",
+   "hn": "Los Angeles Lakers",
+   "an": "Memphis Grizzlies",
+   "out": [
+    "Luka Doncic",
+    "Ty Jerome"
+   ],
+   "doubt": [],
+   "sc": [
+    {
+     "k": "fav",
+     "title": "Το φαβορί επιβάλλεται",
+     "win": "LAL",
+     "wn": "Los Angeles Lakers",
+     "pw": 0.545,
+     "legs": [
+      {
+       "pid": "ESPN4066457",
+       "n": "Austin Reaves",
+       "t": "LAL",
+       "s": "pts",
+       "line": 25,
+       "p": 0.469,
+       "mu": 24.7,
+       "h": 7,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4433136",
+       "n": "Walker Kessler",
+       "t": "LAL",
+       "s": "reb",
+       "line": 10,
+       "p": 0.637,
+       "mu": 11.1,
+       "h": 8,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4066457",
+       "n": "Austin Reaves",
+       "t": "LAL",
+       "s": "ast",
+       "line": 6,
+       "p": 0.49,
+       "mu": 5.7,
+       "h": 7,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4397014",
+       "n": "Quentin Grimes",
+       "t": "LAL",
+       "s": "pts",
+       "line": 10,
+       "p": 0.652,
+       "mu": 12.6,
+       "h": 7,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4903027",
+       "n": "Cedric Coward",
+       "t": "MEM",
+       "s": "fg3",
+       "line": 3,
+       "p": 0.559,
+       "mu": 3.0,
+       "h": 6,
+       "of": 10
+      }
+     ],
+     "p": 0.038,
+     "fair": 26.3,
+     "t": "Κερδίζουν οι Los Angeles Lakers με οδηγό Austin Reaves και Walker Kessler."
+    },
+    {
+     "k": "duel",
+     "title": "Μονομαχία των σταρ",
+     "win": null,
+     "wn": null,
+     "pw": null,
+     "legs": [
+      {
+       "pid": "ESPN4066457",
+       "n": "Austin Reaves",
+       "t": "LAL",
+       "s": "pts",
+       "line": 25,
+       "p": 0.469,
+       "mu": 24.7,
+       "h": 7,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4903027",
+       "n": "Cedric Coward",
+       "t": "MEM",
+       "s": "fg3",
+       "line": 3,
+       "p": 0.559,
+       "mu": 3.0,
+       "h": 6,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4433136",
+       "n": "Walker Kessler",
+       "t": "LAL",
+       "s": "reb",
+       "line": 10,
+       "p": 0.637,
+       "mu": 11.1,
+       "h": 8,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4433083",
+       "n": "Cam Spencer",
+       "t": "MEM",
+       "s": "ast",
+       "line": 6,
+       "p": 0.628,
+       "mu": 6.7,
+       "h": 9,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4066457",
+       "n": "Austin Reaves",
+       "t": "LAL",
+       "s": "ast",
+       "line": 6,
+       "p": 0.49,
+       "mu": 5.7,
+       "h": 7,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4433083",
+       "n": "Cam Spencer",
+       "t": "MEM",
+       "s": "fg3",
+       "line": 2,
+       "p": 0.664,
+       "mu": 2.4,
+       "h": 8,
+       "of": 10
+      }
+     ],
+     "p": 0.0379,
+     "fair": 26.4,
+     "t": "Ανοιχτό ματς, οι σταρ και των δύο ομάδων πιάνουν τα νούμερά τους (Austin Reaves και Walker Kessler)."
+    },
+    {
+     "k": "dog",
+     "title": "Ανατροπή",
+     "win": "MEM",
+     "wn": "Memphis Grizzlies",
+     "pw": 0.455,
+     "legs": [
+      {
+       "pid": "ESPN4903027",
+       "n": "Cedric Coward",
+       "t": "MEM",
+       "s": "fg3",
+       "line": 3,
+       "p": 0.559,
+       "mu": 3.0,
+       "h": 6,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4433083",
+       "n": "Cam Spencer",
+       "t": "MEM",
+       "s": "ast",
+       "line": 6,
+       "p": 0.628,
+       "mu": 6.7,
+       "h": 9,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4433083",
+       "n": "Cam Spencer",
+       "t": "MEM",
+       "s": "fg3",
+       "line": 2,
+       "p": 0.664,
+       "mu": 2.4,
+       "h": 8,
+       "of": 10
+      },
+      {
+       "pid": "ESPN5041935",
+       "n": "Cameron Boozer",
+       "t": "MEM",
+       "s": "reb",
+       "line": 6,
+       "p": 0.674,
+       "mu": 7.1,
+       "h": 9,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4066457",
+       "n": "Austin Reaves",
+       "t": "LAL",
+       "s": "pts",
+       "line": 25,
+       "p": 0.469,
+       "mu": 24.7,
+       "h": 7,
+       "of": 10
+      }
+     ],
+     "p": 0.0382,
+     "fair": 26.2,
+     "t": "Έκπληξη από τους Memphis Grizzlies, με μεγάλη βραδιά από Austin Reaves και Cedric Coward."
+    }
+   ]
+  }
+ },
+ "combo": {
+  "legs": [
+   [
+    "NBA|2026-12-28|DET|POR",
+    0
+   ],
+   [
+    "NBA|2026-12-28|LAL|MEM",
+    1
+   ]
+  ],
+  "fair": 605
+ },
+ "record": {
+  "n": 0,
+  "won": 0,
+  "exp": 0,
+  "legs": 0,
+  "legs_won": 0,
+  "legs_exp": 0
+ },
+ "no_odds": []
+}

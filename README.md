@@ -55,6 +55,8 @@ docs/REVIEW.md       αξιολόγηση του project και πρόταση �
                         (workflow props.yml μετά από κάθε ενημέρωση)
   notes/build_notes.py  σύνοψη ανά αγώνα: δελτίο γεγονότων -> μικρό LLM (Qwen2.5-3B, llama.cpp) -> έλεγχος -> site/notes.json
                         (workflow notes.yml μετά από κάθε ενημέρωση· --template = μόνο πρότυπα χωρίς LLM)
+  betbuilder/builder.py  3 σενάρια bet builder ανά αγώνα NBA + «διπλό της ημέρας» -> site/builders.json, ρεκόρ στο
+                        data/betbuilder/history.json (τρέχει κάθε βράδυ από το Claude, με έλεγχο τραυματιών)
   make_demo_data.py  συνθετικά δεδομένα για τοπικό test χωρίς internet
 site/                index.html + home.js, dashboard.html + dashboard.js, common.js, style.css, theme.css
 .github/workflows/update.yml   καθημερινό fetch -> train -> build -> deploy
