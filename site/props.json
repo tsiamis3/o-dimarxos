@@ -1,5 +1,5 @@
 {
- "made": "28/12 01:18",
+ "made": "28/12 01:35",
  "version": 2,
  "mae": {
   "Μέσος όρος σεζόν": [
@@ -13,13 +13,13 @@
    1.433
   ],
   "Feedforward": [
-   4.761,
+   4.764,
    1.919,
-   1.421
+   1.423
   ],
   "GNN": [
-   4.98,
-   1.939,
+   4.985,
+   1.941,
    1.412
   ]
  },
@@ -40,7 +40,7 @@
   ],
   "Feedforward": [
    [
-    -0.121,
+    -0.118,
     0.016
    ],
    [
@@ -48,17 +48,17 @@
     0.006
    ],
    [
-    -0.024,
+    -0.023,
     0.005
    ]
   ],
   "GNN": [
    [
-    0.097,
+    0.102,
     0.022
    ],
    [
-    -0.015,
+    -0.013,
     0.007
    ],
    [
@@ -70,20 +70,20 @@
  "n_eval": 6372,
  "outliers": [
   {
-   "stat": "reb",
-   "player": "Nikola Vucevic",
-   "team": "ORL",
-   "opp": "MIL",
-   "time": "01:00",
-   "d": "2026-12-28",
-   "avg": 4.7,
-   "l5": 9.4,
-   "abs": "Franz Wagner, Goga Bitadze",
-   "Χρονοσειρά": 6.0,
-   "Feedforward": 7.4,
-   "GNN": 7.6,
+   "stat": "pts",
+   "player": "LaMelo Ball",
+   "team": "MIN",
+   "opp": "DEN",
+   "time": "05:30",
+   "d": "2026-12-29",
+   "avg": 19.2,
+   "l5": 24.2,
+   "abs": "Anthony Edwards, Bones Hyland, Joan Beringer, Terrence Shannon Jr.",
+   "Χρονοσειρά": 21.7,
+   "Feedforward": 22.6,
+   "GNN": 24.3,
    "agree": 3,
-   "md": 1.89
+   "md": 1.47
   },
   {
    "stat": "pts",
@@ -96,26 +96,10 @@
    "l5": 24.2,
    "abs": "Anthony Edwards, Bones Hyland, Joan Beringer, Terrence Shannon Jr.",
    "Χρονοσειρά": 21.7,
-   "Feedforward": 22.7,
-   "GNN": 23.5,
+   "Feedforward": 22.3,
+   "GNN": 24.3,
    "agree": 3,
-   "md": 1.39
-  },
-  {
-   "stat": "pts",
-   "player": "LaMelo Ball",
-   "team": "MIN",
-   "opp": "DEN",
-   "time": "05:30",
-   "d": "2026-12-29",
-   "avg": 19.2,
-   "l5": 24.2,
-   "abs": "Anthony Edwards, Bones Hyland, Joan Beringer, Terrence Shannon Jr.",
-   "Χρονοσειρά": 21.7,
-   "Feedforward": 22.5,
-   "GNN": 23.5,
-   "agree": 3,
-   "md": 1.35
+   "md": 1.44
   },
   {
    "stat": "pts",
@@ -128,10 +112,10 @@
    "l5": 12.8,
    "abs": "Anthony Edwards, Bones Hyland, Joan Beringer, Terrence Shannon Jr.",
    "Χρονοσειρά": 12.1,
-   "Feedforward": 12.2,
-   "GNN": 12.4,
+   "Feedforward": 12.1,
+   "GNN": 13.3,
    "agree": 3,
-   "md": 1.1
+   "md": 1.2
   },
   {
    "stat": "pts",
@@ -144,90 +128,10 @@
    "l5": 12.8,
    "abs": "Anthony Edwards, Bones Hyland, Joan Beringer, Terrence Shannon Jr.",
    "Χρονοσειρά": 12.1,
-   "Feedforward": 12.0,
-   "GNN": 12.4,
-   "agree": 3,
-   "md": 1.08
-  },
-  {
-   "stat": "pts",
-   "player": "Nikola Vucevic",
-   "team": "ORL",
-   "opp": "MIL",
-   "time": "01:00",
-   "d": "2026-12-28",
-   "avg": 5.3,
-   "l5": 10.0,
-   "abs": "Franz Wagner, Goga Bitadze",
-   "Χρονοσειρά": 7.5,
-   "Feedforward": 10.0,
-   "GNN": 10.5,
+   "Feedforward": 11.9,
+   "GNN": 13.3,
    "agree": 2,
-   "md": 1.62
-  },
-  {
-   "stat": "pts",
-   "player": "Kel'el Ware",
-   "team": "MIL",
-   "opp": "ORL",
-   "time": "01:00",
-   "d": "2026-12-28",
-   "avg": 11.6,
-   "l5": 17.0,
-   "abs": "Jaime Jaquez Jr., Kyle Kuzma, Myles Turner, Ousmane Dieng",
-   "Χρονοσειρά": 14.4,
-   "Feedforward": 14.0,
-   "GNN": 18.2,
-   "agree": 2,
-   "md": 1.55
-  },
-  {
-   "stat": "pts",
-   "player": "Ryan Rollins",
-   "team": "MIL",
-   "opp": "ORL",
-   "time": "01:00",
-   "d": "2026-12-28",
-   "avg": 12.9,
-   "l5": 20.0,
-   "abs": "Jaime Jaquez Jr., Kyle Kuzma, Myles Turner, Ousmane Dieng",
-   "Χρονοσειρά": 15.7,
-   "Feedforward": 15.2,
-   "GNN": 18.0,
-   "agree": 2,
-   "md": 1.37
-  },
-  {
-   "stat": "reb",
-   "player": "Kel'el Ware",
-   "team": "MIL",
-   "opp": "ORL",
-   "time": "01:00",
-   "d": "2026-12-28",
-   "avg": 8.1,
-   "l5": 10.4,
-   "abs": "Jaime Jaquez Jr., Kyle Kuzma, Myles Turner, Ousmane Dieng",
-   "Χρονοσειρά": 9.4,
-   "Feedforward": 9.3,
-   "GNN": 9.7,
-   "agree": 2,
-   "md": 1.12
-  },
-  {
-   "stat": "pts",
-   "player": "Jalen Suggs",
-   "team": "ORL",
-   "opp": "MIL",
-   "time": "01:00",
-   "d": "2026-12-28",
-   "avg": 13.2,
-   "l5": 22.2,
-   "abs": "Franz Wagner, Goga Bitadze",
-   "Χρονοσειρά": 13.9,
-   "Feedforward": 15.8,
-   "GNN": 18.1,
-   "agree": 2,
-   "md": 1.1
+   "md": 1.18
   },
   {
    "stat": "pts",
@@ -240,42 +144,10 @@
    "l5": 13.6,
    "abs": "Aaron Wiggins, CJ McCollum, Jalen Johnson",
    "Χρονοσειρά": 11.4,
-   "Feedforward": 11.4,
-   "GNN": 11.8,
+   "Feedforward": 11.3,
+   "GNN": 12.1,
    "agree": 1,
-   "md": 1.04
-  },
-  {
-   "stat": "ast",
-   "player": "Nikola Vucevic",
-   "team": "ORL",
-   "opp": "MIL",
-   "time": "01:00",
-   "d": "2026-12-28",
-   "avg": 1.5,
-   "l5": 3.2,
-   "abs": "Franz Wagner, Goga Bitadze",
-   "Χρονοσειρά": 2.3,
-   "Feedforward": 2.8,
-   "GNN": 2.7,
-   "agree": 1,
-   "md": 0.9
-  },
-  {
-   "stat": "pts",
-   "player": "Brayden Burries",
-   "team": "MIL",
-   "opp": "ORL",
-   "time": "01:00",
-   "d": "2026-12-28",
-   "avg": 12.3,
-   "l5": 14.2,
-   "abs": "Jaime Jaquez Jr., Kyle Kuzma, Myles Turner, Ousmane Dieng",
-   "Χρονοσειρά": 14.6,
-   "Feedforward": 13.6,
-   "GNN": 15.3,
-   "agree": 1,
-   "md": 0.87
+   "md": 1.06
   },
   {
    "stat": "pts",
@@ -288,26 +160,10 @@
    "l5": 18.2,
    "abs": "Scottie Barnes",
    "Χρονοσειρά": 19.9,
-   "Feedforward": 22.0,
-   "GNN": 23.3,
+   "Feedforward": 22.2,
+   "GNN": 23.7,
    "agree": 1,
-   "md": 0.83
-  },
-  {
-   "stat": "pts",
-   "player": "Desmond Bane",
-   "team": "ORL",
-   "opp": "MIL",
-   "time": "01:00",
-   "d": "2026-12-28",
-   "avg": 19.8,
-   "l5": 24.2,
-   "abs": "Franz Wagner, Goga Bitadze",
-   "Χρονοσειρά": 21.0,
-   "Feedforward": 21.0,
-   "GNN": 23.2,
-   "agree": 1,
-   "md": 0.77
+   "md": 0.9
   }
  ]
 }
