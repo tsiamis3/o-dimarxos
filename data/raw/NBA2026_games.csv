@@ -458,14 +458,14 @@ gameCode,Round,date,time,homecode,hometeam,awaycode,awayteam,homescore,awayscore
 401909099,10,2026-12-25,17:00,LAL,Los Angeles Lakers,PHI,Philadelphia 76ers,104.0,126.0,True
 401909100,10,2026-12-25,20:00,MIN,Minnesota Timberwolves,OKC,Oklahoma City Thunder,107.0,114.0,True
 401909101,10,2026-12-25,22:30,GS,Golden State Warriors,DEN,Denver Nuggets,108.0,116.0,True
-401910187,10,2026-12-26,13:00,WSH,Washington Wizards,POR,Portland Trail Blazers,,,False
-401910188,10,2026-12-26,15:30,ATL,Atlanta Hawks,CHA,Charlotte Hornets,,,False
-401910189,10,2026-12-26,17:00,UTAH,Utah Jazz,IND,Indiana Pacers,,,False
-401910190,10,2026-12-26,18:00,BKN,Brooklyn Nets,NO,New Orleans Pelicans,,,False
-401910191,10,2026-12-26,19:00,ORL,Orlando Magic,TOR,Toronto Raptors,,,False
-401910192,10,2026-12-26,20:00,CHI,Chicago Bulls,DET,Detroit Pistons,,,False
-401910193,10,2026-12-26,20:00,DAL,Dallas Mavericks,PHX,Phoenix Suns,,,False
-401910194,10,2026-12-26,22:30,LAC,LA Clippers,MEM,Memphis Grizzlies,,,False
+401910187,10,2026-12-26,13:00,WSH,Washington Wizards,POR,Portland Trail Blazers,123.0,113.0,True
+401910188,10,2026-12-26,15:30,ATL,Atlanta Hawks,CHA,Charlotte Hornets,107.0,111.0,True
+401910189,10,2026-12-26,17:00,UTAH,Utah Jazz,IND,Indiana Pacers,114.0,118.0,True
+401910190,10,2026-12-26,18:00,BKN,Brooklyn Nets,NO,New Orleans Pelicans,113.0,110.0,True
+401910191,10,2026-12-26,19:00,ORL,Orlando Magic,TOR,Toronto Raptors,94.0,84.0,True
+401910192,10,2026-12-26,20:00,CHI,Chicago Bulls,DET,Detroit Pistons,106.0,115.0,True
+401910193,10,2026-12-26,20:00,DAL,Dallas Mavericks,PHX,Phoenix Suns,117.0,109.0,True
+401910194,10,2026-12-26,22:30,LAC,LA Clippers,MEM,Memphis Grizzlies,100.0,122.0,True
 401910195,10,2026-12-27,15:30,HOU,Houston Rockets,OKC,Oklahoma City Thunder,,,False
 401910196,10,2026-12-27,18:00,CLE,Cleveland Cavaliers,WSH,Washington Wizards,,,False
 401910197,10,2026-12-27,18:00,MIA,Miami Heat,CHA,Charlotte Hornets,,,False
@@ -576,3 +576,11 @@ gameCode,Round,date,time,homecode,hometeam,awaycode,awayteam,homescore,awayscore
 401910302,12,2027-01-09,20:30,GS,Golden State Warriors,CHI,Chicago Bulls,,,False
 401910303,12,2027-01-09,22:00,POR,Portland Trail Blazers,CHA,Charlotte Hornets,,,False
 401910304,12,2027-01-09,22:30,LAC,LA Clippers,BOS,Boston Celtics,,,False
+401910305,12,2027-01-10,15:00,ATL,Atlanta Hawks,SA,San Antonio Spurs,,,False
+401910306,12,2027-01-10,18:00,DET,Detroit Pistons,UTAH,Utah Jazz,,,False
+401910307,12,2027-01-10,18:00,MIA,Miami Heat,NO,New Orleans Pelicans,,,False
+401910308,12,2027-01-10,18:00,ORL,Orlando Magic,OKC,Oklahoma City Thunder,,,False
+401910309,12,2027-01-10,18:00,TOR,Toronto Raptors,PHI,Philadelphia 76ers,,,False
+401910310,12,2027-01-10,18:00,MEM,Memphis Grizzlies,DAL,Dallas Mavericks,,,False
+401910311,12,2027-01-10,19:00,PHX,Phoenix Suns,CHI,Chicago Bulls,,,False
+401910312,12,2027-01-10,21:00,SAC,Sacramento Kings,CHA,Charlotte Hornets,,,False
