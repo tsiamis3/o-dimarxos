@@ -466,7 +466,7 @@ gameCode,Round,date,time,homecode,hometeam,awaycode,awayteam,homescore,awayscore
 401910192,10,2026-12-26,20:00,CHI,Chicago Bulls,DET,Detroit Pistons,106.0,115.0,True
 401910193,10,2026-12-26,20:00,DAL,Dallas Mavericks,PHX,Phoenix Suns,117.0,109.0,True
 401910194,10,2026-12-26,22:30,LAC,LA Clippers,MEM,Memphis Grizzlies,100.0,122.0,True
-401910195,10,2026-12-27,15:30,HOU,Houston Rockets,OKC,Oklahoma City Thunder,,,False
+401910195,10,2026-12-27,15:30,HOU,Houston Rockets,OKC,Oklahoma City Thunder,102.0,119.0,True
 401910196,10,2026-12-27,18:00,CLE,Cleveland Cavaliers,WSH,Washington Wizards,,,False
 401910197,10,2026-12-27,18:00,MIA,Miami Heat,CHA,Charlotte Hornets,,,False
 401910198,10,2026-12-27,18:00,NY,New York Knicks,BKN,Brooklyn Nets,,,False
