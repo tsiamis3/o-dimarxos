@@ -1,5 +1,5 @@
 {
- "made": "27/12 14:25",
+ "made": "28/12 01:18",
  "version": 2,
  "mae": {
   "Μέσος όρος σεζόν": [
@@ -10,17 +10,17 @@
   "Χρονοσειρά": [
    4.806,
    1.934,
-   1.432
+   1.433
   ],
   "Feedforward": [
-   4.759,
-   1.917,
-   1.425
+   4.761,
+   1.919,
+   1.421
   ],
   "GNN": [
-   4.989,
+   4.98,
    1.939,
-   1.414
+   1.412
   ]
  },
  "diff": {
@@ -40,67 +40,35 @@
   ],
   "Feedforward": [
    [
-    -0.124,
-    0.015
+    -0.121,
+    0.016
    ],
    [
-    -0.037,
+    -0.036,
     0.006
    ],
    [
-    -0.02,
-    0.004
+    -0.024,
+    0.005
    ]
   ],
   "GNN": [
    [
-    0.106,
+    0.097,
     0.022
    ],
    [
-    -0.016,
+    -0.015,
     0.007
    ],
    [
-    -0.031,
+    -0.033,
     0.004
    ]
   ]
  },
  "n_eval": 6372,
  "outliers": [
-  {
-   "stat": "pts",
-   "player": "Jared McCain",
-   "team": "OKC",
-   "opp": "HOU",
-   "time": "22:30",
-   "d": "2026-12-27",
-   "avg": 16.0,
-   "l5": 23.2,
-   "abs": "Ajay Mitchell, Alex Caruso, Chet Holmgren, Isaiah Hartenstein, Jalen Williams, Shai Gilgeous-Alexander",
-   "Χρονοσειρά": 22.3,
-   "Feedforward": 19.8,
-   "GNN": 21.7,
-   "agree": 3,
-   "md": 2.1
-  },
-  {
-   "stat": "pts",
-   "player": "Aday Mara",
-   "team": "OKC",
-   "opp": "HOU",
-   "time": "22:30",
-   "d": "2026-12-27",
-   "avg": 11.8,
-   "l5": 14.4,
-   "abs": "Ajay Mitchell, Alex Caruso, Chet Holmgren, Isaiah Hartenstein, Jalen Williams, Shai Gilgeous-Alexander",
-   "Χρονοσειρά": 16.2,
-   "Feedforward": 16.2,
-   "GNN": 17.2,
-   "agree": 3,
-   "md": 1.91
-  },
   {
    "stat": "reb",
    "player": "Nikola Vucevic",
@@ -112,24 +80,24 @@
    "l5": 9.4,
    "abs": "Franz Wagner, Goga Bitadze",
    "Χρονοσειρά": 6.0,
-   "Feedforward": 7.3,
+   "Feedforward": 7.4,
    "GNN": 7.6,
    "agree": 3,
-   "md": 1.85
+   "md": 1.89
   },
   {
    "stat": "pts",
-   "player": "Bennett Stirtz",
-   "team": "OKC",
-   "opp": "HOU",
-   "time": "22:30",
-   "d": "2026-12-27",
-   "avg": 8.5,
-   "l5": 7.4,
-   "abs": "Ajay Mitchell, Alex Caruso, Chet Holmgren, Isaiah Hartenstein, Jalen Williams, Shai Gilgeous-Alexander",
-   "Χρονοσειρά": 11.4,
-   "Feedforward": 11.2,
-   "GNN": 13.2,
+   "player": "LaMelo Ball",
+   "team": "MIN",
+   "opp": "DEN",
+   "time": "05:30",
+   "d": "2026-12-29",
+   "avg": 19.2,
+   "l5": 24.2,
+   "abs": "Anthony Edwards, Bones Hyland, Joan Beringer, Terrence Shannon Jr.",
+   "Χρονοσειρά": 21.7,
+   "Feedforward": 22.7,
+   "GNN": 23.5,
    "agree": 3,
    "md": 1.39
   },
@@ -137,17 +105,49 @@
    "stat": "pts",
    "player": "LaMelo Ball",
    "team": "MIN",
-   "opp": "GS",
-   "time": "03:30",
-   "d": "2026-12-28",
+   "opp": "DEN",
+   "time": "05:30",
+   "d": "2026-12-29",
    "avg": 19.2,
    "l5": 24.2,
    "abs": "Anthony Edwards, Bones Hyland, Joan Beringer, Terrence Shannon Jr.",
    "Χρονοσειρά": 21.7,
-   "Feedforward": 22.4,
-   "GNN": 23.4,
+   "Feedforward": 22.5,
+   "GNN": 23.5,
    "agree": 3,
-   "md": 1.33
+   "md": 1.35
+  },
+  {
+   "stat": "pts",
+   "player": "Rudy Gobert",
+   "team": "MIN",
+   "opp": "DEN",
+   "time": "05:30",
+   "d": "2026-12-29",
+   "avg": 9.5,
+   "l5": 12.8,
+   "abs": "Anthony Edwards, Bones Hyland, Joan Beringer, Terrence Shannon Jr.",
+   "Χρονοσειρά": 12.1,
+   "Feedforward": 12.2,
+   "GNN": 12.4,
+   "agree": 3,
+   "md": 1.1
+  },
+  {
+   "stat": "pts",
+   "player": "Rudy Gobert",
+   "team": "MIN",
+   "opp": "DEN",
+   "time": "05:30",
+   "d": "2026-12-29",
+   "avg": 9.5,
+   "l5": 12.8,
+   "abs": "Anthony Edwards, Bones Hyland, Joan Beringer, Terrence Shannon Jr.",
+   "Χρονοσειρά": 12.1,
+   "Feedforward": 12.0,
+   "GNN": 12.4,
+   "agree": 3,
+   "md": 1.08
   },
   {
    "stat": "pts",
@@ -161,25 +161,9 @@
    "abs": "Franz Wagner, Goga Bitadze",
    "Χρονοσειρά": 7.5,
    "Feedforward": 10.0,
-   "GNN": 10.3,
+   "GNN": 10.5,
    "agree": 2,
-   "md": 1.59
-  },
-  {
-   "stat": "pts",
-   "player": "Kenrich Williams",
-   "team": "OKC",
-   "opp": "HOU",
-   "time": "22:30",
-   "d": "2026-12-27",
-   "avg": 8.7,
-   "l5": 10.4,
-   "abs": "Ajay Mitchell, Alex Caruso, Chet Holmgren, Isaiah Hartenstein, Jalen Williams, Shai Gilgeous-Alexander",
-   "Χρονοσειρά": 13.0,
-   "Feedforward": 11.1,
-   "GNN": 13.4,
-   "agree": 2,
-   "md": 1.52
+   "md": 1.62
   },
   {
    "stat": "pts",
@@ -192,10 +176,10 @@
    "l5": 17.0,
    "abs": "Jaime Jaquez Jr., Kyle Kuzma, Myles Turner, Ousmane Dieng",
    "Χρονοσειρά": 14.4,
-   "Feedforward": 13.5,
-   "GNN": 17.7,
+   "Feedforward": 14.0,
+   "GNN": 18.2,
    "agree": 2,
-   "md": 1.44
+   "md": 1.55
   },
   {
    "stat": "pts",
@@ -208,58 +192,10 @@
    "l5": 20.0,
    "abs": "Jaime Jaquez Jr., Kyle Kuzma, Myles Turner, Ousmane Dieng",
    "Χρονοσειρά": 15.7,
-   "Feedforward": 15.4,
-   "GNN": 18.2,
-   "agree": 2,
-   "md": 1.41
-  },
-  {
-   "stat": "reb",
-   "player": "Aday Mara",
-   "team": "OKC",
-   "opp": "HOU",
-   "time": "22:30",
-   "d": "2026-12-27",
-   "avg": 7.8,
-   "l5": 7.0,
-   "abs": "Ajay Mitchell, Alex Caruso, Chet Holmgren, Isaiah Hartenstein, Jalen Williams, Shai Gilgeous-Alexander",
-   "Χρονοσειρά": 8.8,
-   "Feedforward": 9.3,
-   "GNN": 10.0,
-   "agree": 2,
-   "md": 1.32
-  },
-  {
-   "stat": "pts",
-   "player": "Jalen Suggs",
-   "team": "ORL",
-   "opp": "MIL",
-   "time": "01:00",
-   "d": "2026-12-28",
-   "avg": 13.2,
-   "l5": 22.2,
-   "abs": "Franz Wagner, Goga Bitadze",
-   "Χρονοσειρά": 13.9,
-   "Feedforward": 16.1,
+   "Feedforward": 15.2,
    "GNN": 18.0,
    "agree": 2,
-   "md": 1.13
-  },
-  {
-   "stat": "ast",
-   "player": "Kenrich Williams",
-   "team": "OKC",
-   "opp": "HOU",
-   "time": "22:30",
-   "d": "2026-12-27",
-   "avg": 1.7,
-   "l5": 2.6,
-   "abs": "Ajay Mitchell, Alex Caruso, Chet Holmgren, Isaiah Hartenstein, Jalen Williams, Shai Gilgeous-Alexander",
-   "Χρονοσειρά": 2.9,
-   "Feedforward": 2.9,
-   "GNN": 3.3,
-   "agree": 2,
-   "md": 1.12
+   "md": 1.37
   },
   {
    "stat": "reb",
@@ -273,9 +209,25 @@
    "abs": "Jaime Jaquez Jr., Kyle Kuzma, Myles Turner, Ousmane Dieng",
    "Χρονοσειρά": 9.4,
    "Feedforward": 9.3,
-   "GNN": 9.4,
+   "GNN": 9.7,
    "agree": 2,
-   "md": 1.02
+   "md": 1.12
+  },
+  {
+   "stat": "pts",
+   "player": "Jalen Suggs",
+   "team": "ORL",
+   "opp": "MIL",
+   "time": "01:00",
+   "d": "2026-12-28",
+   "avg": 13.2,
+   "l5": 22.2,
+   "abs": "Franz Wagner, Goga Bitadze",
+   "Χρονοσειρά": 13.9,
+   "Feedforward": 15.8,
+   "GNN": 18.1,
+   "agree": 2,
+   "md": 1.1
   },
   {
    "stat": "pts",
@@ -289,105 +241,9 @@
    "abs": "Aaron Wiggins, CJ McCollum, Jalen Johnson",
    "Χρονοσειρά": 11.4,
    "Feedforward": 11.4,
-   "GNN": 11.9,
+   "GNN": 11.8,
    "agree": 1,
    "md": 1.04
-  },
-  {
-   "stat": "ast",
-   "player": "Jared McCain",
-   "team": "OKC",
-   "opp": "HOU",
-   "time": "22:30",
-   "d": "2026-12-27",
-   "avg": 1.7,
-   "l5": 2.4,
-   "abs": "Ajay Mitchell, Alex Caruso, Chet Holmgren, Isaiah Hartenstein, Jalen Williams, Shai Gilgeous-Alexander",
-   "Χρονοσειρά": 2.9,
-   "Feedforward": 2.5,
-   "GNN": 3.4,
-   "agree": 1,
-   "md": 1.01
-  },
-  {
-   "stat": "reb",
-   "player": "Kenrich Williams",
-   "team": "OKC",
-   "opp": "HOU",
-   "time": "22:30",
-   "d": "2026-12-27",
-   "avg": 4.2,
-   "l5": 4.4,
-   "abs": "Ajay Mitchell, Alex Caruso, Chet Holmgren, Isaiah Hartenstein, Jalen Williams, Shai Gilgeous-Alexander",
-   "Χρονοσειρά": 5.2,
-   "Feedforward": 5.1,
-   "GNN": 5.8,
-   "agree": 1,
-   "md": 1.01
-  },
-  {
-   "stat": "ast",
-   "player": "Bennett Stirtz",
-   "team": "OKC",
-   "opp": "HOU",
-   "time": "22:30",
-   "d": "2026-12-27",
-   "avg": 1.7,
-   "l5": 2.6,
-   "abs": "Ajay Mitchell, Alex Caruso, Chet Holmgren, Isaiah Hartenstein, Jalen Williams, Shai Gilgeous-Alexander",
-   "Χρονοσειρά": 2.7,
-   "Feedforward": 2.8,
-   "GNN": 3.4,
-   "agree": 1,
-   "md": 1.01
-  },
-  {
-   "stat": "reb",
-   "player": "Bennett Stirtz",
-   "team": "OKC",
-   "opp": "HOU",
-   "time": "22:30",
-   "d": "2026-12-27",
-   "avg": 1.9,
-   "l5": 2.6,
-   "abs": "Ajay Mitchell, Alex Caruso, Chet Holmgren, Isaiah Hartenstein, Jalen Williams, Shai Gilgeous-Alexander",
-   "Χρονοσειρά": 2.6,
-   "Feedforward": 2.9,
-   "GNN": 3.8,
-   "agree": 1,
-   "md": 0.98
-  },
-  {
-   "stat": "ast",
-   "player": "Aday Mara",
-   "team": "OKC",
-   "opp": "HOU",
-   "time": "22:30",
-   "d": "2026-12-27",
-   "avg": 2.2,
-   "l5": 3.2,
-   "abs": "Ajay Mitchell, Alex Caruso, Chet Holmgren, Isaiah Hartenstein, Jalen Williams, Shai Gilgeous-Alexander",
-   "Χρονοσειρά": 3.0,
-   "Feedforward": 3.1,
-   "GNN": 3.7,
-   "agree": 1,
-   "md": 0.92
-  },
-  {
-   "stat": "pts",
-   "player": "Brayden Burries",
-   "team": "MIL",
-   "opp": "ORL",
-   "time": "01:00",
-   "d": "2026-12-28",
-   "avg": 12.3,
-   "l5": 14.2,
-   "abs": "Jaime Jaquez Jr., Kyle Kuzma, Myles Turner, Ousmane Dieng",
-   "Χρονοσειρά": 14.6,
-   "Feedforward": 13.7,
-   "GNN": 15.6,
-   "agree": 1,
-   "md": 0.92
   },
   {
    "stat": "ast",
@@ -403,39 +259,39 @@
    "Feedforward": 2.8,
    "GNN": 2.7,
    "agree": 1,
-   "md": 0.89
-  },
-  {
-   "stat": "reb",
-   "player": "Jared McCain",
-   "team": "OKC",
-   "opp": "HOU",
-   "time": "22:30",
-   "d": "2026-12-27",
-   "avg": 3.0,
-   "l5": 3.4,
-   "abs": "Ajay Mitchell, Alex Caruso, Chet Holmgren, Isaiah Hartenstein, Jalen Williams, Shai Gilgeous-Alexander",
-   "Χρονοσειρά": 4.1,
-   "Feedforward": 3.8,
-   "GNN": 4.3,
-   "agree": 1,
-   "md": 0.88
+   "md": 0.9
   },
   {
    "stat": "pts",
-   "player": "Rudy Gobert",
-   "team": "MIN",
-   "opp": "GS",
-   "time": "03:30",
+   "player": "Brayden Burries",
+   "team": "MIL",
+   "opp": "ORL",
+   "time": "01:00",
    "d": "2026-12-28",
-   "avg": 9.5,
-   "l5": 12.8,
-   "abs": "Anthony Edwards, Bones Hyland, Joan Beringer, Terrence Shannon Jr.",
-   "Χρονοσειρά": 12.1,
-   "Feedforward": 11.7,
-   "GNN": 11.2,
+   "avg": 12.3,
+   "l5": 14.2,
+   "abs": "Jaime Jaquez Jr., Kyle Kuzma, Myles Turner, Ousmane Dieng",
+   "Χρονοσειρά": 14.6,
+   "Feedforward": 13.6,
+   "GNN": 15.3,
    "agree": 1,
-   "md": 0.88
+   "md": 0.87
+  },
+  {
+   "stat": "pts",
+   "player": "RJ Barrett",
+   "team": "TOR",
+   "opp": "NO",
+   "time": "02:30",
+   "d": "2026-12-29",
+   "avg": 19.7,
+   "l5": 18.2,
+   "abs": "Scottie Barnes",
+   "Χρονοσειρά": 19.9,
+   "Feedforward": 22.0,
+   "GNN": 23.3,
+   "agree": 1,
+   "md": 0.83
   },
   {
    "stat": "pts",
@@ -449,25 +305,9 @@
    "abs": "Franz Wagner, Goga Bitadze",
    "Χρονοσειρά": 21.0,
    "Feedforward": 21.0,
-   "GNN": 22.8,
+   "GNN": 23.2,
    "agree": 1,
-   "md": 0.72
-  },
-  {
-   "stat": "pts",
-   "player": "Anthony Black",
-   "team": "ORL",
-   "opp": "MIL",
-   "time": "01:00",
-   "d": "2026-12-28",
-   "avg": 13.4,
-   "l5": 12.2,
-   "abs": "Franz Wagner, Goga Bitadze",
-   "Χρονοσειρά": 13.9,
-   "Feedforward": 14.9,
-   "GNN": 16.2,
-   "agree": 1,
-   "md": 0.62
+   "md": 0.77
   }
  ]
 }
