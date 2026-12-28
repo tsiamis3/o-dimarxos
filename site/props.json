@@ -1,26 +1,26 @@
 {
- "made": "28/12 02:57",
+ "made": "28/12 15:57",
  "version": 2,
  "mae": {
   "Μέσος όρος σεζόν": [
-   4.873,
-   1.958,
-   1.444
+   4.872,
+   1.955,
+   1.44
   ],
   "Χρονοσειρά": [
-   4.793,
-   1.936,
-   1.431
+   4.792,
+   1.934,
+   1.428
   ],
   "Feedforward": [
-   4.749,
-   1.92,
-   1.421
+   4.751,
+   1.917,
+   1.418
   ],
   "GNN": [
-   4.973,
-   1.954,
-   1.413
+   4.991,
+   1.957,
+   1.414
   ]
  },
  "diff": {
@@ -40,7 +40,7 @@
   ],
   "Feedforward": [
    [
-    -0.124,
+    -0.12,
     0.016
    ],
    [
@@ -54,100 +54,36 @@
   ],
   "GNN": [
    [
-    0.1,
+    0.119,
     0.024
    ],
    [
-    -0.003,
+    0.002,
     0.007
    ],
    [
-    -0.031,
+    -0.026,
     0.005
    ]
   ]
  },
- "n_eval": 6265,
+ "n_eval": 6430,
  "outliers": [
   {
    "stat": "pts",
-   "player": "LaMelo Ball",
-   "team": "MIN",
-   "opp": "DEN",
-   "time": "05:30",
+   "player": "Gui Santos",
+   "team": "GS",
+   "opp": "PHX",
+   "time": "04:00",
    "d": "2026-12-29",
-   "avg": 19.2,
-   "l5": 24.2,
-   "abs": "Anthony Edwards, Bones Hyland, Joan Beringer, Terrence Shannon Jr.",
-   "Χρονοσειρά": 21.7,
-   "Feedforward": 22.5,
-   "GNN": 23.7,
-   "agree": 3,
-   "md": 1.38
-  },
-  {
-   "stat": "pts",
-   "player": "LaMelo Ball",
-   "team": "MIN",
-   "opp": "DEN",
-   "time": "05:30",
-   "d": "2026-12-29",
-   "avg": 19.2,
-   "l5": 24.2,
-   "abs": "Anthony Edwards, Bones Hyland, Joan Beringer, Terrence Shannon Jr.",
-   "Χρονοσειρά": 21.7,
-   "Feedforward": 22.3,
-   "GNN": 23.7,
-   "agree": 3,
-   "md": 1.36
-  },
-  {
-   "stat": "pts",
-   "player": "T.J. McConnell",
-   "team": "IND",
-   "opp": "DEN",
-   "time": "03:00",
-   "d": "2026-12-28",
-   "avg": 7.7,
-   "l5": 8.6,
-   "abs": "Aaron Nesmith, Pascal Siakam, Quenton Jackson, Tyrese Haliburton",
-   "Χρονοσειρά": 8.9,
-   "Feedforward": 11.6,
-   "GNN": 13.1,
-   "agree": 2,
-   "md": 1.4
-  },
-  {
-   "stat": "pts",
-   "player": "Rudy Gobert",
-   "team": "MIN",
-   "opp": "DEN",
-   "time": "05:30",
-   "d": "2026-12-29",
-   "avg": 9.5,
-   "l5": 12.8,
-   "abs": "Anthony Edwards, Bones Hyland, Joan Beringer, Terrence Shannon Jr.",
-   "Χρονοσειρά": 12.0,
-   "Feedforward": 11.9,
-   "GNN": 13.0,
-   "agree": 2,
-   "md": 1.14
-  },
-  {
-   "stat": "pts",
-   "player": "Rudy Gobert",
-   "team": "MIN",
-   "opp": "DEN",
-   "time": "05:30",
-   "d": "2026-12-29",
-   "avg": 9.5,
-   "l5": 12.8,
-   "abs": "Anthony Edwards, Bones Hyland, Joan Beringer, Terrence Shannon Jr.",
-   "Χρονοσειρά": 12.0,
-   "Feedforward": 11.7,
-   "GNN": 13.0,
-   "agree": 2,
-   "md": 1.12
+   "avg": 8.9,
+   "l5": 10.6,
+   "abs": "Al Horford, De'Anthony Melton, Draymond Green, Stephen Curry",
+   "Χρονοσειρά": 11.2,
+   "Feedforward": 10.7,
+   "GNN": 12.7,
+   "agree": 1,
+   "md": 1.07
   },
   {
    "stat": "pts",
@@ -161,9 +97,9 @@
    "abs": "Scottie Barnes",
    "Χρονοσειρά": 19.9,
    "Feedforward": 22.1,
-   "GNN": 23.5,
+   "GNN": 23.8,
    "agree": 1,
-   "md": 0.87
+   "md": 0.9
   },
   {
    "stat": "pts",
@@ -176,42 +112,42 @@
    "l5": 17.0,
    "abs": "Scottie Barnes",
    "Χρονοσειρά": 12.3,
-   "Feedforward": 13.7,
-   "GNN": 14.5,
+   "Feedforward": 13.9,
+   "GNN": 14.1,
    "agree": 1,
-   "md": 0.84
+   "md": 0.82
   },
   {
-   "stat": "pts",
-   "player": "Kelly Oubre Jr.",
-   "team": "IND",
-   "opp": "DEN",
-   "time": "03:00",
-   "d": "2026-12-28",
-   "avg": 13.2,
-   "l5": 11.2,
-   "abs": "Aaron Nesmith, Pascal Siakam, Quenton Jackson, Tyrese Haliburton",
-   "Χρονοσειρά": 15.4,
-   "Feedforward": 15.8,
-   "GNN": 13.8,
-   "agree": 1,
-   "md": 0.74
-  },
-  {
-   "stat": "pts",
-   "player": "Collin Sexton",
-   "team": "LAL",
-   "opp": "MEM",
+   "stat": "reb",
+   "player": "Gui Santos",
+   "team": "GS",
+   "opp": "PHX",
    "time": "04:00",
-   "d": "2026-12-28",
-   "avg": 10.2,
-   "l5": 11.2,
-   "abs": "Luka Doncic",
-   "Χρονοσειρά": 10.0,
-   "Feedforward": 12.0,
-   "GNN": 13.8,
+   "d": "2026-12-29",
+   "avg": 3.9,
+   "l5": 5.0,
+   "abs": "Al Horford, De'Anthony Melton, Draymond Green, Stephen Curry",
+   "Χρονοσειρά": 4.7,
+   "Feedforward": 4.7,
+   "GNN": 5.3,
    "agree": 1,
-   "md": 0.69
+   "md": 0.82
+  },
+  {
+   "stat": "pts",
+   "player": "Yaxel Lendeborg",
+   "team": "GS",
+   "opp": "PHX",
+   "time": "04:00",
+   "d": "2026-12-29",
+   "avg": 18.5,
+   "l5": 18.2,
+   "abs": "Al Horford, De'Anthony Melton, Draymond Green, Stephen Curry",
+   "Χρονοσειρά": 19.7,
+   "Feedforward": 19.1,
+   "GNN": 21.5,
+   "agree": 1,
+   "md": 0.64
   }
  ]
 }
