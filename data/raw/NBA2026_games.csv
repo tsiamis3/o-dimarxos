@@ -467,17 +467,17 @@ gameCode,Round,date,time,homecode,hometeam,awaycode,awayteam,homescore,awayscore
 401910193,10,2026-12-26,20:00,DAL,Dallas Mavericks,PHX,Phoenix Suns,117.0,109.0,True
 401910194,10,2026-12-26,22:30,LAC,LA Clippers,MEM,Memphis Grizzlies,100.0,122.0,True
 401910195,10,2026-12-27,15:30,HOU,Houston Rockets,OKC,Oklahoma City Thunder,102.0,119.0,True
-401910196,10,2026-12-27,18:00,CLE,Cleveland Cavaliers,WSH,Washington Wizards,,,False
-401910197,10,2026-12-27,18:00,MIA,Miami Heat,CHA,Charlotte Hornets,,,False
-401910198,10,2026-12-27,18:00,NY,New York Knicks,BKN,Brooklyn Nets,,,False
-401910199,10,2026-12-27,18:00,ORL,Orlando Magic,MIL,Milwaukee Bucks,,,False
-401910200,10,2026-12-27,18:00,SAC,Sacramento Kings,UTAH,Utah Jazz,,,False
-401910201,10,2026-12-27,19:00,DET,Detroit Pistons,POR,Portland Trail Blazers,,,False
-401910202,10,2026-12-27,19:00,SA,San Antonio Spurs,ATL,Atlanta Hawks,,,False
-401910203,10,2026-12-27,20:00,DEN,Denver Nuggets,IND,Indiana Pacers,,,False
-401910204,10,2026-12-27,20:30,GS,Golden State Warriors,MIN,Minnesota Timberwolves,,,False
-401910205,10,2026-12-27,21:00,LAC,LA Clippers,PHI,Philadelphia 76ers,,,False
-401910206,10,2026-12-27,21:00,LAL,Los Angeles Lakers,MEM,Memphis Grizzlies,,,False
+401910196,10,2026-12-27,18:00,CLE,Cleveland Cavaliers,WSH,Washington Wizards,123.0,104.0,True
+401910197,10,2026-12-27,18:00,MIA,Miami Heat,CHA,Charlotte Hornets,123.0,129.0,True
+401910198,10,2026-12-27,18:00,NY,New York Knicks,BKN,Brooklyn Nets,115.0,106.0,True
+401910199,10,2026-12-27,18:00,ORL,Orlando Magic,MIL,Milwaukee Bucks,113.0,92.0,True
+401910200,10,2026-12-27,18:00,SAC,Sacramento Kings,UTAH,Utah Jazz,117.0,122.0,True
+401910201,10,2026-12-27,19:00,DET,Detroit Pistons,POR,Portland Trail Blazers,104.0,97.0,True
+401910202,10,2026-12-27,19:00,SA,San Antonio Spurs,ATL,Atlanta Hawks,132.0,96.0,True
+401910203,10,2026-12-27,20:00,DEN,Denver Nuggets,IND,Indiana Pacers,125.0,102.0,True
+401910204,10,2026-12-27,20:30,GS,Golden State Warriors,MIN,Minnesota Timberwolves,105.0,104.0,True
+401910205,10,2026-12-27,21:00,LAC,LA Clippers,PHI,Philadelphia 76ers,117.0,119.0,True
+401910206,10,2026-12-27,21:00,LAL,Los Angeles Lakers,MEM,Memphis Grizzlies,110.0,98.0,True
 401910207,10,2026-12-28,19:30,TOR,Toronto Raptors,NO,New Orleans Pelicans,,,False
 401910208,10,2026-12-28,20:00,BOS,Boston Celtics,CLE,Cleveland Cavaliers,,,False
 401910209,10,2026-12-28,21:00,PHX,Phoenix Suns,GS,Golden State Warriors,,,False
