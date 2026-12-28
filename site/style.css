@@ -298,3 +298,15 @@ a.chip[aria-current] { background: var(--accent); border-color: var(--accent); c
 .bb li { display: flex; justify-content: space-between; gap: 10px; padding: 5px 0; border-top: 1px dashed var(--line); }
 .bb li .muted { white-space: nowrap; }
 .bbtag { font-size: 13px; padding-top: 6px; }
+
+/* σελίδα poisson2k (p2k.html) */
+.p2pick { display: grid; gap: 4px; margin: 14px 0 4px; } .p2pick select { width: 100%; max-width: 560px; font: 15px var(--font-body); padding: 9px 10px; border: 1px solid var(--line); border-radius: var(--r); background: var(--surface); color: var(--fg); }
+.p2h { display: block; } .p2h h1 { font-size: 24px; line-height: 1.25; margin: 0 0 4px; }
+.p2top { display: grid; gap: 10px; } .p2top p { margin: 0; }
+.p2score { display: flex; justify-content: space-between; gap: 16px; } .p2score div { display: grid; } .p2score div + div { text-align: right; } .p2score b { font: 700 32px/1.1 var(--font-num); } .p2score span { font-size: 13px; color: var(--muted); }
+.p2final { font-size: 16px; }
+.p2grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 330px), 1fr)); gap: 12px; margin-top: 12px; align-items: start; }
+.p2c { display: block; width: 100%; height: auto; touch-action: pan-y; cursor: crosshair; } .p2c text { font: 10px var(--font-num); fill: var(--muted); } .p2c text.ac { fill: var(--fg); font-weight: 700; font-size: 12px; }
+.p2r { min-height: 20px; }
+.p2row { padding: 12px 0 4px; border-top: 1px solid var(--line); } .p2n, .p2v { display: flex; gap: 4px 12px; flex-wrap: wrap; align-items: baseline; } .p2v { font-size: 13px; color: var(--muted); margin: 2px 0 6px; } .p2v b { color: var(--fg); } .p2v .act { color: var(--fg); }
+.p2st { margin-bottom: 8px; } .p2row summary { cursor: pointer; color: var(--accent); padding: 4px 0; }

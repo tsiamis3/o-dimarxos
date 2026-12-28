@@ -72,14 +72,15 @@ class MatchPopup {
         ${R && R.n ? `Ρεκόρ: ${R.won}/${R.n} σενάρια (αναμενόμενα ${f1(R.exp)}), ${R.legs_won}/${R.legs} σκέλη.` : ""}</div>`;
   }
 
-  // poisson2k: ο αγώνας παιγμένος χιλιάδες φορές με ζάρια (scripts/betbuilder/poisson2k.py)
+  // poisson2k Bayes: ο αγώνας παιγμένος 1.000.000 φορές με ζάρια (scripts/betbuilder/bayes2k.py)
   p2k(g, k) {
     if (!k) return "";
     const L = (t) => k.pl.filter((p) => p.t === t).slice(0, 5).map((p) => `<tr><td>${esc(p.n)}</td><td><b>${f1(p.pts)}</b></td><td>${f1(p.reb)}</td><td>${f1(p.ast)}</td><td>${f1(p.fg3)}</td></tr>`).join("");
     const T = (t, n) => `<tr><th>${esc(n)}</th><th>Π</th><th>Ρ</th><th>Α</th><th>3Π</th></tr>${L(t)}`;
     return `<div class="psel"><span>${esc(g.hn)} <b>${Math.round(k.h)}</b> – <b>${Math.round(k.a)}</b> ${esc(g.an)}</span><span class="odds">${pc(k.p)}</span></div>
       <div class="tbl"><table><tbody>${T(g.h, g.hn)}${T(g.a, g.an)}</tbody></table></div>
-      <div class="muted small">Το ματς παιγμένο ${k.n} φορές με ζάρια, κατοχή-κατοχή. Το ποσοστό είναι η νίκη του γηπεδούχου. Στα 8 από τα 10 ματς το σύνολο βγήκε ${k.tot[0]}-${k.tot[1]}.</div>`;
+      <div class="muted small">Το ματς παιγμένο ${(+k.n).toLocaleString("el-GR")} φορές με ζάρια${k.id ? ", έκδοση Bayes" : ""}. Το ποσοστό είναι η νίκη του γηπεδούχου. Στα 8 από τα 10 ματς το σύνολο βγήκε ${k.tot[0]}-${k.tot[1]}.</div>
+      ${k.id ? `<p><a class="btn" href="p2k.html?m=${encodeURIComponent(k.id)}">Όλες οι κατανομές →</a></p>` : ""}`;
   }
 
   // πίνακας: αγορά | μοντέλο | αγορά (χωρίς γκανιότα) | απόδοση | EV

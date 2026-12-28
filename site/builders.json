@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28 01:06",
- "inj_at": "2026-12-27 12:03",
+ "updated": "2026-12-28 02:20",
+ "inj_at": "2026-12-27 23:56",
  "checked": true,
  "night": "2026-12-27",
  "games": {
@@ -1913,223 +1913,203 @@
     "Spencer Jones",
     "DeMar DeRozan",
     "Quenton Jackson",
-    "Tyrese Haliburton"
+    "Tyrese Haliburton",
+    "Pascal Siakam",
+    "Aaron Nesmith"
    ],
    "p2k": {
-    "p": 0.561,
-    "h": 114.5,
-    "a": 112.2,
-    "n": 6000,
+    "id": "NBA_401910203",
+    "p": 0.5523,
+    "p0": 0.5563,
+    "h": 112.9,
+    "a": 110.7,
+    "n": 1000000,
     "tot": [
-     202,
-     251
-    ],
-    "margin": [
-     -19,
-     23
+     199,
+     249
     ],
     "pl": [
      {
-      "pid": "ESPN3936299",
       "n": "Jamal Murray",
       "t": "DEN",
-      "pts": 23.3,
-      "reb": 4.8,
-      "ast": 5.3,
-      "fg3": 2.9
+      "pts": 23.95,
+      "reb": 4.48,
+      "ast": 5.56,
+      "fg3": 2.96
      },
      {
-      "pid": "ESPN3112335",
       "n": "Nikola Jokic",
       "t": "DEN",
-      "pts": 21.8,
-      "reb": 9.7,
-      "ast": 8.0,
-      "fg3": 1.4
+      "pts": 21.65,
+      "reb": 9.31,
+      "ast": 8.39,
+      "fg3": 1.37
      },
      {
-      "pid": "ESPN3149673",
-      "n": "Pascal Siakam",
-      "t": "IND",
-      "pts": 20.5,
-      "reb": 5.5,
-      "ast": 3.3,
-      "fg3": 1.8
-     },
-     {
-      "pid": "ESPN4396909",
-      "n": "Aaron Nesmith",
-      "t": "IND",
-      "pts": 13.9,
-      "reb": 4.0,
-      "ast": 2.8,
-      "fg3": 2.0
-     },
-     {
-      "pid": "ESPN4395712",
-      "n": "Andrew Nembhard",
-      "t": "IND",
-      "pts": 13.5,
-      "reb": 3.1,
-      "ast": 7.0,
-      "fg3": 1.8
-     },
-     {
-      "pid": "ESPN3133603",
       "n": "Kelly Oubre Jr.",
       "t": "IND",
-      "pts": 12.9,
-      "reb": 4.1,
-      "ast": 1.4,
-      "fg3": 1.7
+      "pts": 17.55,
+      "reb": 5.01,
+      "ast": 1.33,
+      "fg3": 2.32
      },
      {
-      "pid": "ESPN4017837",
+      "n": "Andrew Nembhard",
+      "t": "IND",
+      "pts": 16.98,
+      "reb": 3.65,
+      "ast": 8.42,
+      "fg3": 2.35
+     },
+     {
       "n": "Ivica Zubac",
       "t": "IND",
-      "pts": 12.5,
-      "reb": 9.9,
-      "ast": 2.3,
-      "fg3": 0.3
+      "pts": 16.75,
+      "reb": 12.38,
+      "ast": 2.46,
+      "fg3": 0.05
      },
      {
-      "pid": "ESPN4431767",
-      "n": "Christian Braun",
-      "t": "DEN",
-      "pts": 11.7,
-      "reb": 4.3,
-      "ast": 2.8,
-      "fg3": 1.5
-     },
-     {
-      "pid": "ESPN3138196",
-      "n": "Cameron Johnson",
-      "t": "DEN",
-      "pts": 11.7,
-      "reb": 3.6,
-      "ast": 2.7,
-      "fg3": 1.9
-     },
-     {
-      "pid": "ESPN4432181",
-      "n": "Julian Strawther",
-      "t": "DEN",
-      "pts": 10.6,
-      "reb": 3.4,
-      "ast": 2.4,
-      "fg3": 1.5
-     },
-     {
-      "pid": "ESPN4278355",
       "n": "Obi Toppin",
       "t": "IND",
-      "pts": 10.6,
-      "reb": 3.8,
-      "ast": 1.7,
-      "fg3": 1.6
+      "pts": 14.71,
+      "reb": 4.54,
+      "ast": 2.06,
+      "fg3": 2.37
      },
      {
-      "pid": "ESPN3936099",
-      "n": "Derrick Jones Jr.",
-      "t": "DEN",
-      "pts": 10.0,
-      "reb": 4.5,
-      "ast": 1.6,
-      "fg3": 1.3
-     },
-     {
-      "pid": "ESPN2530530",
       "n": "T.J. McConnell",
       "t": "IND",
-      "pts": 8.8,
-      "reb": 2.6,
-      "ast": 4.1,
+      "pts": 12.6,
+      "reb": 3.04,
+      "ast": 5.68,
+      "fg3": 0.23
+     },
+     {
+      "n": "Cameron Johnson",
+      "t": "DEN",
+      "pts": 11.89,
+      "reb": 3.52,
+      "ast": 2.67,
+      "fg3": 1.93
+     },
+     {
+      "n": "Julian Strawther",
+      "t": "DEN",
+      "pts": 11.53,
+      "reb": 3.28,
+      "ast": 2.35,
+      "fg3": 1.77
+     },
+     {
+      "n": "Christian Braun",
+      "t": "DEN",
+      "pts": 11.04,
+      "reb": 4.04,
+      "ast": 2.69,
+      "fg3": 1.35
+     },
+     {
+      "n": "Derrick Jones Jr.",
+      "t": "DEN",
+      "pts": 9.48,
+      "reb": 4.62,
+      "ast": 1.21,
+      "fg3": 1.12
+     },
+     {
+      "n": "Marvin Bagley III",
+      "t": "DEN",
+      "pts": 6.89,
+      "reb": 3.62,
+      "ast": 0.94,
       "fg3": 0.4
      },
      {
-      "pid": "ESPN4277848",
-      "n": "Marvin Bagley III",
-      "t": "DEN",
-      "pts": 7.0,
-      "reb": 3.8,
-      "ast": 1.1,
-      "fg3": 0.5
+      "n": "Braden Smith",
+      "t": "IND",
+      "pts": 6.08,
+      "reb": 2.1,
+      "ast": 3.86,
+      "fg3": 0.64
      },
      {
-      "pid": "ESPN2991139",
       "n": "Kris Dunn",
       "t": "DEN",
-      "pts": 6.4,
-      "reb": 3.4,
-      "ast": 3.8,
+      "pts": 5.82,
+      "reb": 3.11,
+      "ast": 3.99,
+      "fg3": 0.79
+     },
+     {
+      "n": "Blake Wesley",
+      "t": "IND",
+      "pts": 5.79,
+      "reb": 2.87,
+      "ast": 3.06,
+      "fg3": 0.76
+     },
+     {
+      "n": "Larry Nance Jr.",
+      "t": "IND",
+      "pts": 5.57,
+      "reb": 2.55,
+      "ast": 1.01,
+      "fg3": 0.85
+     },
+     {
+      "n": "Jay Huff",
+      "t": "IND",
+      "pts": 5.32,
+      "reb": 1.92,
+      "ast": 0.66,
       "fg3": 0.8
      },
      {
-      "pid": "ESPN4683935",
-      "n": "Blake Wesley",
-      "t": "IND",
-      "pts": 5.8,
-      "reb": 2.6,
-      "ast": 2.1,
-      "fg3": 0.7
-     },
-     {
-      "pid": "ESPN4433629",
-      "n": "Ryan Nembhard",
-      "t": "DEN",
-      "pts": 5.5,
-      "reb": 1.8,
-      "ast": 2.6,
-      "fg3": 0.6
-     },
-     {
-      "pid": "ESPN5105854",
-      "n": "Braden Smith",
-      "t": "IND",
-      "pts": 5.0,
-      "reb": 1.8,
-      "ast": 2.7,
-      "fg3": 0.6
-     },
-     {
-      "pid": "ESPN4398207",
       "n": "Jalen Slawson",
       "t": "IND",
-      "pts": 4.4,
-      "reb": 3.1,
-      "ast": 1.6,
-      "fg3": 0.5
+      "pts": 5.11,
+      "reb": 3.74,
+      "ast": 2.07,
+      "fg3": 0.57
      },
      {
-      "pid": "ESPN2580365",
-      "n": "Larry Nance Jr.",
+      "n": "Ryan Nembhard",
+      "t": "DEN",
+      "pts": 5.09,
+      "reb": 1.5,
+      "ast": 2.98,
+      "fg3": 0.58
+     },
+     {
+      "n": "Jarace Walker",
       "t": "IND",
-      "pts": 4.3,
-      "reb": 2.1,
-      "ast": 0.9,
-      "fg3": 0.7
+      "pts": 4.24,
+      "reb": 2.22,
+      "ast": 1.21,
+      "fg3": 0.6
      },
      {
-      "pid": "ESPN4565698",
       "n": "Bryce Hopkins",
       "t": "DEN",
-      "pts": 4.2,
-      "reb": 1.9,
-      "ast": 0.9,
-      "fg3": 0.4
+      "pts": 3.55,
+      "reb": 1.91,
+      "ast": 0.59,
+      "fg3": 0.21
      },
      {
-      "pid": "ESPN3135046",
       "n": "Tyus Jones",
       "t": "DEN",
-      "pts": 2.4,
-      "reb": 0.8,
-      "ast": 1.3,
-      "fg3": 0.3
+      "pts": 1.99,
+      "reb": 0.76,
+      "ast": 1.41,
+      "fg3": 0.25
      }
     ]
    },
-   "doubt": [],
+   "doubt": [
+    "T.J. McConnell"
+   ],
    "sc": [
     {
      "k": "fav",
@@ -2155,7 +2135,7 @@
        "t": "DEN",
        "s": "pts",
        "line": 25,
-       "p": 0.586,
+       "p": 0.587,
        "mu": 27.3,
        "h": 6,
        "of": 10
@@ -2188,14 +2168,25 @@
        "t": "IND",
        "s": "reb",
        "line": 10,
-       "p": 0.518,
-       "mu": 10.0,
+       "p": 0.653,
+       "mu": 11.3,
+       "h": 6,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4395712",
+       "n": "Andrew Nembhard",
+       "t": "IND",
+       "s": "ast",
+       "line": 8,
+       "p": 0.609,
+       "mu": 8.6,
        "h": 6,
        "of": 10
       }
      ],
-     "p": 0.0512,
-     "fair": 19.5,
+     "p": 0.0394,
+     "fair": 25.4,
      "t": "Κερδίζουν οι Denver Nuggets με οδηγό Nikola Jokic και Jamal Murray."
     },
     {
@@ -2222,8 +2213,8 @@
        "t": "IND",
        "s": "reb",
        "line": 10,
-       "p": 0.518,
-       "mu": 10.0,
+       "p": 0.653,
+       "mu": 11.3,
        "h": 6,
        "of": 10
       },
@@ -2233,7 +2224,7 @@
        "t": "DEN",
        "s": "pts",
        "line": 25,
-       "p": 0.586,
+       "p": 0.587,
        "mu": 27.3,
        "h": 6,
        "of": 10
@@ -2244,25 +2235,36 @@
        "t": "IND",
        "s": "ast",
        "line": 8,
-       "p": 0.485,
-       "mu": 7.6,
+       "p": 0.609,
+       "mu": 8.6,
        "h": 6,
        "of": 10
       },
       {
-       "pid": "ESPN3149673",
-       "n": "Pascal Siakam",
+       "pid": "ESPN4278355",
+       "n": "Obi Toppin",
        "t": "IND",
+       "s": "fg3",
+       "line": 2,
+       "p": 0.667,
+       "mu": 2.4,
+       "h": 7,
+       "of": 10
+      },
+      {
+       "pid": "ESPN3112335",
+       "n": "Nikola Jokic",
+       "t": "DEN",
        "s": "pts",
        "line": 20,
-       "p": 0.491,
-       "mu": 20.2,
-       "h": 7,
+       "p": 0.579,
+       "mu": 21.9,
+       "h": 4,
        "of": 10
       }
      ],
-     "p": 0.0367,
-     "fair": 27.3,
+     "p": 0.0486,
+     "fair": 20.6,
      "t": "Ανοιχτό ματς, οι σταρ και των δύο ομάδων πιάνουν τα νούμερά τους (Nikola Jokic και Jamal Murray)."
     },
     {
@@ -2278,8 +2280,8 @@
        "t": "IND",
        "s": "reb",
        "line": 10,
-       "p": 0.518,
-       "mu": 10.0,
+       "p": 0.653,
+       "mu": 11.3,
        "h": 6,
        "of": 10
       },
@@ -2289,25 +2291,36 @@
        "t": "IND",
        "s": "ast",
        "line": 8,
-       "p": 0.485,
-       "mu": 7.6,
+       "p": 0.609,
+       "mu": 8.6,
        "h": 6,
        "of": 10
       },
       {
-       "pid": "ESPN3149673",
-       "n": "Pascal Siakam",
+       "pid": "ESPN4278355",
+       "n": "Obi Toppin",
+       "t": "IND",
+       "s": "fg3",
+       "line": 2,
+       "p": 0.667,
+       "mu": 2.4,
+       "h": 7,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4017837",
+       "n": "Ivica Zubac",
        "t": "IND",
        "s": "pts",
-       "line": 20,
-       "p": 0.491,
-       "mu": 20.2,
-       "h": 7,
+       "line": 15,
+       "p": 0.425,
+       "mu": 14.1,
+       "h": 4,
        "of": 10
       }
      ],
-     "p": 0.0378,
-     "fair": 26.4,
+     "p": 0.0412,
+     "fair": 24.3,
      "t": "Έκπληξη από τους Indiana Pacers, με μεγάλη βραδιά από Ivica Zubac και Andrew Nembhard."
     }
    ]
@@ -2325,180 +2338,160 @@
     "Jaylen Clark"
    ],
    "p2k": {
-    "p": 0.469,
-    "h": 110.3,
-    "a": 111.4,
-    "n": 6000,
+    "id": "NBA_401910204",
+    "p": 0.4857,
+    "p0": 0.4688,
+    "h": 110.7,
+    "a": 111.3,
+    "n": 1000000,
     "tot": [
      197,
      247
     ],
-    "margin": [
-     -23,
-     20
-    ],
     "pl": [
      {
-      "pid": "ESPN4432816",
       "n": "LaMelo Ball",
       "t": "MIN",
-      "pts": 24.2,
-      "reb": 5.6,
-      "ast": 7.2,
-      "fg3": 4.2
+      "pts": 25.93,
+      "reb": 5.65,
+      "ast": 7.37,
+      "fg3": 4.39
      },
      {
-      "pid": "ESPN3975",
       "n": "Stephen Curry",
       "t": "GS",
-      "pts": 21.3,
-      "reb": 4.1,
-      "ast": 3.3,
-      "fg3": 3.4
+      "pts": 21.97,
+      "reb": 4.07,
+      "ast": 3.39,
+      "fg3": 3.62
      },
      {
-      "pid": "ESPN4397002",
       "n": "Ayo Dosunmu",
       "t": "MIN",
-      "pts": 20.3,
-      "reb": 4.9,
-      "ast": 4.3,
-      "fg3": 2.3
+      "pts": 20.0,
+      "reb": 4.67,
+      "ast": 4.27,
+      "fg3": 2.17
      },
      {
-      "pid": "ESPN4431671",
       "n": "Jaden McDaniels",
       "t": "MIN",
-      "pts": 19.1,
-      "reb": 6.7,
-      "ast": 4.3,
-      "fg3": 1.8
+      "pts": 19.08,
+      "reb": 6.89,
+      "ast": 4.32,
+      "fg3": 1.69
      },
      {
-      "pid": "ESPN4433247",
       "n": "Jonathan Kuminga",
       "t": "MIN",
-      "pts": 16.9,
-      "reb": 6.3,
-      "ast": 3.5,
-      "fg3": 1.9
+      "pts": 16.94,
+      "reb": 6.41,
+      "ast": 3.29,
+      "fg3": 1.79
      },
      {
-      "pid": "ESPN5175737",
       "n": "Yaxel Lendeborg",
       "t": "GS",
-      "pts": 16.5,
-      "reb": 6.6,
-      "ast": 3.8,
-      "fg3": 1.7
+      "pts": 16.36,
+      "reb": 6.61,
+      "ast": 4.14,
+      "fg3": 1.61
      },
      {
-      "pid": "ESPN4709138",
       "n": "Brandin Podziemski",
       "t": "GS",
-      "pts": 15.5,
+      "pts": 15.28,
       "reb": 4.9,
-      "ast": 3.7,
-      "fg3": 2.5
+      "ast": 3.72,
+      "fg3": 2.55
      },
      {
-      "pid": "ESPN3032976",
-      "n": "Rudy Gobert",
-      "t": "MIN",
-      "pts": 11.7,
-      "reb": 11.6,
-      "ast": 3.5,
-      "fg3": 0.3
-     },
-     {
-      "pid": "ESPN3136196",
       "n": "Trey Lyles",
       "t": "MIN",
-      "pts": 11.3,
-      "reb": 6.4,
-      "ast": 2.5,
-      "fg3": 1.9
+      "pts": 11.22,
+      "reb": 6.73,
+      "ast": 2.43,
+      "fg3": 1.94
      },
      {
-      "pid": "ESPN4397040",
+      "n": "Rudy Gobert",
+      "t": "MIN",
+      "pts": 11.19,
+      "reb": 11.8,
+      "ast": 3.87,
+      "fg3": 0.07
+     },
+     {
       "n": "Brandon Williams",
       "t": "GS",
-      "pts": 9.7,
-      "reb": 2.2,
-      "ast": 2.1,
-      "fg3": 0.9
+      "pts": 10.17,
+      "reb": 2.16,
+      "ast": 2.06,
+      "fg3": 0.89
      },
      {
-      "pid": "ESPN4997536",
       "n": "Gui Santos",
       "t": "GS",
-      "pts": 9.5,
-      "reb": 4.1,
-      "ast": 2.5,
-      "fg3": 1.1
+      "pts": 9.38,
+      "reb": 3.92,
+      "ast": 2.62,
+      "fg3": 1.12
      },
      {
-      "pid": "ESPN4397886",
       "n": "Charles Bassey",
       "t": "GS",
-      "pts": 9.0,
-      "reb": 6.2,
-      "ast": 1.4,
-      "fg3": 0.3
+      "pts": 8.66,
+      "reb": 6.42,
+      "ast": 1.42,
+      "fg3": 0.06
      },
      {
-      "pid": "ESPN4592979",
       "n": "Zyon Pullin",
       "t": "MIN",
-      "pts": 7.9,
-      "reb": 2.6,
-      "ast": 3.0,
-      "fg3": 0.6
+      "pts": 6.93,
+      "reb": 2.34,
+      "ast": 3.28,
+      "fg3": 0.26
      },
      {
-      "pid": "ESPN2990969",
       "n": "Georges Niang",
       "t": "GS",
-      "pts": 6.2,
-      "reb": 2.2,
-      "ast": 1.4,
-      "fg3": 1.1
+      "pts": 6.66,
+      "reb": 2.11,
+      "ast": 1.5,
+      "fg3": 1.28
      },
      {
-      "pid": "ESPN3134903",
       "n": "Gary Payton II",
       "t": "GS",
-      "pts": 6.1,
-      "reb": 2.6,
-      "ast": 1.3,
-      "fg3": 0.7
+      "pts": 6.3,
+      "reb": 2.94,
+      "ast": 1.41,
+      "fg3": 0.72
      },
      {
-      "pid": "ESPN6589",
-      "n": "Draymond Green",
-      "t": "GS",
-      "pts": 6.0,
-      "reb": 4.3,
-      "ast": 5.3,
-      "fg3": 0.8
-     },
-     {
-      "pid": "ESPN3213",
       "n": "Al Horford",
       "t": "GS",
-      "pts": 5.7,
-      "reb": 3.5,
-      "ast": 1.9,
-      "fg3": 1.1
+      "pts": 5.86,
+      "reb": 3.51,
+      "ast": 1.91,
+      "fg3": 1.29
      },
      {
-      "pid": "ESPN4897262",
+      "n": "Draymond Green",
+      "t": "GS",
+      "pts": 5.46,
+      "reb": 4.28,
+      "ast": 5.45,
+      "fg3": 0.84
+     },
+     {
       "n": "Will Richard",
       "t": "GS",
-      "pts": 4.9,
-      "reb": 2.0,
-      "ast": 1.1,
-      "fg3": 0.7
+      "pts": 4.58,
+      "reb": 2.04,
+      "ast": 1.04,
+      "fg3": 0.72
      }
     ]
    },
@@ -2519,7 +2512,7 @@
        "t": "MIN",
        "s": "reb",
        "line": 10,
-       "p": 0.637,
+       "p": 0.638,
        "mu": 11.1,
        "h": 7,
        "of": 10
@@ -2569,8 +2562,8 @@
        "of": 10
       }
      ],
-     "p": 0.0462,
-     "fair": 21.6,
+     "p": 0.0464,
+     "fair": 21.5,
      "t": "Κερδίζουν οι Minnesota Timberwolves με οδηγό Rudy Gobert και LaMelo Ball."
     },
     {
@@ -2586,7 +2579,7 @@
        "t": "MIN",
        "s": "reb",
        "line": 10,
-       "p": 0.637,
+       "p": 0.638,
        "mu": 11.1,
        "h": 7,
        "of": 10
@@ -2597,7 +2590,7 @@
        "t": "GS",
        "s": "fg3",
        "line": 4,
-       "p": 0.648,
+       "p": 0.647,
        "mu": 4.6,
        "h": 7,
        "of": 10
@@ -2647,8 +2640,8 @@
        "of": 10
       }
      ],
-     "p": 0.0463,
-     "fair": 21.6,
+     "p": 0.046,
+     "fair": 21.7,
      "t": "Ανοιχτό ματς, οι σταρ και των δύο ομάδων πιάνουν τα νούμερά τους (Stephen Curry και Rudy Gobert)."
     },
     {
@@ -2664,7 +2657,7 @@
        "t": "GS",
        "s": "fg3",
        "line": 4,
-       "p": 0.648,
+       "p": 0.647,
        "mu": 4.6,
        "h": 7,
        "of": 10
@@ -2697,7 +2690,7 @@
        "t": "MIN",
        "s": "reb",
        "line": 10,
-       "p": 0.637,
+       "p": 0.638,
        "mu": 11.1,
        "h": 7,
        "of": 10
@@ -2714,8 +2707,8 @@
        "of": 10
       }
      ],
-     "p": 0.0412,
-     "fair": 24.3,
+     "p": 0.041,
+     "fair": 24.4,
      "t": "Έκπληξη από τους Golden State Warriors, με μεγάλη βραδιά από Stephen Curry και Brandin Podziemski."
     }
    ]
@@ -2726,224 +2719,203 @@
    "hn": "LA Clippers",
    "an": "Philadelphia 76ers",
    "out": [
-    "Joel Embiid"
+    "Darius Garland",
+    "Brandon Ingram",
+    "Joel Embiid",
+    "LeBron James"
    ],
    "p2k": {
-    "p": 0.368,
-    "h": 107.3,
-    "a": 113.3,
-    "n": 6000,
+    "id": "NBA_401910205",
+    "p": 0.4537,
+    "p0": 0.4198,
+    "h": 111.2,
+    "a": 113.1,
+    "n": 1000000,
     "tot": [
-     196,
-     246
-    ],
-    "margin": [
-     -27,
-     15
+     199,
+     250
     ],
     "pl": [
      {
-      "pid": "ESPN4431678",
       "n": "Tyrese Maxey",
       "t": "PHI",
-      "pts": 21.9,
-      "reb": 3.7,
-      "ast": 4.5,
-      "fg3": 2.0
+      "pts": 25.79,
+      "reb": 4.22,
+      "ast": 4.51,
+      "fg3": 2.27
      },
      {
-      "pid": "ESPN1966",
-      "n": "LeBron James",
-      "t": "PHI",
-      "pts": 17.7,
-      "reb": 6.8,
-      "ast": 5.8,
-      "fg3": 1.8
-     },
-     {
-      "pid": "ESPN3917376",
       "n": "Jaylen Brown",
       "t": "PHI",
-      "pts": 16.5,
-      "reb": 4.9,
-      "ast": 2.9,
-      "fg3": 1.4
+      "pts": 19.82,
+      "reb": 5.36,
+      "ast": 3.07,
+      "fg3": 1.52
      },
      {
-      "pid": "ESPN4396907",
-      "n": "Darius Garland",
-      "t": "LAC",
-      "pts": 15.6,
-      "reb": 2.4,
+      "n": "VJ Edgecombe",
+      "t": "PHI",
+      "pts": 16.92,
+      "reb": 6.22,
       "ast": 4.9,
       "fg3": 1.9
      },
      {
-      "pid": "ESPN5124612",
-      "n": "VJ Edgecombe",
-      "t": "PHI",
-      "pts": 14.5,
-      "reb": 5.8,
-      "ast": 4.5,
-      "fg3": 1.7
-     },
-     {
-      "pid": "ESPN3913176",
-      "n": "Brandon Ingram",
-      "t": "LAC",
-      "pts": 14.1,
-      "reb": 4.5,
-      "ast": 3.2,
-      "fg3": 1.3
-     },
-     {
-      "pid": "ESPN3448",
-      "n": "Brook Lopez",
-      "t": "LAC",
-      "pts": 11.3,
-      "reb": 4.7,
-      "ast": 1.7,
-      "fg3": 1.5
-     },
-     {
-      "pid": "ESPN5254165",
       "n": "Keaton Wagler",
       "t": "LAC",
-      "pts": 11.2,
-      "reb": 4.0,
-      "ast": 2.5,
-      "fg3": 1.4
+      "pts": 15.76,
+      "reb": 4.66,
+      "ast": 2.72,
+      "fg3": 1.92
      },
      {
-      "pid": "ESPN3064290",
+      "n": "Brook Lopez",
+      "t": "LAC",
+      "pts": 14.63,
+      "reb": 5.32,
+      "ast": 1.86,
+      "fg3": 2.11
+     },
+     {
       "n": "Aaron Gordon",
       "t": "LAC",
-      "pts": 9.9,
-      "reb": 4.9,
-      "ast": 2.3,
-      "fg3": 1.0
+      "pts": 13.26,
+      "reb": 5.86,
+      "ast": 2.89,
+      "fg3": 1.28
      },
      {
-      "pid": "ESPN4065778",
       "n": "Max Strus",
       "t": "LAC",
-      "pts": 9.8,
-      "reb": 4.9,
-      "ast": 2.8,
-      "fg3": 2.0
+      "pts": 13.0,
+      "reb": 5.89,
+      "ast": 3.1,
+      "fg3": 2.91
      },
      {
-      "pid": "ESPN5075626",
       "n": "Baba Miller",
       "t": "LAC",
-      "pts": 9.3,
-      "reb": 5.3,
-      "ast": 2.2,
+      "pts": 11.97,
+      "reb": 6.4,
+      "ast": 2.58,
+      "fg3": 0.92
+     },
+     {
+      "n": "Kobe Sanders",
+      "t": "LAC",
+      "pts": 10.42,
+      "reb": 3.25,
+      "ast": 2.08,
+      "fg3": 1.78
+     },
+     {
+      "n": "Anfernee Simons",
+      "t": "PHI",
+      "pts": 10.24,
+      "reb": 1.83,
+      "ast": 1.46,
+      "fg3": 2.15
+     },
+     {
+      "n": "Dominick Barlow",
+      "t": "PHI",
+      "pts": 9.03,
+      "reb": 4.39,
+      "ast": 0.81,
+      "fg3": 0.29
+     },
+     {
+      "n": "Gradey Dick",
+      "t": "LAC",
+      "pts": 8.29,
+      "reb": 4.26,
+      "ast": 1.54,
       "fg3": 0.8
      },
      {
-      "pid": "ESPN4351851",
-      "n": "Anfernee Simons",
-      "t": "PHI",
-      "pts": 8.9,
-      "reb": 1.8,
-      "ast": 1.4,
-      "fg3": 1.8
-     },
-     {
-      "pid": "ESPN4870562",
-      "n": "Dominick Barlow",
-      "t": "PHI",
-      "pts": 8.2,
-      "reb": 4.0,
-      "ast": 1.1,
-      "fg3": 0.5
-     },
-     {
-      "pid": "ESPN4702352",
-      "n": "Kobe Sanders",
-      "t": "LAC",
-      "pts": 8.1,
-      "reb": 3.0,
-      "ast": 2.0,
-      "fg3": 1.4
-     },
-     {
-      "pid": "ESPN5106258",
-      "n": "Gradey Dick",
-      "t": "LAC",
-      "pts": 6.4,
-      "reb": 3.3,
-      "ast": 1.2,
-      "fg3": 0.7
-     },
-     {
-      "pid": "ESPN5108024",
       "n": "Yanic Konan Niederhauser",
       "t": "LAC",
-      "pts": 6.3,
-      "reb": 3.6,
-      "ast": 1.1,
-      "fg3": 0.5
+      "pts": 7.62,
+      "reb": 4.59,
+      "ast": 0.96,
+      "fg3": 0.32
      },
      {
-      "pid": "ESPN2581018",
-      "n": "Kentavious Caldwell-Pope",
-      "t": "PHI",
-      "pts": 6.3,
-      "reb": 2.7,
-      "ast": 1.7,
-      "fg3": 1.2
-     },
-     {
-      "pid": "ESPN3912848",
-      "n": "Dean Wade",
-      "t": "PHI",
-      "pts": 6.2,
-      "reb": 4.3,
-      "ast": 2.3,
-      "fg3": 1.1
-     },
-     {
-      "pid": "ESPN4398390",
       "n": "Jalen Pickett",
       "t": "LAC",
-      "pts": 5.4,
-      "reb": 1.9,
-      "ast": 2.2,
-      "fg3": 0.7
+      "pts": 7.06,
+      "reb": 1.77,
+      "ast": 3.3,
+      "fg3": 1.02
      },
      {
-      "pid": "ESPN5105637",
-      "n": "Adem Bona",
+      "n": "Kentavious Caldwell-Pope",
       "t": "PHI",
-      "pts": 4.7,
-      "reb": 4.0,
-      "ast": 1.2,
-      "fg3": 0.3
+      "pts": 6.95,
+      "reb": 2.98,
+      "ast": 1.67,
+      "fg3": 1.36
      },
      {
-      "pid": "ESPN4432446",
+      "n": "Dean Wade",
+      "t": "PHI",
+      "pts": 6.0,
+      "reb": 5.05,
+      "ast": 2.4,
+      "fg3": 1.21
+     },
+     {
       "n": "Jabari Walker",
       "t": "PHI",
-      "pts": 4.6,
-      "reb": 2.9,
-      "ast": 0.9,
-      "fg3": 0.5
+      "pts": 4.8,
+      "reb": 3.19,
+      "ast": 0.83,
+      "fg3": 0.54
      },
      {
-      "pid": "ESPN4711297",
+      "n": "Adem Bona",
+      "t": "PHI",
+      "pts": 4.75,
+      "reb": 4.56,
+      "ast": 1.0,
+      "fg3": 0.1
+     },
+     {
+      "n": "Cam Christie",
+      "t": "LAC",
+      "pts": 4.72,
+      "reb": 1.27,
+      "ast": 0.94,
+      "fg3": 0.79
+     },
+     {
+      "n": "Nick Martinelli",
+      "t": "LAC",
+      "pts": 4.43,
+      "reb": 1.79,
+      "ast": 0.76,
+      "fg3": 0.35
+     },
+     {
+      "n": "Rayan Rupert",
+      "t": "PHI",
+      "pts": 4.43,
+      "reb": 2.46,
+      "ast": 1.13,
+      "fg3": 0.65
+     },
+     {
       "n": "Justin Edwards",
       "t": "PHI",
-      "pts": 3.9,
-      "reb": 1.5,
-      "ast": 0.7,
-      "fg3": 0.6
+      "pts": 4.36,
+      "reb": 1.61,
+      "ast": 0.6,
+      "fg3": 0.8
      }
     ]
    },
    "doubt": [
-    "Darius Garland"
+    "Baba Miller"
    ],
    "sc": [
     {
@@ -2959,31 +2931,9 @@
        "t": "PHI",
        "s": "pts",
        "line": 20,
-       "p": 0.609,
-       "mu": 22.6,
+       "p": 0.658,
+       "mu": 23.6,
        "h": 5,
-       "of": 10
-      },
-      {
-       "pid": "ESPN1966",
-       "n": "LeBron James",
-       "t": "PHI",
-       "s": "pts",
-       "line": 15,
-       "p": 0.67,
-       "mu": 18.5,
-       "h": 8,
-       "of": 10
-      },
-      {
-       "pid": "ESPN1966",
-       "n": "LeBron James",
-       "t": "PHI",
-       "s": "ast",
-       "line": 6,
-       "p": 0.579,
-       "mu": 6.3,
-       "h": 7,
        "of": 10
       },
       {
@@ -2992,37 +2942,59 @@
        "t": "PHI",
        "s": "pts",
        "line": 15,
-       "p": 0.621,
-       "mu": 17.5,
+       "p": 0.664,
+       "mu": 18.3,
        "h": 6,
        "of": 10
       },
       {
-       "pid": "ESPN3913176",
-       "n": "Brandon Ingram",
-       "t": "LAC",
+       "pid": "ESPN5124612",
+       "n": "VJ Edgecombe",
+       "t": "PHI",
        "s": "pts",
-       "line": 15,
-       "p": 0.449,
-       "mu": 14.5,
+       "line": 10,
+       "p": 0.67,
+       "mu": 12.9,
+       "h": 5,
+       "of": 10
+      },
+      {
+       "pid": "ESPN5124612",
+       "n": "VJ Edgecombe",
+       "t": "PHI",
+       "s": "ast",
+       "line": 4,
+       "p": 0.623,
+       "mu": 4.5,
+       "h": 8,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4431678",
+       "n": "Tyrese Maxey",
+       "t": "PHI",
+       "s": "ast",
+       "line": 4,
+       "p": 0.575,
+       "mu": 4.2,
        "h": 6,
        "of": 10
       },
       {
-       "pid": "ESPN3448",
-       "n": "Brook Lopez",
-       "t": "LAC",
+       "pid": "ESPN4351851",
+       "n": "Anfernee Simons",
+       "t": "PHI",
        "s": "fg3",
        "line": 2,
-       "p": 0.599,
-       "mu": 2.1,
+       "p": 0.512,
+       "mu": 1.8,
        "h": 5,
        "of": 10
       }
      ],
-     "p": 0.0341,
-     "fair": 29.3,
-     "t": "Κερδίζουν οι Philadelphia 76ers με οδηγό Tyrese Maxey και LeBron James."
+     "p": 0.0554,
+     "fair": 18.1,
+     "t": "Κερδίζουν οι Philadelphia 76ers με οδηγό Tyrese Maxey και Jaylen Brown."
     },
     {
      "k": "duel",
@@ -3037,31 +3009,9 @@
        "t": "PHI",
        "s": "pts",
        "line": 20,
-       "p": 0.609,
-       "mu": 22.6,
+       "p": 0.658,
+       "mu": 23.6,
        "h": 5,
-       "of": 10
-      },
-      {
-       "pid": "ESPN3913176",
-       "n": "Brandon Ingram",
-       "t": "LAC",
-       "s": "pts",
-       "line": 15,
-       "p": 0.449,
-       "mu": 14.5,
-       "h": 6,
-       "of": 10
-      },
-      {
-       "pid": "ESPN1966",
-       "n": "LeBron James",
-       "t": "PHI",
-       "s": "pts",
-       "line": 15,
-       "p": 0.67,
-       "mu": 18.5,
-       "h": 8,
        "of": 10
       },
       {
@@ -3070,20 +3020,20 @@
        "t": "LAC",
        "s": "fg3",
        "line": 2,
-       "p": 0.599,
-       "mu": 2.1,
+       "p": 0.646,
+       "mu": 2.3,
        "h": 5,
        "of": 10
       },
       {
-       "pid": "ESPN1966",
-       "n": "LeBron James",
+       "pid": "ESPN3917376",
+       "n": "Jaylen Brown",
        "t": "PHI",
-       "s": "ast",
-       "line": 6,
-       "p": 0.579,
-       "mu": 6.3,
-       "h": 7,
+       "s": "pts",
+       "line": 15,
+       "p": 0.664,
+       "mu": 18.3,
+       "h": 6,
        "of": 10
       },
       {
@@ -3092,15 +3042,48 @@
        "t": "LAC",
        "s": "fg3",
        "line": 2,
-       "p": 0.579,
-       "mu": 2.0,
+       "p": 0.626,
+       "mu": 2.2,
        "h": 3,
+       "of": 10
+      },
+      {
+       "pid": "ESPN5124612",
+       "n": "VJ Edgecombe",
+       "t": "PHI",
+       "s": "pts",
+       "line": 10,
+       "p": 0.67,
+       "mu": 12.9,
+       "h": 5,
+       "of": 10
+      },
+      {
+       "pid": "ESPN5124612",
+       "n": "VJ Edgecombe",
+       "t": "PHI",
+       "s": "ast",
+       "line": 4,
+       "p": 0.623,
+       "mu": 4.5,
+       "h": 8,
+       "of": 10
+      },
+      {
+       "pid": "ESPN3064290",
+       "n": "Aaron Gordon",
+       "t": "LAC",
+       "s": "reb",
+       "line": 6,
+       "p": 0.437,
+       "mu": 5.4,
+       "h": 5,
        "of": 10
       }
      ],
-     "p": 0.0373,
-     "fair": 26.8,
-     "t": "Ανοιχτό ματς, οι σταρ και των δύο ομάδων πιάνουν τα νούμερά τους (Tyrese Maxey και LeBron James)."
+     "p": 0.0323,
+     "fair": 30.9,
+     "t": "Ανοιχτό ματς, οι σταρ και των δύο ομάδων πιάνουν τα νούμερά τους (Tyrese Maxey και Jaylen Brown)."
     },
     {
      "k": "dog",
@@ -3110,24 +3093,13 @@
      "pw": 0.234,
      "legs": [
       {
-       "pid": "ESPN3913176",
-       "n": "Brandon Ingram",
-       "t": "LAC",
-       "s": "pts",
-       "line": 15,
-       "p": 0.449,
-       "mu": 14.5,
-       "h": 6,
-       "of": 10
-      },
-      {
        "pid": "ESPN3448",
        "n": "Brook Lopez",
        "t": "LAC",
        "s": "fg3",
        "line": 2,
-       "p": 0.599,
-       "mu": 2.1,
+       "p": 0.646,
+       "mu": 2.3,
        "h": 5,
        "of": 10
       },
@@ -3137,15 +3109,26 @@
        "t": "LAC",
        "s": "fg3",
        "line": 2,
-       "p": 0.579,
-       "mu": 2.0,
+       "p": 0.626,
+       "mu": 2.2,
        "h": 3,
+       "of": 10
+      },
+      {
+       "pid": "ESPN3064290",
+       "n": "Aaron Gordon",
+       "t": "LAC",
+       "s": "reb",
+       "line": 6,
+       "p": 0.437,
+       "mu": 5.4,
+       "h": 5,
        "of": 10
       }
      ],
-     "p": 0.0474,
-     "fair": 21.1,
-     "t": "Έκπληξη από τους LA Clippers, με μεγάλη βραδιά από Brandon Ingram και Brook Lopez."
+     "p": 0.0515,
+     "fair": 19.4,
+     "t": "Έκπληξη από τους LA Clippers, με μεγάλη βραδιά από Brook Lopez και Max Strus."
     }
    ]
   },
@@ -3159,220 +3142,199 @@
     "Ty Jerome"
    ],
    "p2k": {
-    "p": 0.473,
-    "h": 110.8,
-    "a": 112.1,
-    "n": 6000,
+    "id": "NBA_401910206",
+    "p": 0.4634,
+    "p0": 0.4742,
+    "h": 109.8,
+    "a": 111.3,
+    "n": 1000000,
     "tot": [
-     199,
-     248
-    ],
-    "margin": [
-     -23,
-     20
+     197,
+     246
     ],
     "pl": [
      {
-      "pid": "ESPN4066457",
       "n": "Austin Reaves",
       "t": "LAL",
-      "pts": 26.0,
-      "reb": 4.6,
-      "ast": 4.3,
-      "fg3": 2.6
+      "pts": 28.29,
+      "reb": 4.74,
+      "ast": 4.38,
+      "fg3": 2.78
      },
      {
-      "pid": "ESPN4903027",
       "n": "Cedric Coward",
       "t": "MEM",
-      "pts": 16.9,
-      "reb": 6.8,
-      "ast": 3.3,
-      "fg3": 2.4
+      "pts": 18.15,
+      "reb": 6.49,
+      "ast": 3.38,
+      "fg3": 2.66
      },
      {
-      "pid": "ESPN4433083",
       "n": "Cam Spencer",
       "t": "MEM",
-      "pts": 15.9,
-      "reb": 4.0,
-      "ast": 6.5,
-      "fg3": 2.3
+      "pts": 15.87,
+      "reb": 3.73,
+      "ast": 6.86,
+      "fg3": 2.28
      },
      {
-      "pid": "ESPN4397014",
       "n": "Quentin Grimes",
       "t": "LAL",
-      "pts": 14.0,
-      "reb": 3.6,
-      "ast": 3.3,
-      "fg3": 2.0
+      "pts": 14.26,
+      "reb": 3.39,
+      "ast": 3.31,
+      "fg3": 2.08
      },
      {
-      "pid": "ESPN4433136",
-      "n": "Walker Kessler",
-      "t": "LAL",
-      "pts": 13.4,
-      "reb": 10.7,
-      "ast": 2.2,
-      "fg3": 0.3
-     },
-     {
-      "pid": "ESPN5041935",
       "n": "Cameron Boozer",
       "t": "MEM",
-      "pts": 12.7,
-      "reb": 6.1,
-      "ast": 3.8,
+      "pts": 13.06,
+      "reb": 6.19,
+      "ast": 4.04,
+      "fg3": 1.42
+     },
+     {
+      "n": "Walker Kessler",
+      "t": "LAL",
+      "pts": 12.22,
+      "reb": 11.1,
+      "ast": 2.19,
+      "fg3": 0.07
+     },
+     {
+      "n": "Collin Sexton",
+      "t": "LAL",
+      "pts": 12.03,
+      "reb": 2.07,
+      "ast": 2.28,
       "fg3": 1.4
      },
      {
-      "pid": "ESPN4277811",
-      "n": "Collin Sexton",
-      "t": "LAL",
-      "pts": 10.9,
-      "reb": 2.1,
-      "ast": 2.3,
-      "fg3": 1.2
-     },
-     {
-      "pid": "ESPN4592691",
       "n": "Jake LaRavia",
       "t": "LAL",
-      "pts": 9.8,
-      "reb": 4.9,
-      "ast": 2.4,
-      "fg3": 1.3
+      "pts": 9.76,
+      "reb": 4.79,
+      "ast": 2.23,
+      "fg3": 1.33
      },
      {
-      "pid": "ESPN4433137",
       "n": "Ziaire Williams",
       "t": "LAL",
-      "pts": 9.8,
-      "reb": 3.1,
-      "ast": 1.7,
-      "fg3": 1.7
+      "pts": 9.66,
+      "reb": 3.04,
+      "ast": 1.45,
+      "fg3": 1.74
      },
      {
-      "pid": "ESPN4432810",
       "n": "Isaiah Stewart",
       "t": "MEM",
-      "pts": 9.5,
-      "reb": 3.7,
-      "ast": 0.9,
-      "fg3": 0.8
+      "pts": 9.26,
+      "reb": 3.88,
+      "ast": 0.64,
+      "fg3": 0.74
      },
      {
-      "pid": "ESPN2991070",
       "n": "Jerami Grant",
       "t": "MEM",
-      "pts": 9.3,
-      "reb": 2.1,
-      "ast": 1.9,
-      "fg3": 1.3
+      "pts": 8.87,
+      "reb": 1.99,
+      "ast": 1.77,
+      "fg3": 1.29
      },
      {
-      "pid": "ESPN5112087",
-      "n": "Jaylen Wells",
-      "t": "MEM",
-      "pts": 9.0,
-      "reb": 2.9,
-      "ast": 1.4,
-      "fg3": 1.5
-     },
-     {
-      "pid": "ESPN4431785",
       "n": "Scotty Pippen Jr.",
       "t": "MEM",
-      "pts": 8.5,
-      "reb": 2.5,
-      "ast": 2.1,
-      "fg3": 1.0
+      "pts": 8.81,
+      "reb": 2.34,
+      "ast": 2.04,
+      "fg3": 1.09
      },
      {
-      "pid": "ESPN4600663",
-      "n": "Zach Edey",
+      "n": "Jaylen Wells",
       "t": "MEM",
-      "pts": 8.2,
-      "reb": 5.7,
-      "ast": 1.3,
-      "fg3": 0.3
+      "pts": 8.41,
+      "reb": 3.01,
+      "ast": 1.31,
+      "fg3": 1.43
      },
      {
-      "pid": "ESPN4684806",
       "n": "Taylor Hendricks",
       "t": "MEM",
-      "pts": 7.6,
-      "reb": 2.9,
-      "ast": 1.0,
-      "fg3": 0.9
+      "pts": 7.69,
+      "reb": 2.82,
+      "ast": 0.82,
+      "fg3": 0.87
      },
      {
-      "pid": "ESPN3907498",
+      "n": "Zach Edey",
+      "t": "MEM",
+      "pts": 7.67,
+      "reb": 5.77,
+      "ast": 1.19,
+      "fg3": 0.06
+     },
+     {
+      "n": "Sandro Mamukelashvili",
+      "t": "LAL",
+      "pts": 7.48,
+      "reb": 2.94,
+      "ast": 1.14,
+      "fg3": 1.08
+     },
+     {
+      "n": "Javon Small",
+      "t": "MEM",
+      "pts": 7.18,
+      "reb": 2.32,
+      "ast": 3.61,
+      "fg3": 1.03
+     },
+     {
       "n": "Matisse Thybulle",
       "t": "LAL",
-      "pts": 7.5,
-      "reb": 2.5,
-      "ast": 1.2,
+      "pts": 7.08,
+      "reb": 2.53,
+      "ast": 1.12,
       "fg3": 1.5
      },
      {
-      "pid": "ESPN4278580",
-      "n": "Sandro Mamukelashvili",
-      "t": "LAL",
-      "pts": 7.3,
-      "reb": 2.9,
-      "ast": 1.2,
-      "fg3": 1.0
-     },
-     {
-      "pid": "ESPN4594326",
       "n": "Kris Murray",
       "t": "MEM",
-      "pts": 7.3,
-      "reb": 3.9,
-      "ast": 2.3,
-      "fg3": 1.1
-     },
-     {
-      "pid": "ESPN4781746",
-      "n": "Javon Small",
-      "t": "MEM",
-      "pts": 7.3,
-      "reb": 2.3,
-      "ast": 3.4,
+      "pts": 6.39,
+      "reb": 3.94,
+      "ast": 2.4,
       "fg3": 1.0
      },
      {
-      "pid": "ESPN5060631",
       "n": "Adou Thiero",
       "t": "LAL",
-      "pts": 4.9,
-      "reb": 2.0,
-      "ast": 1.1,
-      "fg3": 0.4
+      "pts": 4.1,
+      "reb": 2.03,
+      "ast": 0.96,
+      "fg3": 0.22
      },
      {
-      "pid": "ESPN5105817",
       "n": "Carson Cooper",
       "t": "LAL",
-      "pts": 4.3,
-      "reb": 1.9,
-      "ast": 1.3,
-      "fg3": 0.4
+      "pts": 3.02,
+      "reb": 2.12,
+      "ast": 1.61,
+      "fg3": 0.12
      },
      {
-      "pid": "ESPN4278077",
       "n": "Jarred Vanderbilt",
       "t": "LAL",
-      "pts": 2.9,
-      "reb": 2.8,
-      "ast": 1.0,
-      "fg3": 0.2
+      "pts": 1.92,
+      "reb": 3.06,
+      "ast": 0.95,
+      "fg3": 0.04
      }
     ]
    },
-   "doubt": [],
+   "doubt": [
+    "Kris Murray",
+    "Scotty Pippen Jr."
+   ],
    "sc": [
     {
      "k": "fav",
@@ -3420,7 +3382,7 @@
        "t": "LAL",
        "s": "pts",
        "line": 10,
-       "p": 0.652,
+       "p": 0.653,
        "mu": 12.6,
        "h": 7,
        "of": 10
@@ -3431,14 +3393,14 @@
        "t": "MEM",
        "s": "fg3",
        "line": 3,
-       "p": 0.559,
+       "p": 0.558,
        "mu": 3.0,
        "h": 6,
        "of": 10
       }
      ],
-     "p": 0.038,
-     "fair": 26.3,
+     "p": 0.0386,
+     "fair": 25.9,
      "t": "Κερδίζουν οι Los Angeles Lakers με οδηγό Austin Reaves και Walker Kessler."
     },
     {
@@ -3465,7 +3427,7 @@
        "t": "MEM",
        "s": "fg3",
        "line": 3,
-       "p": 0.559,
+       "p": 0.558,
        "mu": 3.0,
        "h": 6,
        "of": 10
@@ -3515,8 +3477,8 @@
        "of": 10
       }
      ],
-     "p": 0.0379,
-     "fair": 26.4,
+     "p": 0.0382,
+     "fair": 26.2,
      "t": "Ανοιχτό ματς, οι σταρ και των δύο ομάδων πιάνουν τα νούμερά τους (Austin Reaves και Walker Kessler)."
     },
     {
@@ -3532,7 +3494,7 @@
        "t": "MEM",
        "s": "fg3",
        "line": 3,
-       "p": 0.559,
+       "p": 0.558,
        "mu": 3.0,
        "h": 6,
        "of": 10

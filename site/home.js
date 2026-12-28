@@ -153,6 +153,7 @@ function renderNight(el) {
     <div class="go">
       <a class="card cta" href="#analysis"><div><h2>Όλες οι λίγκες μαζί</h2><p>Οι αγώνες όλων των πρωταθλημάτων ανά μέρα, και το ρεκόρ των προγνωστικών.</p></div><span class="btn">Πλήρης ανάλυση →</span></a>
       <a class="card cta alt" href="dashboard.html"><div><h2>Dashboard</h2><p>Βαθμολογίες, ratings ομάδων, κορυφαίοι παίκτες, φόρμα, τάσεις. Στήσ' το όπως θέλεις.</p></div><span class="btn">Άνοιγμα →</span></a>
+      <a class="card cta alt" href="p2k.html"><div><h2>poisson2k</h2><p>Ματς παιγμένα 1.000.000 φορές με ζάρια: κατανομές για το σκορ και κάθε παίκτη.</p></div><span class="btn">Άνοιγμα →</span></a>
     </div>`;
 }
 

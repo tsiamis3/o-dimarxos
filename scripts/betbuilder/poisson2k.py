@@ -34,6 +34,7 @@ class League:
         self.t = t = t.merge(t, on="Gamecode", suffixes=("", "_o"))
         self.t = t = t[t.Team != t.Team_o]
         S = t[C].sum()
+        self.T = 240 if t["min"].median() > 220 else 200                # λεπτά ομάδας ανά αγώνα: NBA 5x48, FIBA 5x40
         self.S, self.per_min = S, S / S["min"]
         U = S.a2 + S.a3 + 0.44 * S.fta + S.tov
         self.p_stl, self.p_trip = S.stl / U, 0.44 * S.fta / U
@@ -66,7 +67,8 @@ def DAYS(L):
 class Side:
     """Οι διαθέσιμοι παίκτες μιας ομάδας, σαν φύλλα χαρακτήρων."""
 
-    def __init__(self, L, team, out):
+    def __init__(self, L, team, out, B=None):
+        """B: Bayes (bayes2k.Prior) με ισχύ prior ανά στατιστικό και λήθη· None: σταθερή απόσβεση."""
         P = [p for p in L.team[L.team == team].index if p not in out and len(L.byp[p]) >= 3]
         m = np.array([0.5 * L.byp[p]["min"].tail(10).mean() + 0.5 * L.byp[p]["min"].tail(5).mean() for p in P])
         rec = np.array([L.byp[p].date.iloc[-1] for p in P])
@@ -74,11 +76,11 @@ class Side:
         k = np.isin(rec, last) & (m >= 6)
         order = [i for i in np.argsort(-m) if k[i]][:11]
         self.pid, m = [P[i] for i in order], m[order]
-        for _ in range(20):                                            # μοίρασμα των 240 λεπτών, έως 38 ο καθένας
-            m = np.minimum(38, m * 240 / m.sum())
-        X = np.array([L.byp[p][C].sum().to_numpy(float) for p in self.pid])
+        for _ in range(20):                                            # μοίρασμα των λεπτών της ομάδας, έως 38/48 ο καθένας
+            m = np.minimum(38 / 48 * L.T / 5, m * L.T / m.sum())
+        X = np.array([B.seen(L.byp[p]) if B else L.byp[p][C].sum().to_numpy(float) for p in self.pid])
         pr = L.per_min[C].to_numpy()
-        K = 150.0                                                       # λεπτά «μέσου παίκτη» για απόσβεση
+        K = B.K if B else 150.0                                                       # λεπτά «μέσου παίκτη» για απόσβεση
         r = (X + K * pr) / (X[:, [-1]] + K)                             # ανά λεπτό
         d = dict(zip(C, r.T))
         U = d["a2"] + d["a3"] + 0.44 * d["fta"] + d["tov"]
@@ -89,14 +91,16 @@ class Side:
         self.tov = d["tov"] / U                                         # λάθη ανά τελείωμα φάσης (μαζί με τα κλεψίματα)
         self.p3 = d["a3"] / (d["a2"] + d["a3"])
         t = dict(zip(C, X.T))
-        self.fg2 = (t["m2"] + 120 * L.fg2) / (t["a2"] + 120)
-        self.fg3 = (t["m3"] + 200 * L.fg3) / (t["a3"] + 200)
-        self.ft = (t["ftm"] + 40 * 0.78) / (t["fta"] + 40)
+        k2, k3, kf = B.shot if B else (120, 200, 40)
+        self.n2, self.n3, self.nf = t["a2"] + k2, t["a3"] + k3, t["fta"] + kf
+        self.fg2 = (t["m2"] + k2 * L.fg2) / self.n2
+        self.fg3 = (t["m3"] + k3 * L.fg3) / self.n3
+        self.ft = (t["ftm"] + kf * (L.S.ftm / L.S.fta if B else 0.78)) / self.nf
         self.stl = d["stl"] / L.per_min.stl                             # κλέφτης: >1 κλέβει πάνω από τον μέσο όρο
         self.pf = d["pf"] / L.per_min.pf
-        self.orb_team = (self.w_orb.sum() / 240) / L.per_min.orb
-        self.drb_team = (self.w_drb.sum() / 240) / L.per_min.drb
-        self.ast_team = (self.w_ast.sum() / 240) / L.per_min.ast
+        self.orb_team = (self.w_orb.sum() / L.T) / L.per_min.orb
+        self.drb_team = (self.w_drb.sum() / L.T) / L.per_min.drb
+        self.ast_team = (self.w_ast.sum() / L.T) / L.per_min.ast
 
 
 class Poisson2k:

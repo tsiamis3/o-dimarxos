@@ -58,6 +58,8 @@ docs/REVIEW.md       αξιολόγηση του project και πρόταση �
   betbuilder/builder.py  3 σενάρια bet builder ανά αγώνα NBA + «διπλό της ημέρας» -> site/builders.json, ρεκόρ στο
                         data/betbuilder/history.json (τρέχει κάθε βράδυ από το Claude, με έλεγχο τραυματιών)
   betbuilder/poisson2k.py  προσομοίωση κατοχή-κατοχή με ζάρια (μονομαχία επιθετικού-αμυντικού, σουτ, ριμπάουντ)
+  betbuilder/bayes2k.py  poisson2kBayes: priors από τη λίγκα, ενημέρωση μετά από κάθε ματς και μέσα στο ματς
+  betbuilder/million.py + p2k.c  1.000.000 παρτίδες ανά ματς (πυρήνας C) -> site/p2k/*.json, σελίδα site/p2k.html
   betbuilder/dist_gnn.py  πείραμα: GNN πάνω στις κατανομές του poisson2k (δεν τρέχει ακόμα στο σάιτ)
   make_demo_data.py  συνθετικά δεδομένα για τοπικό test χωρίς internet
 site/                index.html + home.js, dashboard.html + dashboard.js, common.js, style.css, theme.css

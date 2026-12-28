@@ -28,7 +28,9 @@ import numpy as np
 import pandas as pd
 from scipy.stats import nbinom, norm
 
-from poisson2k import League, Poisson2k
+from bayes2k import Prior
+from million import Engine, Page, load
+from poisson2k import League
 
 ROOT = Path(__file__).resolve().parents[2]
 RAW, BB, OUT = ROOT / "data" / "raw", ROOT / "data" / "betbuilder", ROOT / "site" / "builders.json"
@@ -259,7 +261,7 @@ class Night:
         D = self.D
         J, odds = Joint(D.box), D.odds()
         S, pr = Scenarios(J), Projection(D.box, "9999")
-        P2K = Poisson2k(League(D.box))
+        L2, B2, E2, box2 = League(D.box), Prior("NBA", SEASON - 1), Engine(), load("NBA", SEASON)[0]
         games, missing = {}, []
         for g in D.games[~D.games.played].itertuples():
             t = datetime.fromisoformat(f"{g.date}T{g.time}").replace(tzinfo=ET).astimezone(ATH)
@@ -275,10 +277,15 @@ class Night:
             key = f"NBA|{d}|{g.homecode}|{g.awaycode}"
             sc = [self.pack(x, nm, D.notes.get(f"{key}|{x['k']}")) for x in S.build(pH, g.homecode, g.awaycode, *c)]
             gone = [D.name[p] for x in (g.homecode, g.awaycode) for p in pr.roster(x) if p in D.out]
+            # 1.000.000 παρτίδες poisson2k και Bayes -> site/p2k/, σύνοψη στο pop up
+            J2 = Page.save("NBA", g, box2, L2, D.name, B2, {p for p in D.out if L2.team.get(p) in (g.homecode, g.awaycode)}, tm=t.strftime("%H:%M"), d=d, E=E2)
             games[key] = {"gc": int(g.gameCode), "tm": t.strftime("%H:%M"), "hn": g.hometeam, "an": g.awayteam, "out": gone,
-                          "p2k": P2K.summary(g.homecode, g.awaycode, D.name, D.out),
+                          "p2k": self.brief(J2, (g.homecode, g.awaycode)),
                           "doubt": [D.name[p] for x in (g.homecode, g.awaycode) for p in pr.roster(x) if p in D.doubt], "sc": sc}
         combo, led = self.combo(games), Ledger(D.box, D.games)
+        was = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {}
+        if was.get("night") == self.us and any(k not in games for k, _ in (was.get("combo") or {}).get("legs", [])):
+            combo = was["combo"]                      # το διπλό έχει ήδη αρχίσει: δεν αλλάζει
         led.grade()
         led.add(games, combo)
         old = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {}
@@ -288,6 +295,14 @@ class Night:
         OUT.write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
         led.save()
         return out
+
+    @staticmethod
+    def brief(J, codes):
+        m, q = J["models"]["bayes"], J["models"]["bayes"]["total"]
+        c = np.cumsum(q["p"])
+        return {"id": f"NBA_{J['id']}", "p": m["p"], "p0": J["models"]["p2k"]["p"], "h": m["h"], "a": m["a"], "n": J["n"],
+                "tot": [q["o"] + int(np.searchsorted(c, z)) for z in (.1, .9)],
+                "pl": sorted([{"n": J["P"][x["pid"]]["n"], "t": codes[x["t"]], **dict(zip(("pts", "reb", "ast", "fg3"), x["mu"]))} for x in m["pl"]], key=lambda x: -x["pts"])}
 
     def pack(self, x, nm, note):
         legs = [{"pid": c["pid"], "n": self.D.name[c["pid"]], "t": c["team"], "s": c["s"], "line": c["line"], "p": round(c["p"], 3),
@@ -405,3 +420,4 @@ if __name__ == "__main__":
                 for l in s["legs"]:
                     print(f"      {l['n']} {l['line']}+ {GR[l['s']]} ({l['h']}/{l['of']}, {l['p']:.0%})")
         print("\nΔΙΠΛΟ:", r["combo"], "\nΡΕΚΟΡ:", r["record"], "\nχωρίς αποδόσεις:", r["no_odds"], "· τραυματίες ESPN:", r["inj_at"], "· overrides:", r["checked"])
+        print("Για commit: site/builders.json site/p2k/ data/betbuilder/")

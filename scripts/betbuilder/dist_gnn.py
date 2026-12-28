@@ -12,6 +12,8 @@ dist_gnn: GNN πάνω στις ΚΑΤΑΝΟΜΕΣ του poisson2k (όχι σε
   poisson2k 2.1915 | builder 2.1821 | χωρίς γράφο 2.1627 | μόνο μέσες τιμές 2.1577 | full 2.1569
   Ο γράφος βοηθά (0.0058 ± 0.0009). Οι κατανομές αντί για μέσες τιμές στους κόμβους όχι αισθητά (0.0008 ± 0.0006).
 
+  + πραγματικά ματς του παίκτη στον κόμβο: μέση τιμή/σ 2.1529, ολόκληρο ιστόγραμμα 2.1528 (και τα δύο 0.004 ± 0.001 καλύτερα από το full)
+
 Συγκρίσεις (ίδιο δίκτυο, ίδια εκπαίδευση): full | χωρίς γράφο | μόνο μέσες τιμές στους κόμβους.
 
     python scripts/betbuilder/dist_gnn.py --sim      # προσομοιώσεις -> /tmp cache (λίγα λεπτά)
@@ -31,7 +33,7 @@ import torch.nn.functional as F
 
 sys.path.insert(0, str(Path(__file__).parent))
 from builder import RAW, SEASON, SHRINK, Projection, mins                  # noqa: E402
-from poisson2k import League, Poisson2k                                    # noqa: E402
+from poisson2k import League, Poisson2k, Side                                    # noqa: E402
 
 ST, K = ["pts", "reb", "ast", "fg3"], [56, 24, 20, 12]                     # κουτάκια ανά στατιστικό (το τελευταίο: και πάνω)
 CACHE, P, N = Path("/tmp/p2k_cache.npz"), 22, 2000                         # έως 11 παίκτες ανά ομάδα
@@ -90,14 +92,46 @@ class Sims:
         print(len(R), "ματς", round(time.time() - t), "δευτ.")
 
 
+class Real:
+    """Πραγματικό ιστόγραμμα κάθε κόμβου: τα τελευταία LAST ματς του παίκτη πριν τον αγώνα (και από πέρσι)."""
+    LAST, F = 30, Path("/tmp/p2k_real.npz")
+
+    def __init__(self):
+        self.S = Sims()
+        self.all = pd.concat(self.S.box.values()).sort_values(["date", "Gamecode"])
+        self.by = {p: (x.date.to_numpy(), x[ST].to_numpy()) for p, x in self.all.groupby("pid")}
+
+    def hist(self, pid, day):
+        d, v = self.by[pid]
+        v = v[:np.searchsorted(d, day)][-self.LAST:]
+        return np.concatenate([np.bincount(np.minimum(v[:, i], k - 1), minlength=k) / max(1, len(v)) for i, k in enumerate(K)]), len(v)
+
+    def run(self):
+        z = np.load(CACHE)
+        R, n, last, L = np.zeros_like(z["H"]), np.zeros(z["X"].shape[:2], np.float32), None, None
+        for q, (s, d, gc) in enumerate(zip(z["s"], z["d"], z["gc"])):
+            if (s, d) != last:
+                last, L = (s, d), League(self.S.box[s], d)
+            g = self.S.games[s].set_index("gameCode").loc[gc]
+            here = set(self.S.box[s][self.S.box[s].Gamecode == gc].pid)
+            gone = {p for p in L.team.index if L.team[p] in (g.homecode, g.awaycode) and p not in here}
+            for t, c in enumerate((g.homecode, g.awaycode)):
+                sd = Side(L, c, gone)
+                assert np.allclose(sd.min[:11] / 30, z["X"][q, t * 11:t * 11 + len(sd.pid[:11]), 0], atol=1e-4)   # ίδιοι κόμβοι
+                for i, p in enumerate(sd.pid[:11]):
+                    R[q, t * 11 + i], n[q, t * 11 + i] = self.hist(p, d)
+        np.savez_compressed(self.F, R=R, n=n)
+        print("πραγματικά ιστογράμματα:", R.shape)
+
+
 class Net(nn.Module):
-    """mode: full | nograph | means"""
+    """mode: full | nograph | means | real (full + πραγματικό ιστόγραμμα) | realms (full + μόνο μέση τιμή/σ του πραγματικού)"""
 
     def __init__(self, mode="full", h=48):
         super().__init__()
         self.mode = mode
-        self.conv = nn.ModuleList(nn.Sequential(nn.Conv1d(3, 12, 5, padding=2), nn.GELU(), nn.Conv1d(12, 12, 5, padding=2), nn.GELU()) for _ in K)
-        self.inp = nn.Linear((4 if mode == "means" else 24 * 4 + 4) + 4, h)
+        self.conv = nn.ModuleList(nn.Sequential(nn.Conv1d(5 if mode == "real" else 3, 12, 5, padding=2), nn.GELU(), nn.Conv1d(12, 12, 5, padding=2), nn.GELU()) for _ in K)
+        self.inp = nn.Linear((4 if mode == "means" else 24 * 4 + 4) + 4 + (12 * 4 * 2 + 9 if mode == "real" else 9 if mode == "realms" else 0), h)
         self.att = nn.ModuleList(nn.ModuleList(nn.MultiheadAttention(h, 4, dropout=0.1, batch_first=True) for _ in range(2)) for _ in range(2))
         self.up = nn.ModuleList(nn.Sequential(nn.Linear(3 * h, h), nn.GELU(), nn.Dropout(0.15)) for _ in range(2))
         # διόρθωση σχήματος: λείες συναρτήσεις του k (πολυώνυμα στο τυποποιημένο k), όχι ελεύθερα κουτάκια
@@ -108,20 +142,29 @@ class Net(nn.Module):
         same = t[:, None] == t[None]
         self.register_buffer("m_same", ~same), self.register_buffer("m_opp", same)
 
-    def forward(self, H, X):
+    def forward(self, H, X, Q=None, nq=None):
         B, mask = len(H), X[..., 3] < 0.5
         parts, mus, sds = [], [], []
-        for h, cv, k in zip(H.split(K, -1), self.conv, K):
+        rm = []
+        for h, r, cv, k in zip(H.split(K, -1), (H if Q is None else Q).split(K, -1), self.conv, K):
             g = torch.arange(k, dtype=H.dtype)
             mu = (h * g).sum(-1)
             sd = ((h * (g - mu[..., None]) ** 2).sum(-1) + 0.3).sqrt()
             mus.append(mu), sds.append(sd)
             if self.mode != "means":
                 z = torch.stack([h * 10, h.cumsum(-1), g.expand_as(h) / k], 2).flatten(0, 1)        # pmf, αθροιστική, θέση
+                w = [h]
+                if self.mode in ("real", "realms"):                       # πόσο διαφέρει το πραγματικό από το simulation
+                    mr = (r * g).sum(-1)
+                    sr = ((r * (g - mr[..., None]) ** 2).sum(-1) + 0.3).sqrt()
+                    rm += [(mr - mu) / sd, torch.log(sr / sd)]
+                if self.mode == "real":                                   # δύο κανάλια μαζί: convolution σε generated ΚΑΙ πραγματικό
+                    z = torch.cat([z, torch.stack([r * 10, r.cumsum(-1)], 2).flatten(0, 1)], 1)
+                    w = [h, r, r - h]
                 c = cv(z)
-                parts.append(torch.cat([(c * h.flatten(0, 1)[:, None]).sum(-1), c.mean(-1)], -1).view(B, P, -1))
+                parts.append(torch.cat([(c * v.flatten(0, 1)[:, None]).sum(-1) for v in w] + [c.mean(-1)], -1).view(B, P, -1))
         M = torch.stack(mus, -1) / torch.tensor([12., 5., 3., 1.5])
-        x = F.gelu(self.inp(torch.cat(parts + [M, X], -1)))
+        x = F.gelu(self.inp(torch.cat(parts + [M, X] + ([torch.stack(rm + [nq / 30], -1).clamp(-4, 4)] if rm else []), -1)))
         if self.mode != "nograph":
             for att, up in zip(self.att, self.up):
                 ms = [a(x, x, x, key_padding_mask=mask, attn_mask=m, need_weights=False)[0] for a, m in zip(att, (self.m_same, self.m_opp))]
@@ -154,7 +197,7 @@ def crps(L, Y):
     return torch.stack(R, -1)
 
 
-def fit(mode, H, X, Y, tr, va, seed):
+def fit(mode, H, X, Y, tr, va, seed, Q=None, nq=None):
     torch.manual_seed(seed)
     net = Net(mode)
     opt = torch.optim.AdamW(net.parameters(), 2e-3, weight_decay=1e-2)
@@ -163,13 +206,13 @@ def fit(mode, H, X, Y, tr, va, seed):
         net.train()
         for ix in torch.randperm(len(tr)).split(48):
             j = tr[ix]
-            loss = nll(net(H[j], X[j]), Y[j]).mean()
+            loss = nll(net(H[j], X[j], Q[j], nq[j]), Y[j]).mean()
             opt.zero_grad(), loss.backward()
             nn.utils.clip_grad_norm_(net.parameters(), 1.0)
             opt.step()
         net.eval()
         with torch.no_grad():
-            v = nll(net(H[va], X[va]), Y[va]).mean().item()
+            v = nll(net(H[va], X[va], Q[va], nq[va]), Y[va]).mean().item()
         if v < best - 1e-4:
             best, state, bad = v, {k: x.clone() for k, x in net.state_dict().items()}, 0
         else:
@@ -180,10 +223,12 @@ def fit(mode, H, X, Y, tr, va, seed):
     return net.eval()
 
 
-def evaluate(seeds=3, folds=3):
+def evaluate(seeds=3, folds=3, modes=("full", "realms", "real")):
     from scipy.stats import nbinom
     z = np.load(CACHE)
     H, X, Y = torch.tensor(z["H"]), torch.tensor(z["X"]), torch.tensor(z["Y"])
+    r = np.load(Real.F)
+    Q, nq = torch.tensor(r["R"], dtype=torch.float32), torch.tensor(r["n"])
     d, s = z["d"], z["s"]
     print(len(d), "ματς ·", {int(k): int((s == k).sum()) for k in np.unique(s)}, "·", int((Y[..., 0] >= 0).sum()), "παίκτες-ματς")
     cur = np.unique(d[s == SEASON])
@@ -210,10 +255,10 @@ def evaluate(seeds=3, folds=3):
             nb.append(torch.tensor(np.log(f / f.sum(-1, keepdims=True)), dtype=torch.float32))
         has = torch.tensor(np.isfinite(z["base"][te][..., 0]))[ok].numpy()
         out = {"poisson2k": sim, "builder": nb}
-        for mode in ("means", "nograph", "full"):
-            nets = [fit(mode, H, X, Y, tr, va, 10 + q) for q in range(seeds)]
+        for mode in modes:
+            nets = [fit(mode, H, X, Y, tr, va, 10 + q, Q, nq) for q in range(seeds)]
             with torch.no_grad():
-                Ls = [net(H[te], X[te]) for net in nets]
+                Ls = [net(H[te], X[te], Q[te], nq[te]) for net in nets]
             out[mode] = [torch.logsumexp(torch.stack([l[i] for l in Ls]), 0) - np.log(seeds) for i in range(4)]
         for m, L in out.items():
             ks = torch.arange(max(K), dtype=torch.float32)
@@ -240,5 +285,6 @@ if __name__ == "__main__":
     a = ap.parse_args()
     if a.sim:
         Sims().run()
+        Real().run()
     if a.eval:
         evaluate()
