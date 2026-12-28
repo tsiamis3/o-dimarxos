@@ -584,3 +584,9 @@ gameCode,Round,date,time,homecode,hometeam,awaycode,awayteam,homescore,awayscore
 401910310,12,2027-01-10,18:00,MEM,Memphis Grizzlies,DAL,Dallas Mavericks,,,False
 401910311,12,2027-01-10,19:00,PHX,Phoenix Suns,CHI,Chicago Bulls,,,False
 401910312,12,2027-01-10,21:00,SAC,Sacramento Kings,CHA,Charlotte Hornets,,,False
+401910313,12,2027-01-11,19:00,IND,Indiana Pacers,BKN,Brooklyn Nets,,,False
+401910314,12,2027-01-11,19:00,WSH,Washington Wizards,ATL,Atlanta Hawks,,,False
+401910315,12,2027-01-11,19:30,BOS,Boston Celtics,HOU,Houston Rockets,,,False
+401910316,12,2027-01-11,19:00,NY,New York Knicks,DEN,Denver Nuggets,,,False
+401910317,12,2027-01-11,21:30,MIN,Minnesota Timberwolves,CLE,Cleveland Cavaliers,,,False
+401910318,12,2027-01-11,22:30,LAC,LA Clippers,LAL,Los Angeles Lakers,,,False
