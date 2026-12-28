@@ -1,5 +1,5 @@
 {
- "made": "28/12 02:17",
+ "made": "28/12 02:57",
  "version": 2,
  "mae": {
   "Μέσος όρος σεζόν": [
@@ -13,14 +13,14 @@
    1.431
   ],
   "Feedforward": [
-   4.754,
-   1.919,
-   1.423
+   4.749,
+   1.92,
+   1.421
   ],
   "GNN": [
-   4.976,
-   1.957,
-   1.415
+   4.973,
+   1.954,
+   1.413
   ]
  },
  "diff": {
@@ -40,29 +40,29 @@
   ],
   "Feedforward": [
    [
-    -0.119,
+    -0.124,
     0.016
    ],
    [
-    -0.039,
+    -0.038,
     0.006
    ],
    [
-    -0.021,
+    -0.023,
     0.005
    ]
   ],
   "GNN": [
    [
-    0.102,
+    0.1,
     0.024
    ],
    [
-    -0.001,
+    -0.003,
     0.007
    ],
    [
-    -0.029,
+    -0.031,
     0.005
    ]
   ]
@@ -80,26 +80,10 @@
    "l5": 24.2,
    "abs": "Anthony Edwards, Bones Hyland, Joan Beringer, Terrence Shannon Jr.",
    "Χρονοσειρά": 21.7,
-   "Feedforward": 22.7,
-   "GNN": 23.0,
+   "Feedforward": 22.5,
+   "GNN": 23.7,
    "agree": 3,
-   "md": 1.32
-  },
-  {
-   "stat": "pts",
-   "player": "Kingston Flemings",
-   "team": "ATL",
-   "opp": "SA",
-   "time": "02:00",
-   "d": "2026-12-28",
-   "avg": 9.0,
-   "l5": 13.6,
-   "abs": "Aaron Wiggins, CJ McCollum, Corey Kispert, Jalen Johnson",
-   "Χρονοσειρά": 11.8,
-   "Feedforward": 11.8,
-   "GNN": 13.0,
-   "agree": 3,
-   "md": 1.29
+   "md": 1.38
   },
   {
    "stat": "pts",
@@ -112,10 +96,10 @@
    "l5": 24.2,
    "abs": "Anthony Edwards, Bones Hyland, Joan Beringer, Terrence Shannon Jr.",
    "Χρονοσειρά": 21.7,
-   "Feedforward": 22.4,
-   "GNN": 23.0,
+   "Feedforward": 22.3,
+   "GNN": 23.7,
    "agree": 3,
-   "md": 1.27
+   "md": 1.36
   },
   {
    "stat": "pts",
@@ -128,10 +112,10 @@
    "l5": 8.6,
    "abs": "Aaron Nesmith, Pascal Siakam, Quenton Jackson, Tyrese Haliburton",
    "Χρονοσειρά": 8.9,
-   "Feedforward": 11.7,
-   "GNN": 13.9,
+   "Feedforward": 11.6,
+   "GNN": 13.1,
    "agree": 2,
-   "md": 1.52
+   "md": 1.4
   },
   {
    "stat": "pts",
@@ -144,26 +128,26 @@
    "l5": 12.8,
    "abs": "Anthony Edwards, Bones Hyland, Joan Beringer, Terrence Shannon Jr.",
    "Χρονοσειρά": 12.0,
-   "Feedforward": 11.8,
-   "GNN": 13.2,
-   "agree": 2,
-   "md": 1.16
-  },
-  {
-   "stat": "pts",
-   "player": "Rudy Gobert",
-   "team": "MIN",
-   "opp": "DEN",
-   "time": "05:30",
-   "d": "2026-12-29",
-   "avg": 9.5,
-   "l5": 12.8,
-   "abs": "Anthony Edwards, Bones Hyland, Joan Beringer, Terrence Shannon Jr.",
-   "Χρονοσειρά": 12.0,
-   "Feedforward": 11.7,
-   "GNN": 13.2,
+   "Feedforward": 11.9,
+   "GNN": 13.0,
    "agree": 2,
    "md": 1.14
+  },
+  {
+   "stat": "pts",
+   "player": "Rudy Gobert",
+   "team": "MIN",
+   "opp": "DEN",
+   "time": "05:30",
+   "d": "2026-12-29",
+   "avg": 9.5,
+   "l5": 12.8,
+   "abs": "Anthony Edwards, Bones Hyland, Joan Beringer, Terrence Shannon Jr.",
+   "Χρονοσειρά": 12.0,
+   "Feedforward": 11.7,
+   "GNN": 13.0,
+   "agree": 2,
+   "md": 1.12
   },
   {
    "stat": "pts",
@@ -176,74 +160,10 @@
    "l5": 18.2,
    "abs": "Scottie Barnes",
    "Χρονοσειρά": 19.9,
-   "Feedforward": 22.2,
-   "GNN": 23.9,
-   "agree": 2,
-   "md": 0.94
-  },
-  {
-   "stat": "pts",
-   "player": "Stephon Castle",
-   "team": "SA",
-   "opp": "ATL",
-   "time": "02:00",
-   "d": "2026-12-28",
-   "avg": 17.3,
-   "l5": 14.8,
-   "abs": "De'Aaron Fox, Keldon Johnson, Victor Wembanyama",
-   "Χρονοσειρά": 18.0,
-   "Feedforward": 19.5,
-   "GNN": 24.0,
+   "Feedforward": 22.1,
+   "GNN": 23.5,
    "agree": 1,
-   "md": 1.26
-  },
-  {
-   "stat": "pts",
-   "player": "Luguentz Dort",
-   "team": "ATL",
-   "opp": "SA",
-   "time": "02:00",
-   "d": "2026-12-28",
-   "avg": 10.7,
-   "l5": 15.6,
-   "abs": "Aaron Wiggins, CJ McCollum, Corey Kispert, Jalen Johnson",
-   "Χρονοσειρά": 13.3,
-   "Feedforward": 12.7,
-   "GNN": 13.0,
-   "agree": 1,
-   "md": 0.93
-  },
-  {
-   "stat": "reb",
-   "player": "Carter Bryant",
-   "team": "SA",
-   "opp": "ATL",
-   "time": "02:00",
-   "d": "2026-12-28",
-   "avg": 2.5,
-   "l5": 4.0,
-   "abs": "De'Aaron Fox, Keldon Johnson, Victor Wembanyama",
-   "Χρονοσειρά": 3.2,
-   "Feedforward": 4.2,
-   "GNN": 3.5,
-   "agree": 1,
-   "md": 0.89
-  },
-  {
-   "stat": "pts",
-   "player": "Dylan Harper",
-   "team": "SA",
-   "opp": "ATL",
-   "time": "02:00",
-   "d": "2026-12-28",
-   "avg": 18.5,
-   "l5": 18.6,
-   "abs": "De'Aaron Fox, Keldon Johnson, Victor Wembanyama",
-   "Χρονοσειρά": 19.2,
-   "Feedforward": 19.7,
-   "GNN": 22.9,
-   "agree": 1,
-   "md": 0.85
+   "md": 0.87
   },
   {
    "stat": "pts",
@@ -256,74 +176,42 @@
    "l5": 17.0,
    "abs": "Scottie Barnes",
    "Χρονοσειρά": 12.3,
-   "Feedforward": 13.5,
-   "GNN": 14.7,
+   "Feedforward": 13.7,
+   "GNN": 14.5,
    "agree": 1,
    "md": 0.84
   },
   {
    "stat": "pts",
-   "player": "Carter Bryant",
-   "team": "SA",
-   "opp": "ATL",
-   "time": "02:00",
-   "d": "2026-12-28",
-   "avg": 4.8,
-   "l5": 8.0,
-   "abs": "De'Aaron Fox, Keldon Johnson, Victor Wembanyama",
-   "Χρονοσειρά": 6.6,
-   "Feedforward": 7.5,
-   "GNN": 6.6,
-   "agree": 1,
-   "md": 0.83
-  },
-  {
-   "stat": "reb",
-   "player": "T.J. McConnell",
+   "player": "Kelly Oubre Jr.",
    "team": "IND",
    "opp": "DEN",
    "time": "03:00",
    "d": "2026-12-28",
-   "avg": 2.2,
-   "l5": 2.6,
+   "avg": 13.2,
+   "l5": 11.2,
    "abs": "Aaron Nesmith, Pascal Siakam, Quenton Jackson, Tyrese Haliburton",
-   "Χρονοσειρά": 2.5,
-   "Feedforward": 3.1,
-   "GNN": 3.7,
+   "Χρονοσειρά": 15.4,
+   "Feedforward": 15.8,
+   "GNN": 13.8,
    "agree": 1,
-   "md": 0.71
+   "md": 0.74
   },
   {
    "stat": "pts",
-   "player": "Isaiah Joe",
-   "team": "DET",
-   "opp": "POR",
-   "time": "02:00",
+   "player": "Collin Sexton",
+   "team": "LAL",
+   "opp": "MEM",
+   "time": "04:00",
    "d": "2026-12-28",
-   "avg": 14.6,
-   "l5": 15.6,
-   "abs": "Cade Cunningham, Jalen Duren, John Collins",
-   "Χρονοσειρά": 16.4,
-   "Feedforward": 17.2,
-   "GNN": 15.0,
+   "avg": 10.2,
+   "l5": 11.2,
+   "abs": "Luka Doncic",
+   "Χρονοσειρά": 10.0,
+   "Feedforward": 12.0,
+   "GNN": 13.8,
    "agree": 1,
-   "md": 0.66
-  },
-  {
-   "stat": "pts",
-   "player": "Dyson Daniels",
-   "team": "ATL",
-   "opp": "SA",
-   "time": "02:00",
-   "d": "2026-12-28",
-   "avg": 9.5,
-   "l5": 10.0,
-   "abs": "Aaron Wiggins, CJ McCollum, Corey Kispert, Jalen Johnson",
-   "Χρονοσειρά": 11.2,
-   "Feedforward": 9.7,
-   "GNN": 12.4,
-   "agree": 1,
-   "md": 0.65
+   "md": 0.69
   }
  ]
 }
