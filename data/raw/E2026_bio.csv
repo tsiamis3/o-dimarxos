@@ -1,4 +1,5 @@
 pid,name,height,weight,birth_date,country,position,dorsal,club,headshot
+P009754,"LOYD, JORDAN",193,95.0,1993-07-27,USA,Guard,10,OLY,
 P015152,"GERMAN, EUGENE",182,84.0,1997-12-02,USA,Guard,2,MUN,
 P014163,"BUTLER, JARED",191,88.0,2000-08-25,USA,Guard,8,HTA,
 P015181,"PERRY, REGINALD",205,205.0,2000-03-21,USA,Center,3,BES,
@@ -74,7 +75,7 @@ P011214,"RIVERO, JASIEL",206,110.0,1993-10-31,ESP,Forward,41,PAM,https://media-c
 P010754,"MARI, LUCAS",198,98.0,2005-10-20,ESP,Guard,23,PAM,
 P011706,"SAINT-SUPERY, MARIO",192,80.0,2006-04-14,ESP,Guard,5,PAM,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCjnONy/444fcffe-f94d-4843-bdb7-801ba2b9b2cc.png
 P015160,"JOHNSON, ALIZE",206,92.0,1996-04-22,USA,Forward,24,PRS,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCjnONz/57f5ff79-5f3f-422a-bc74-9f3eafe1a8a7.png
-P015159,"VARVARITIS, IASON",203,81.0,2010-05-01,GRE,Guard,12,PAN,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCjnOS1/7d1fae9d-034c-4483-9f3e-64107fe76201.png
+P015159,"VARVARITIS, IASON",205,82.0,2010-05-01,GRE,Guard,12,PAN,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCjnOS1/7d1fae9d-034c-4483-9f3e-64107fe76201.png
 P011052,"MADAR, YAM",190,78.0,2000-12-21,ISR,Guard,26,TEL,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCjnOO0/2ed6fb94-2e87-467d-89f6-67500e3e76b8.png
 P005985,"JAMES, MIKE",185,90.0,1990-08-18,USA,Guard,55,IST,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCjnONz/286b3dbb-72aa-4f86-aa59-d254a86448c5.png
 P008099,"STRAZEL, MATTHEW",184,78.0,2002-08-05,FRA,Guard,32,IST,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCjnONz/d299652d-429d-4226-89d6-8286c61c0533.png
@@ -125,7 +126,7 @@ P008855,"WALKUP, THOMAS",193,90.0,1992-12-30,USA,Guard,44,DUB,https://media-cdn.
 P011212,"OKOBO, ELIE",190,95.0,1997-10-23,FRA,Guard,0,DUB,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCjnONy/dc1ea7ec-98de-473b-80ea-8c799a84504a.png
 P012731,"NDIAYE, MBAYE",204,95.0,1999-01-04,SEN,Forward,24,OLY,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCjnONx/c454d847-af62-4eb6-b7e3-b118b86efbb2.png
 P009048,"MILLER-MCINTYRE, CODI",191,93.0,1994-06-01,BUL,Guard,0,OLY,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCjnONx/019ea32f-ff90-43cc-b453-9ff2f68012b3.png
-P013541,"VOSSENBERG, CASPAR",202,96.0,2009-03-17,GER,Guard,37,MUN,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjHHNTLm/73ac507a-cb19-4d68-a862-78391a1f6635.png
+P013541,"VOSSENBERG, CASPAR",203,96.0,2009-03-17,GER,Guard,37,MUN,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjHHNTLm/73ac507a-cb19-4d68-a862-78391a1f6635.png
 P007519,"JOKUBAITIS, ROKAS",193,88.0,2000-11-19,LTU,Guard,31,MUN,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCjnONy/03d55f7c-60e5-4129-9024-38b32702d9fa.png
 P002969,"MAHMUTOGLU, MELIH",191,95.0,1990-05-12,TUR,Guard,10,ULK,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCjnONx/b81636a2-8ff0-4063-89ba-2392813337c5.png
 P002968,"SANLI, SERTAC",212,115.0,1991-08-05,TUR,Center,5,ULK,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCjnONx/a7f9ef94-55fe-45de-a2ea-cdf851d3fb7b.png
