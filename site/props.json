@@ -1,26 +1,26 @@
 {
- "made": "30/12 14:25",
+ "made": "31/12 14:49",
  "version": 2,
  "mae": {
   "Μέσος όρος σεζόν": [
-   4.882,
-   1.958,
+   4.879,
+   1.952,
    1.437
   ],
   "Χρονοσειρά": [
-   4.803,
-   1.936,
-   1.425
+   4.8,
+   1.93,
+   1.424
   ],
   "Feedforward": [
    4.764,
-   1.921,
-   1.42
+   1.915,
+   1.418
   ],
   "GNN": [
-   4.919,
-   1.955,
-   1.416
+   4.927,
+   1.952,
+   1.415
   ]
  },
  "diff": {
@@ -30,17 +30,17 @@
     0.012
    ],
    [
-    -0.022,
+    -0.023,
     0.004
    ],
    [
-    -0.012,
-    0.004
+    -0.013,
+    0.003
    ]
   ],
   "Feedforward": [
    [
-    -0.118,
+    -0.115,
     0.016
    ],
    [
@@ -48,122 +48,282 @@
     0.006
    ],
    [
-    -0.017,
+    -0.019,
     0.005
    ]
   ],
   "GNN": [
    [
-    0.038,
-    0.023
+    0.048,
+    0.022
    ],
    [
-    -0.003,
+    -0.0,
     0.007
    ],
    [
-    -0.021,
+    -0.023,
     0.005
    ]
   ]
  },
- "n_eval": 6317,
+ "n_eval": 6409,
  "outliers": [
   {
    "stat": "pts",
-   "player": "Isaiah Joe",
-   "team": "DET",
-   "opp": "NO",
-   "time": "02:00",
+   "player": "Kel'el Ware",
+   "team": "MIL",
+   "opp": "ATL",
+   "time": "22:00",
    "d": "2026-12-31",
-   "avg": 14.5,
-   "l5": 15.6,
-   "abs": "Cade Cunningham, Jalen Duren, John Collins",
-   "Χρονοσειρά": 16.3,
-   "Feedforward": 17.5,
-   "GNN": 16.5,
+   "avg": 11.9,
+   "l5": 16.8,
+   "abs": "Jaime Jaquez Jr., Kyle Kuzma, Myles Turner, Ryan Rollins",
+   "Χρονοσειρά": 15.3,
+   "Feedforward": 16.1,
+   "GNN": 18.1,
+   "agree": 3,
+   "md": 1.84
+  },
+  {
+   "stat": "pts",
+   "player": "Rudy Gobert",
+   "team": "MIN",
+   "opp": "DEN",
+   "time": "23:00",
+   "d": "2026-12-31",
+   "avg": 9.9,
+   "l5": 16.0,
+   "abs": "Anthony Edwards, Bones Hyland, Joan Beringer, Jonathan Kuminga, Terrence Shannon Jr.",
+   "Χρονοσειρά": 13.4,
+   "Feedforward": 14.0,
+   "GNN": 15.4,
+   "agree": 3,
+   "md": 1.74
+  },
+  {
+   "stat": "reb",
+   "player": "Kel'el Ware",
+   "team": "MIL",
+   "opp": "ATL",
+   "time": "22:00",
+   "d": "2026-12-31",
+   "avg": 8.3,
+   "l5": 11.2,
+   "abs": "Jaime Jaquez Jr., Kyle Kuzma, Myles Turner, Ryan Rollins",
+   "Χρονοσειρά": 9.5,
+   "Feedforward": 10.0,
+   "GNN": 10.7,
+   "agree": 3,
+   "md": 1.52
+  },
+  {
+   "stat": "pts",
+   "player": "Brayden Burries",
+   "team": "MIL",
+   "opp": "ATL",
+   "time": "22:00",
+   "d": "2026-12-31",
+   "avg": 12.8,
+   "l5": 15.4,
+   "abs": "Jaime Jaquez Jr., Kyle Kuzma, Myles Turner, Ryan Rollins",
+   "Χρονοσειρά": 15.9,
+   "Feedforward": 16.1,
+   "GNN": 17.5,
+   "agree": 3,
+   "md": 1.49
+  },
+  {
+   "stat": "pts",
+   "player": "AJ Green",
+   "team": "MIL",
+   "opp": "ATL",
+   "time": "22:00",
+   "d": "2026-12-31",
+   "avg": 6.9,
+   "l5": 8.0,
+   "abs": "Jaime Jaquez Jr., Kyle Kuzma, Myles Turner, Ryan Rollins",
+   "Χρονοσειρά": 9.6,
+   "Feedforward": 9.6,
+   "GNN": 10.4,
+   "agree": 3,
+   "md": 1.2
+  },
+  {
+   "stat": "reb",
+   "player": "Nikola Vucevic",
+   "team": "ORL",
+   "opp": "IND",
+   "time": "22:00",
+   "d": "2026-12-31",
+   "avg": 4.9,
+   "l5": 8.2,
+   "abs": "Franz Wagner, Goga Bitadze",
+   "Χρονοσειρά": 6.0,
+   "Feedforward": 6.9,
+   "GNN": 6.7,
+   "agree": 2,
+   "md": 1.36
+  },
+  {
+   "stat": "reb",
+   "player": "Rudy Gobert",
+   "team": "MIN",
+   "opp": "DEN",
+   "time": "23:00",
+   "d": "2026-12-31",
+   "avg": 10.9,
+   "l5": 15.8,
+   "abs": "Anthony Edwards, Bones Hyland, Joan Beringer, Jonathan Kuminga, Terrence Shannon Jr.",
+   "Χρονοσειρά": 12.1,
+   "Feedforward": 12.3,
+   "GNN": 12.5,
+   "agree": 2,
+   "md": 1.14
+  },
+  {
+   "stat": "pts",
+   "player": "Nikola Vucevic",
+   "team": "ORL",
+   "opp": "IND",
+   "time": "22:00",
+   "d": "2026-12-31",
+   "avg": 5.4,
+   "l5": 10.8,
+   "abs": "Franz Wagner, Goga Bitadze",
+   "Χρονοσειρά": 7.5,
+   "Feedforward": 8.0,
+   "GNN": 7.9,
+   "agree": 2,
+   "md": 0.98
+  },
+  {
+   "stat": "pts",
+   "player": "Kingston Flemings",
+   "team": "ATL",
+   "opp": "MIL",
+   "time": "22:00",
+   "d": "2026-12-31",
+   "avg": 9.4,
+   "l5": 13.2,
+   "abs": "Aaron Wiggins, Jalen Johnson",
+   "Χρονοσειρά": 11.2,
+   "Feedforward": 11.9,
+   "GNN": 12.3,
+   "agree": 2,
+   "md": 0.97
+  },
+  {
+   "stat": "pts",
+   "player": "LaMelo Ball",
+   "team": "MIN",
+   "opp": "DEN",
+   "time": "23:00",
+   "d": "2026-12-31",
+   "avg": 18.8,
+   "l5": 20.0,
+   "abs": "Anthony Edwards, Bones Hyland, Joan Beringer, Jonathan Kuminga, Terrence Shannon Jr.",
+   "Χρονοσειρά": 21.1,
+   "Feedforward": 21.2,
+   "GNN": 21.7,
    "agree": 1,
-   "md": 0.91
+   "md": 1.02
   },
   {
    "stat": "ast",
-   "player": "Keyonte George",
-   "team": "UTAH",
-   "opp": "NY",
-   "time": "04:00",
+   "player": "Kel'el Ware",
+   "team": "MIL",
+   "opp": "ATL",
+   "time": "22:00",
    "d": "2026-12-31",
-   "avg": 7.3,
-   "l5": 11.2,
-   "abs": "Darryn Peterson, Josh Green, Jusuf Nurkic",
-   "Χρονοσειρά": 8.5,
-   "Feedforward": 8.5,
-   "GNN": 8.2,
+   "avg": 1.4,
+   "l5": 2.4,
+   "abs": "Jaime Jaquez Jr., Kyle Kuzma, Myles Turner, Ryan Rollins",
+   "Χρονοσειρά": 2.3,
+   "Feedforward": 2.3,
+   "GNN": 2.7,
    "agree": 1,
-   "md": 0.91
+   "md": 0.83
   },
   {
    "stat": "pts",
-   "player": "Gui Santos",
-   "team": "GS",
-   "opp": "HOU",
-   "time": "05:00",
-   "d": "2026-12-31",
-   "avg": 8.7,
-   "l5": 11.2,
-   "abs": "De'Anthony Melton, Stephen Curry",
-   "Χρονοσειρά": 10.2,
-   "Feedforward": 10.2,
-   "GNN": 12.1,
+   "player": "Aday Mara",
+   "team": "OKC",
+   "opp": "MIA",
+   "time": "03:00",
+   "d": "2027-01-01",
+   "avg": 11.9,
+   "l5": 16.0,
+   "abs": "Ajay Mitchell, Chet Holmgren, Jalen Williams",
+   "Χρονοσειρά": 13.4,
+   "Feedforward": 14.7,
+   "GNN": 13.5,
    "agree": 1,
-   "md": 0.84
+   "md": 0.8
   },
   {
    "stat": "pts",
-   "player": "Daniss Jenkins",
-   "team": "DET",
-   "opp": "NO",
-   "time": "02:00",
-   "d": "2026-12-31",
-   "avg": 14.9,
-   "l5": 14.4,
-   "abs": "Cade Cunningham, Jalen Duren, John Collins",
-   "Χρονοσειρά": 15.2,
-   "Feedforward": 17.0,
-   "GNN": 18.4,
+   "player": "Bennett Stirtz",
+   "team": "OKC",
+   "opp": "MIA",
+   "time": "03:00",
+   "d": "2027-01-01",
+   "avg": 8.9,
+   "l5": 9.8,
+   "abs": "Ajay Mitchell, Chet Holmgren, Jalen Williams",
+   "Χρονοσειρά": 10.7,
+   "Feedforward": 11.5,
+   "GNN": 10.6,
    "agree": 1,
-   "md": 0.79
+   "md": 0.8
   },
   {
    "stat": "pts",
-   "player": "RJ Barrett",
-   "team": "TOR",
-   "opp": "WSH",
-   "time": "02:30",
-   "d": "2026-12-31",
-   "avg": 20.0,
-   "l5": 19.8,
-   "abs": "Scottie Barnes",
-   "Χρονοσειρά": 20.8,
-   "Feedforward": 21.8,
-   "GNN": 23.3,
+   "player": "Isaiah Hartenstein",
+   "team": "OKC",
+   "opp": "MIA",
+   "time": "03:00",
+   "d": "2027-01-01",
+   "avg": 8.8,
+   "l5": 13.2,
+   "abs": "Ajay Mitchell, Chet Holmgren, Jalen Williams",
+   "Χρονοσειρά": 10.6,
+   "Feedforward": 11.7,
+   "GNN": 9.8,
    "agree": 1,
-   "md": 0.79
+   "md": 0.76
+  },
+  {
+   "stat": "reb",
+   "player": "Aday Mara",
+   "team": "OKC",
+   "opp": "MIA",
+   "time": "03:00",
+   "d": "2027-01-01",
+   "avg": 7.8,
+   "l5": 8.2,
+   "abs": "Ajay Mitchell, Chet Holmgren, Jalen Williams",
+   "Χρονοσειρά": 8.3,
+   "Feedforward": 9.3,
+   "GNN": 8.4,
+   "agree": 1,
+   "md": 0.72
   },
   {
    "stat": "pts",
-   "player": "Yaxel Lendeborg",
-   "team": "GS",
-   "opp": "HOU",
-   "time": "05:00",
-   "d": "2026-12-31",
-   "avg": 18.4,
-   "l5": 16.2,
-   "abs": "De'Anthony Melton, Stephen Curry",
-   "Χρονοσειρά": 18.9,
-   "Feedforward": 19.9,
-   "GNN": 21.7,
+   "player": "Jared McCain",
+   "team": "OKC",
+   "opp": "MIA",
+   "time": "03:00",
+   "d": "2027-01-01",
+   "avg": 16.4,
+   "l5": 22.6,
+   "abs": "Ajay Mitchell, Chet Holmgren, Jalen Williams",
+   "Χρονοσειρά": 18.5,
+   "Feedforward": 18.9,
+   "GNN": 16.7,
    "agree": 1,
-   "md": 0.69
+   "md": 0.66
   }
  ]
 }
