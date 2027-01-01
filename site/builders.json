@@ -1,1913 +1,2174 @@
 {
- "updated": "2026-12-31 22:45",
- "inj_at": "2026-12-31 12:32",
+ "updated": "2027-01-01 22:50",
+ "inj_at": "2027-01-01 12:59",
  "checked": true,
- "night": "2026-12-31",
+ "night": "2027-01-01",
  "games": {
-  "NBA|2026-12-31|MIN|DEN": {
-   "gc": 401910230,
-   "tm": "23:00",
-   "hn": "Minnesota Timberwolves",
-   "an": "Denver Nuggets",
+  "NBA|2027-01-02|WSH|SA": {
+   "gc": 401910235,
+   "tm": "00:00",
+   "hn": "Washington Wizards",
+   "an": "San Antonio Spurs",
    "out": [
-    "Joan Beringer",
-    "Terrence Shannon Jr.",
-    "Bones Hyland",
-    "Jaylen Clark",
-    "Jonathan Kuminga",
-    "Trevon Brazile",
-    "Rui Hachimura",
-    "Spencer Jones",
-    "Derrick Jones Jr."
+    "Kyshawn George",
+    "Anthony Davis",
+    "Keldon Johnson",
+    "De'Aaron Fox",
+    "Julian Champagnie",
+    "Stephon Castle"
    ],
    "p2k": {
-    "id": "NBA_401910230",
-    "p": 0.5862,
-    "p0": 0.5873,
-    "h": 112.4,
-    "a": 108.8,
+    "id": "NBA_401910235",
+    "p": 0.1938,
+    "p0": 0.2022,
+    "h": 100.2,
+    "a": 114.4,
+    "n": 1000000,
+    "tot": [
+     189,
+     241
+    ],
+    "pl": [
+     {
+      "n": "Victor Wembanyama",
+      "t": "SA",
+      "pts": 34.13,
+      "reb": 13.72,
+      "ast": 2.82,
+      "fg3": 2.56
+     },
+     {
+      "n": "Dylan Harper",
+      "t": "SA",
+      "pts": 23.28,
+      "reb": 5.85,
+      "ast": 5.8,
+      "fg3": 1.82
+     },
+     {
+      "n": "AJ Dybantsa",
+      "t": "WSH",
+      "pts": 18.36,
+      "reb": 7.15,
+      "ast": 2.97,
+      "fg3": 1.33
+     },
+     {
+      "n": "Trae Young",
+      "t": "WSH",
+      "pts": 17.83,
+      "reb": 3.29,
+      "ast": 7.55,
+      "fg3": 2.63
+     },
+     {
+      "n": "Devin Vassell",
+      "t": "SA",
+      "pts": 15.34,
+      "reb": 4.86,
+      "ast": 4.08,
+      "fg3": 2.35
+     },
+     {
+      "n": "Alex Sarr",
+      "t": "WSH",
+      "pts": 13.43,
+      "reb": 6.6,
+      "ast": 1.61,
+      "fg3": 1.8
+     },
+     {
+      "n": "Tobias Harris",
+      "t": "SA",
+      "pts": 11.91,
+      "reb": 6.87,
+      "ast": 2.43,
+      "fg3": 1.3
+     },
+     {
+      "n": "Tre Johnson",
+      "t": "WSH",
+      "pts": 11.02,
+      "reb": 2.34,
+      "ast": 1.39,
+      "fg3": 2.16
+     },
+     {
+      "n": "Will Riley",
+      "t": "WSH",
+      "pts": 10.29,
+      "reb": 3.29,
+      "ast": 1.63,
+      "fg3": 1.29
+     },
+     {
+      "n": "Carter Bryant",
+      "t": "SA",
+      "pts": 9.27,
+      "reb": 4.3,
+      "ast": 1.79,
+      "fg3": 1.93
+     },
+     {
+      "n": "Bilal Coulibaly",
+      "t": "WSH",
+      "pts": 7.2,
+      "reb": 3.39,
+      "ast": 1.2,
+      "fg3": 1.11
+     },
+     {
+      "n": "John Ukomadu",
+      "t": "WSH",
+      "pts": 6.46,
+      "reb": 3.79,
+      "ast": 1.31,
+      "fg3": 0.9
+     },
+     {
+      "n": "Bub Carrington",
+      "t": "WSH",
+      "pts": 5.34,
+      "reb": 1.97,
+      "ast": 1.7,
+      "fg3": 1.19
+     },
+     {
+      "n": "Ja'Kobi Gillespie",
+      "t": "SA",
+      "pts": 5.04,
+      "reb": 1.61,
+      "ast": 2.26,
+      "fg3": 1.11
+     },
+     {
+      "n": "Harrison Barnes",
+      "t": "SA",
+      "pts": 4.83,
+      "reb": 1.62,
+      "ast": 1.32,
+      "fg3": 0.9
+     },
+     {
+      "n": "Deandre Ayton",
+      "t": "WSH",
+      "pts": 3.97,
+      "reb": 4.33,
+      "ast": 0.84,
+      "fg3": 0.05
+     },
+     {
+      "n": "Luke Kornet",
+      "t": "SA",
+      "pts": 3.91,
+      "reb": 3.89,
+      "ast": 1.5,
+      "fg3": 0.05
+     },
+     {
+      "n": "Tarris Reed Jr.",
+      "t": "SA",
+      "pts": 3.5,
+      "reb": 3.95,
+      "ast": 0.85,
+      "fg3": 0.06
+     },
+     {
+      "n": "Khris Middleton",
+      "t": "WSH",
+      "pts": 3.41,
+      "reb": 1.75,
+      "ast": 0.95,
+      "fg3": 0.54
+     },
+     {
+      "n": "Jordan McLaughlin",
+      "t": "SA",
+      "pts": 3.15,
+      "reb": 1.96,
+      "ast": 1.91,
+      "fg3": 0.35
+     },
+     {
+      "n": "Tre Mann",
+      "t": "WSH",
+      "pts": 2.85,
+      "reb": 1.16,
+      "ast": 0.8,
+      "fg3": 0.44
+     }
+    ]
+   },
+   "doubt": [
+    "Will Riley",
+    "Alex Sarr"
+   ],
+   "sc": [
+    {
+     "k": "fav",
+     "title": "Το φαβορί επιβάλλεται",
+     "win": "SA",
+     "wn": "San Antonio Spurs",
+     "pw": 0.809,
+     "legs": [
+      {
+       "pid": "ESPN5104157",
+       "n": "Victor Wembanyama",
+       "t": "SA",
+       "s": "pts",
+       "line": 30,
+       "p": 0.634,
+       "mu": 33.7,
+       "h": 5,
+       "of": 10
+      },
+      {
+       "pid": "ESPN5104157",
+       "n": "Victor Wembanyama",
+       "t": "SA",
+       "s": "reb",
+       "line": 14,
+       "p": 0.487,
+       "mu": 13.6,
+       "h": 4,
+       "of": 10
+      },
+      {
+       "pid": "ESPN5037871",
+       "n": "Dylan Harper",
+       "t": "SA",
+       "s": "pts",
+       "line": 15,
+       "p": 0.682,
+       "mu": 18.7,
+       "h": 6,
+       "of": 10
+      },
+      {
+       "pid": "ESPN5037871",
+       "n": "Dylan Harper",
+       "t": "SA",
+       "s": "ast",
+       "line": 6,
+       "p": 0.567,
+       "mu": 6.2,
+       "h": 8,
+       "of": 10
+      },
+      {
+       "pid": "ESPN6440",
+       "n": "Tobias Harris",
+       "t": "SA",
+       "s": "reb",
+       "line": 6,
+       "p": 0.668,
+       "mu": 7.0,
+       "h": 6,
+       "of": 9
+      },
+      {
+       "pid": "ESPN4277905",
+       "n": "Trae Young",
+       "t": "WSH",
+       "s": "ast",
+       "line": 10,
+       "p": 0.456,
+       "mu": 9.4,
+       "h": 5,
+       "of": 10
+      }
+     ],
+     "p": 0.0367,
+     "fair": 27.2,
+     "t": "Από το Σαν Αντόνιο λείπουν Κασλ και Τζούλιαν Σαμπανί (ξεκούραση, δεύτερο ματς σε δύο μέρες), Φοξ και Κέλντον Τζόνσον. Από την Ουάσινγκτον λείπουν Κισόν Τζορτζ και ο Άντονι Ντέιβις, που ανταλλάχθηκε, ενώ Σαρ και Ράιλι είναι αμφίβολοι."
+    },
+    {
+     "k": "duel",
+     "title": "Μονομαχία των σταρ",
+     "win": null,
+     "wn": null,
+     "pw": null,
+     "legs": [
+      {
+       "pid": "ESPN5104157",
+       "n": "Victor Wembanyama",
+       "t": "SA",
+       "s": "pts",
+       "line": 30,
+       "p": 0.634,
+       "mu": 33.7,
+       "h": 5,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4277905",
+       "n": "Trae Young",
+       "t": "WSH",
+       "s": "ast",
+       "line": 10,
+       "p": 0.456,
+       "mu": 9.4,
+       "h": 5,
+       "of": 10
+      },
+      {
+       "pid": "ESPN5104157",
+       "n": "Victor Wembanyama",
+       "t": "SA",
+       "s": "reb",
+       "line": 14,
+       "p": 0.487,
+       "mu": 13.6,
+       "h": 4,
+       "of": 10
+      },
+      {
+       "pid": "ESPN5142718",
+       "n": "AJ Dybantsa",
+       "t": "WSH",
+       "s": "pts",
+       "line": 15,
+       "p": 0.649,
+       "mu": 18.0,
+       "h": 7,
+       "of": 10
+      },
+      {
+       "pid": "ESPN5037871",
+       "n": "Dylan Harper",
+       "t": "SA",
+       "s": "pts",
+       "line": 15,
+       "p": 0.682,
+       "mu": 18.7,
+       "h": 6,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4277905",
+       "n": "Trae Young",
+       "t": "WSH",
+       "s": "pts",
+       "line": 15,
+       "p": 0.616,
+       "mu": 17.4,
+       "h": 7,
+       "of": 10
+      }
+     ],
+     "p": 0.0454,
+     "fair": 22.0,
+     "t": "Από το Σαν Αντόνιο λείπουν Κασλ και Τζούλιαν Σαμπανί (ξεκούραση, δεύτερο ματς σε δύο μέρες), Φοξ και Κέλντον Τζόνσον. Από την Ουάσινγκτον λείπουν Κισόν Τζορτζ και ο Άντονι Ντέιβις, που ανταλλάχθηκε, ενώ Σαρ και Ράιλι είναι αμφίβολοι."
+    },
+    {
+     "k": "dog",
+     "title": "Ανατροπή",
+     "win": "WSH",
+     "wn": "Washington Wizards",
+     "pw": 0.191,
+     "legs": [
+      {
+       "pid": "ESPN4277905",
+       "n": "Trae Young",
+       "t": "WSH",
+       "s": "ast",
+       "line": 10,
+       "p": 0.456,
+       "mu": 9.4,
+       "h": 5,
+       "of": 10
+      },
+      {
+       "pid": "ESPN5142718",
+       "n": "AJ Dybantsa",
+       "t": "WSH",
+       "s": "pts",
+       "line": 15,
+       "p": 0.649,
+       "mu": 18.0,
+       "h": 7,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4277905",
+       "n": "Trae Young",
+       "t": "WSH",
+       "s": "pts",
+       "line": 15,
+       "p": 0.616,
+       "mu": 17.4,
+       "h": 7,
+       "of": 10
+      }
+     ],
+     "p": 0.0522,
+     "fair": 19.2,
+     "t": "Από το Σαν Αντόνιο λείπουν Κασλ και Τζούλιαν Σαμπανί (ξεκούραση, δεύτερο ματς σε δύο μέρες), Φοξ και Κέλντον Τζόνσον. Από την Ουάσινγκτον λείπουν Κισόν Τζορτζ και ο Άντονι Ντέιβις, που ανταλλάχθηκε, ενώ Σαρ και Ράιλι είναι αμφίβολοι."
+    }
+   ]
+  },
+  "NBA|2027-01-02|DET|ORL": {
+   "gc": 401910236,
+   "tm": "02:30",
+   "hn": "Detroit Pistons",
+   "an": "Orlando Magic",
+   "out": [
+    "Cade Cunningham",
+    "John Collins",
+    "Franz Wagner",
+    "Goga Bitadze"
+   ],
+   "p2k": {
+    "id": "NBA_401910236",
+    "p": 0.5578,
+    "p0": 0.5547,
+    "h": 106.6,
+    "a": 104.2,
+    "n": 1000000,
+    "tot": [
+     185,
+     237
+    ],
+    "pl": [
+     {
+      "n": "Desmond Bane",
+      "t": "ORL",
+      "pts": 17.34,
+      "reb": 3.2,
+      "ast": 2.75,
+      "fg3": 3.3
+     },
+     {
+      "n": "Jalen Suggs",
+      "t": "ORL",
+      "pts": 14.92,
+      "reb": 5.42,
+      "ast": 5.04,
+      "fg3": 1.99
+     },
+     {
+      "n": "Isaiah Joe",
+      "t": "DET",
+      "pts": 14.88,
+      "reb": 2.93,
+      "ast": 3.24,
+      "fg3": 2.8
+     },
+     {
+      "n": "Tristan da Silva",
+      "t": "ORL",
+      "pts": 14.62,
+      "reb": 4.22,
+      "ast": 1.57,
+      "fg3": 3.19
+     },
+     {
+      "n": "Daniss Jenkins",
+      "t": "DET",
+      "pts": 14.49,
+      "reb": 3.3,
+      "ast": 4.34,
+      "fg3": 2.3
+     },
+     {
+      "n": "Anthony Black",
+      "t": "ORL",
+      "pts": 13.24,
+      "reb": 5.32,
+      "ast": 4.32,
+      "fg3": 1.44
+     },
+     {
+      "n": "Duncan Robinson",
+      "t": "DET",
+      "pts": 13.15,
+      "reb": 2.51,
+      "ast": 2.23,
+      "fg3": 2.88
+     },
+     {
+      "n": "Kevin Huerter",
+      "t": "DET",
+      "pts": 10.82,
+      "reb": 3.16,
+      "ast": 3.11,
+      "fg3": 1.61
+     },
+     {
+      "n": "Kevin Porter Jr.",
+      "t": "ORL",
+      "pts": 10.82,
+      "reb": 3.5,
+      "ast": 2.67,
+      "fg3": 0.81
+     },
+     {
+      "n": "Ausar Thompson",
+      "t": "DET",
+      "pts": 10.19,
+      "reb": 7.62,
+      "ast": 5.04,
+      "fg3": 0.1
+     },
+     {
+      "n": "Wendell Carter Jr.",
+      "t": "ORL",
+      "pts": 10.15,
+      "reb": 7.55,
+      "ast": 1.85,
+      "fg3": 1.0
+     },
+     {
+      "n": "Nikola Vucevic",
+      "t": "ORL",
+      "pts": 9.51,
+      "reb": 7.32,
+      "ast": 2.53,
+      "fg3": 1.31
+     },
+     {
+      "n": "Jalen Duren",
+      "t": "DET",
+      "pts": 9.18,
+      "reb": 5.8,
+      "ast": 1.91,
+      "fg3": 0.34
+     },
+     {
+      "n": "Paul Reed",
+      "t": "DET",
+      "pts": 8.8,
+      "reb": 5.66,
+      "ast": 1.66,
+      "fg3": 0.32
+     },
+     {
+      "n": "Ebuka Okorie",
+      "t": "DET",
+      "pts": 8.72,
+      "reb": 1.41,
+      "ast": 1.75,
+      "fg3": 0.8
+     },
+     {
+      "n": "Ronald Holland II",
+      "t": "DET",
+      "pts": 8.01,
+      "reb": 3.63,
+      "ast": 1.46,
+      "fg3": 0.69
+     },
+     {
+      "n": "Jamal Cain",
+      "t": "ORL",
+      "pts": 4.78,
+      "reb": 2.55,
+      "ast": 0.59,
+      "fg3": 0.69
+     },
+     {
+      "n": "Elijah Harkless",
+      "t": "DET",
+      "pts": 4.17,
+      "reb": 1.61,
+      "ast": 2.53,
+      "fg3": 0.45
+     },
+     {
+      "n": "Tolu Smith",
+      "t": "DET",
+      "pts": 4.16,
+      "reb": 4.97,
+      "ast": 1.22,
+      "fg3": 0.05
+     },
+     {
+      "n": "Jevon Carter",
+      "t": "ORL",
+      "pts": 3.49,
+      "reb": 1.13,
+      "ast": 1.2,
+      "fg3": 0.78
+     },
+     {
+      "n": "Colin Castleton",
+      "t": "ORL",
+      "pts": 2.75,
+      "reb": 1.57,
+      "ast": 0.69,
+      "fg3": 0.06
+     },
+     {
+      "n": "Jase Richardson",
+      "t": "ORL",
+      "pts": 2.58,
+      "reb": 0.69,
+      "ast": 0.85,
+      "fg3": 0.28
+     }
+    ]
+   },
+   "doubt": [],
+   "sc": [
+    {
+     "k": "fav",
+     "title": "Το φαβορί επιβάλλεται",
+     "win": "DET",
+     "wn": "Detroit Pistons",
+     "pw": 0.692,
+     "legs": [
+      {
+       "pid": "ESPN3157465",
+       "n": "Duncan Robinson",
+       "t": "DET",
+       "s": "fg3",
+       "line": 3,
+       "p": 0.615,
+       "mu": 3.3,
+       "h": 8,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4395702",
+       "n": "Isaiah Joe",
+       "t": "DET",
+       "s": "fg3",
+       "line": 3,
+       "p": 0.475,
+       "mu": 2.6,
+       "h": 4,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4684742",
+       "n": "Ausar Thompson",
+       "t": "DET",
+       "s": "reb",
+       "line": 8,
+       "p": 0.508,
+       "mu": 7.8,
+       "h": 7,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4684742",
+       "n": "Ausar Thompson",
+       "t": "DET",
+       "s": "ast",
+       "line": 6,
+       "p": 0.518,
+       "mu": 5.9,
+       "h": 4,
+       "of": 10
+      },
+      {
+       "pid": "ESPN5107199",
+       "n": "Daniss Jenkins",
+       "t": "DET",
+       "s": "fg3",
+       "line": 2,
+       "p": 0.674,
+       "mu": 2.4,
+       "h": 8,
+       "of": 10
+      }
+     ],
+     "p": 0.0473,
+     "fair": 21.1,
+     "t": "Από το Ντιτρόιτ λείπουν Κέιντ Κάνιγχαμ, Κόλινς και Πρινς. Από το Ορλάντο λείπουν Μπανκέρο, Φραντς Βάγκνερ, Μπιτάτζε, Άιζακ και Πέντα."
+    },
+    {
+     "k": "duel",
+     "title": "Μονομαχία των σταρ",
+     "win": null,
+     "wn": null,
+     "pw": null,
+     "legs": [
+      {
+       "pid": "ESPN3157465",
+       "n": "Duncan Robinson",
+       "t": "DET",
+       "s": "fg3",
+       "line": 3,
+       "p": 0.615,
+       "mu": 3.3,
+       "h": 8,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4066320",
+       "n": "Desmond Bane",
+       "t": "ORL",
+       "s": "fg3",
+       "line": 3,
+       "p": 0.649,
+       "mu": 3.5,
+       "h": 8,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4395702",
+       "n": "Isaiah Joe",
+       "t": "DET",
+       "s": "fg3",
+       "line": 3,
+       "p": 0.475,
+       "mu": 2.6,
+       "h": 4,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4684742",
+       "n": "Ausar Thompson",
+       "t": "DET",
+       "s": "reb",
+       "line": 8,
+       "p": 0.508,
+       "mu": 7.8,
+       "h": 7,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4702382",
+       "n": "Tristan da Silva",
+       "t": "ORL",
+       "s": "fg3",
+       "line": 3,
+       "p": 0.49,
+       "mu": 2.7,
+       "h": 6,
+       "of": 10
+      }
+     ],
+     "p": 0.0454,
+     "fair": 22.0,
+     "t": "Από το Ντιτρόιτ λείπουν Κέιντ Κάνιγχαμ, Κόλινς και Πρινς. Από το Ορλάντο λείπουν Μπανκέρο, Φραντς Βάγκνερ, Μπιτάτζε, Άιζακ και Πέντα."
+    },
+    {
+     "k": "dog",
+     "title": "Ανατροπή",
+     "win": "ORL",
+     "wn": "Orlando Magic",
+     "pw": 0.308,
+     "legs": [
+      {
+       "pid": "ESPN4066320",
+       "n": "Desmond Bane",
+       "t": "ORL",
+       "s": "fg3",
+       "line": 3,
+       "p": 0.649,
+       "mu": 3.5,
+       "h": 8,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4702382",
+       "n": "Tristan da Silva",
+       "t": "ORL",
+       "s": "fg3",
+       "line": 3,
+       "p": 0.49,
+       "mu": 2.7,
+       "h": 6,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4277847",
+       "n": "Wendell Carter Jr.",
+       "t": "ORL",
+       "s": "reb",
+       "line": 8,
+       "p": 0.452,
+       "mu": 7.4,
+       "h": 5,
+       "of": 10
+      }
+     ],
+     "p": 0.054,
+     "fair": 18.5,
+     "t": "Από το Ντιτρόιτ λείπουν Κέιντ Κάνιγχαμ, Κόλινς και Πρινς. Από το Ορλάντο λείπουν Μπανκέρο, Φραντς Βάγκνερ, Μπιτάτζε, Άιζακ και Πέντα."
+    }
+   ]
+  },
+  "NBA|2027-01-02|TOR|LAC": {
+   "gc": 401910237,
+   "tm": "02:30",
+   "hn": "Toronto Raptors",
+   "an": "LA Clippers",
+   "out": [
+    "Scottie Barnes",
+    "Darius Garland"
+   ],
+   "p2k": {
+    "id": "NBA_401910237",
+    "p": 0.5771,
+    "p0": 0.5803,
+    "h": 113.2,
+    "a": 110.0,
     "n": 1000000,
     "tot": [
      197,
+     249
+    ],
+    "pl": [
+     {
+      "n": "RJ Barrett",
+      "t": "TOR",
+      "pts": 20.8,
+      "reb": 5.59,
+      "ast": 3.72,
+      "fg3": 1.68
+     },
+     {
+      "n": "Immanuel Quickley",
+      "t": "TOR",
+      "pts": 17.43,
+      "reb": 3.7,
+      "ast": 6.15,
+      "fg3": 2.4
+     },
+     {
+      "n": "Brandon Ingram",
+      "t": "LAC",
+      "pts": 16.34,
+      "reb": 4.03,
+      "ast": 3.24,
+      "fg3": 1.36
+     },
+     {
+      "n": "Keaton Wagler",
+      "t": "LAC",
+      "pts": 13.27,
+      "reb": 3.51,
+      "ast": 2.56,
+      "fg3": 1.64
+     },
+     {
+      "n": "Collin Murray-Boyles",
+      "t": "TOR",
+      "pts": 12.6,
+      "reb": 6.5,
+      "ast": 2.74,
+      "fg3": 0.57
+     },
+     {
+      "n": "Brook Lopez",
+      "t": "LAC",
+      "pts": 11.82,
+      "reb": 4.56,
+      "ast": 1.56,
+      "fg3": 1.76
+     },
+     {
+      "n": "Jakob Poeltl",
+      "t": "TOR",
+      "pts": 11.74,
+      "reb": 6.89,
+      "ast": 1.8,
+      "fg3": 0.04
+     },
+     {
+      "n": "Aaron Gordon",
+      "t": "LAC",
+      "pts": 11.61,
+      "reb": 5.06,
+      "ast": 2.55,
+      "fg3": 1.12
+     },
+     {
+      "n": "Max Strus",
+      "t": "LAC",
+      "pts": 11.08,
+      "reb": 4.86,
+      "ast": 2.71,
+      "fg3": 2.43
+     },
+     {
+      "n": "Ja'Kobe Walter",
+      "t": "TOR",
+      "pts": 10.67,
+      "reb": 3.36,
+      "ast": 1.94,
+      "fg3": 2.0
+     },
+     {
+      "n": "Jamison Battle",
+      "t": "TOR",
+      "pts": 10.2,
+      "reb": 3.97,
+      "ast": 0.78,
+      "fg3": 2.12
+     },
+     {
+      "n": "Baba Miller",
+      "t": "LAC",
+      "pts": 9.99,
+      "reb": 4.95,
+      "ast": 2.13,
+      "fg3": 0.74
+     },
+     {
+      "n": "Jamal Shead",
+      "t": "TOR",
+      "pts": 9.54,
+      "reb": 2.37,
+      "ast": 5.82,
+      "fg3": 1.11
+     },
+     {
+      "n": "Kobe Sanders",
+      "t": "LAC",
+      "pts": 8.85,
+      "reb": 2.56,
+      "ast": 1.78,
+      "fg3": 1.64
+     },
+     {
+      "n": "Allen Graves",
+      "t": "TOR",
+      "pts": 7.48,
+      "reb": 4.69,
+      "ast": 0.9,
+      "fg3": 1.02
+     },
+     {
+      "n": "Gradey Dick",
+      "t": "LAC",
+      "pts": 7.18,
+      "reb": 3.28,
+      "ast": 1.33,
+      "fg3": 0.77
+     },
+     {
+      "n": "Yanic Konan Niederhauser",
+      "t": "LAC",
+      "pts": 7.06,
+      "reb": 4.1,
+      "ast": 0.7,
+      "fg3": 0.25
+     },
+     {
+      "n": "Jalen Pickett",
+      "t": "LAC",
+      "pts": 6.94,
+      "reb": 1.76,
+      "ast": 3.43,
+      "fg3": 1.09
+     },
+     {
+      "n": "Isaiah Jackson",
+      "t": "LAC",
+      "pts": 5.87,
+      "reb": 3.43,
+      "ast": 1.24,
+      "fg3": 0.16
+     },
+     {
+      "n": "Alijah Martin",
+      "t": "TOR",
+      "pts": 5.29,
+      "reb": 2.46,
+      "ast": 0.98,
+      "fg3": 0.76
+     },
+     {
+      "n": "Nate Bittle",
+      "t": "TOR",
+      "pts": 4.3,
+      "reb": 1.81,
+      "ast": 0.65,
+      "fg3": 0.79
+     },
+     {
+      "n": "Malachi Smith",
+      "t": "TOR",
+      "pts": 3.17,
+      "reb": 1.04,
+      "ast": 0.93,
+      "fg3": 0.41
+     }
+    ]
+   },
+   "doubt": [
+    "Immanuel Quickley",
+    "Jakob Poeltl",
+    "Baba Miller"
+   ],
+   "sc": [
+    {
+     "k": "fav",
+     "title": "Το φαβορί επιβάλλεται",
+     "win": "TOR",
+     "wn": "Toronto Raptors",
+     "pw": 0.771,
+     "legs": [
+      {
+       "pid": "ESPN4395625",
+       "n": "RJ Barrett",
+       "t": "TOR",
+       "s": "pts",
+       "line": 20,
+       "p": 0.498,
+       "mu": 20.3,
+       "h": 3,
+       "of": 10
+      },
+      {
+       "pid": "ESPN5093267",
+       "n": "Collin Murray-Boyles",
+       "t": "TOR",
+       "s": "reb",
+       "line": 6,
+       "p": 0.642,
+       "mu": 6.8,
+       "h": 7,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4432241",
+       "n": "Jamal Shead",
+       "t": "TOR",
+       "s": "ast",
+       "line": 6,
+       "p": 0.43,
+       "mu": 5.3,
+       "h": 3,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4431893",
+       "n": "Jamison Battle",
+       "t": "TOR",
+       "s": "fg3",
+       "line": 2,
+       "p": 0.587,
+       "mu": 2.1,
+       "h": 7,
+       "of": 10
+      },
+      {
+       "pid": "ESPN5093267",
+       "n": "Collin Murray-Boyles",
+       "t": "TOR",
+       "s": "pts",
+       "line": 10,
+       "p": 0.666,
+       "mu": 12.8,
+       "h": 8,
+       "of": 10
+      }
+     ],
+     "p": 0.0539,
+     "fair": 18.6,
+     "t": "Από τους Κλίπερς λείπει ο Ντάριους Γκάρλαντ (αστράγαλος, έπαιξε χθες). Από το Τορόντο λείπουν Σκότι Μπαρνς και Καουάι Λέοναρντ, ενώ Κουίκλι και Πέρτλ είναι αμφίβολοι."
+    },
+    {
+     "k": "duel",
+     "title": "Μονομαχία των σταρ",
+     "win": null,
+     "wn": null,
+     "pw": null,
+     "legs": [
+      {
+       "pid": "ESPN4395625",
+       "n": "RJ Barrett",
+       "t": "TOR",
+       "s": "pts",
+       "line": 20,
+       "p": 0.498,
+       "mu": 20.3,
+       "h": 3,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4065778",
+       "n": "Max Strus",
+       "t": "LAC",
+       "s": "fg3",
+       "line": 2,
+       "p": 0.611,
+       "mu": 2.2,
+       "h": 5,
+       "of": 10
+      },
+      {
+       "pid": "ESPN5093267",
+       "n": "Collin Murray-Boyles",
+       "t": "TOR",
+       "s": "reb",
+       "line": 6,
+       "p": 0.642,
+       "mu": 6.8,
+       "h": 7,
+       "of": 10
+      },
+      {
+       "pid": "ESPN3913176",
+       "n": "Brandon Ingram",
+       "t": "LAC",
+       "s": "pts",
+       "line": 15,
+       "p": 0.422,
+       "mu": 14.1,
+       "h": 5,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4432241",
+       "n": "Jamal Shead",
+       "t": "TOR",
+       "s": "ast",
+       "line": 6,
+       "p": 0.43,
+       "mu": 5.3,
+       "h": 3,
+       "of": 10
+      }
+     ],
+     "p": 0.0365,
+     "fair": 27.4,
+     "t": "Από τους Κλίπερς λείπει ο Ντάριους Γκάρλαντ (αστράγαλος, έπαιξε χθες). Από το Τορόντο λείπουν Σκότι Μπαρνς και Καουάι Λέοναρντ, ενώ Κουίκλι και Πέρτλ είναι αμφίβολοι."
+    },
+    {
+     "k": "dog",
+     "title": "Ανατροπή",
+     "win": "LAC",
+     "wn": "LA Clippers",
+     "pw": 0.229,
+     "legs": [
+      {
+       "pid": "ESPN4065778",
+       "n": "Max Strus",
+       "t": "LAC",
+       "s": "fg3",
+       "line": 2,
+       "p": 0.611,
+       "mu": 2.2,
+       "h": 5,
+       "of": 10
+      },
+      {
+       "pid": "ESPN3913176",
+       "n": "Brandon Ingram",
+       "t": "LAC",
+       "s": "pts",
+       "line": 15,
+       "p": 0.422,
+       "mu": 14.1,
+       "h": 5,
+       "of": 10
+      },
+      {
+       "pid": "ESPN3448",
+       "n": "Brook Lopez",
+       "t": "LAC",
+       "s": "fg3",
+       "line": 2,
+       "p": 0.58,
+       "mu": 2.0,
+       "h": 5,
+       "of": 10
+      }
+     ],
+     "p": 0.0454,
+     "fair": 22.0,
+     "t": "Από τους Κλίπερς λείπει ο Ντάριους Γκάρλαντ (αστράγαλος, έπαιξε χθες). Από το Τορόντο λείπουν Σκότι Μπαρνς και Καουάι Λέοναρντ, ενώ Κουίκλι και Πέρτλ είναι αμφίβολοι."
+    }
+   ]
+  },
+  "NBA|2027-01-02|MIL|PHI": {
+   "gc": 401910238,
+   "tm": "03:00",
+   "hn": "Milwaukee Bucks",
+   "an": "Philadelphia 76ers",
+   "out": [
+    "Myles Turner",
+    "Jaime Jaquez Jr.",
+    "Kyle Kuzma"
+   ],
+   "p2k": {
+    "id": "NBA_401910238",
+    "p": 0.3695,
+    "p0": 0.3835,
+    "h": 108.0,
+    "a": 113.5,
+    "n": 1000000,
+    "tot": [
+     196,
+     247
+    ],
+    "pl": [
+     {
+      "n": "Tyrese Maxey",
+      "t": "PHI",
+      "pts": 20.0,
+      "reb": 3.17,
+      "ast": 4.39,
+      "fg3": 1.93
+     },
+     {
+      "n": "Tyler Herro",
+      "t": "MIL",
+      "pts": 17.67,
+      "reb": 3.93,
+      "ast": 3.78,
+      "fg3": 2.57
+     },
+     {
+      "n": "Jaylen Brown",
+      "t": "PHI",
+      "pts": 16.73,
+      "reb": 4.6,
+      "ast": 2.68,
+      "fg3": 1.28
+     },
+     {
+      "n": "Joel Embiid",
+      "t": "PHI",
+      "pts": 16.58,
+      "reb": 7.47,
+      "ast": 3.65,
+      "fg3": 0.74
+     },
+     {
+      "n": "Kel'el Ware",
+      "t": "MIL",
+      "pts": 15.79,
+      "reb": 9.55,
+      "ast": 1.97,
+      "fg3": 1.44
+     },
+     {
+      "n": "Brayden Burries",
+      "t": "MIL",
+      "pts": 15.4,
+      "reb": 5.7,
+      "ast": 3.15,
+      "fg3": 1.69
+     },
+     {
+      "n": "LeBron James",
+      "t": "PHI",
+      "pts": 14.87,
+      "reb": 5.77,
+      "ast": 5.68,
+      "fg3": 1.56
+     },
+     {
+      "n": "Ryan Rollins",
+      "t": "MIL",
+      "pts": 14.77,
+      "reb": 4.18,
+      "ast": 4.09,
+      "fg3": 1.99
+     },
+     {
+      "n": "VJ Edgecombe",
+      "t": "PHI",
+      "pts": 11.83,
+      "reb": 4.35,
+      "ast": 3.93,
+      "fg3": 1.39
+     },
+     {
+      "n": "AJ Green",
+      "t": "MIL",
+      "pts": 9.86,
+      "reb": 2.88,
+      "ast": 1.92,
+      "fg3": 2.72
+     },
+     {
+      "n": "Anfernee Simons",
+      "t": "PHI",
+      "pts": 9.16,
+      "reb": 1.74,
+      "ast": 1.36,
+      "fg3": 1.97
+     },
+     {
+      "n": "Dominick Barlow",
+      "t": "PHI",
+      "pts": 8.14,
+      "reb": 3.7,
+      "ast": 1.16,
+      "fg3": 0.31
+     },
+     {
+      "n": "Kasparas Jakucionis",
+      "t": "MIL",
+      "pts": 8.0,
+      "reb": 2.66,
+      "ast": 2.54,
+      "fg3": 1.14
+     },
+     {
+      "n": "Nate Ament",
+      "t": "MIL",
+      "pts": 7.93,
+      "reb": 3.38,
+      "ast": 0.99,
+      "fg3": 1.0
+     },
+     {
+      "n": "Ousmane Dieng",
+      "t": "MIL",
+      "pts": 7.4,
+      "reb": 3.45,
+      "ast": 4.14,
+      "fg3": 1.05
+     },
+     {
+      "n": "Pete Nance",
+      "t": "MIL",
+      "pts": 5.49,
+      "reb": 2.76,
+      "ast": 1.62,
+      "fg3": 1.09
+     },
+     {
+      "n": "Kentavious Caldwell-Pope",
+      "t": "PHI",
+      "pts": 4.83,
+      "reb": 1.86,
+      "ast": 1.19,
+      "fg3": 0.96
+     },
+     {
+      "n": "Dean Wade",
+      "t": "PHI",
+      "pts": 4.07,
+      "reb": 3.47,
+      "ast": 1.65,
+      "fg3": 0.86
+     },
+     {
+      "n": "Jabari Walker",
+      "t": "PHI",
+      "pts": 3.66,
+      "reb": 2.46,
+      "ast": 0.64,
+      "fg3": 0.47
+     },
+     {
+      "n": "Adem Bona",
+      "t": "PHI",
+      "pts": 3.64,
+      "reb": 4.18,
+      "ast": 0.73,
+      "fg3": 0.07
+     },
+     {
+      "n": "Caris LeVert",
+      "t": "MIL",
+      "pts": 3.5,
+      "reb": 1.72,
+      "ast": 1.12,
+      "fg3": 0.35
+     },
+     {
+      "n": "Jericho Sims",
+      "t": "MIL",
+      "pts": 2.19,
+      "reb": 2.37,
+      "ast": 1.16,
+      "fg3": 0.06
+     }
+    ]
+   },
+   "doubt": [
+    "Ryan Rollins",
+    "VJ Edgecombe",
+    "Kentavious Caldwell-Pope"
+   ],
+   "sc": [
+    {
+     "k": "fav",
+     "title": "Το φαβορί επιβάλλεται",
+     "win": "PHI",
+     "wn": "Philadelphia 76ers",
+     "pw": 0.841,
+     "legs": [
+      {
+       "pid": "ESPN4431678",
+       "n": "Tyrese Maxey",
+       "t": "PHI",
+       "s": "pts",
+       "line": 20,
+       "p": 0.674,
+       "mu": 24.0,
+       "h": 5,
+       "of": 10
+      },
+      {
+       "pid": "ESPN3917376",
+       "n": "Jaylen Brown",
+       "t": "PHI",
+       "s": "pts",
+       "line": 20,
+       "p": 0.446,
+       "mu": 19.3,
+       "h": 6,
+       "of": 10
+      },
+      {
+       "pid": "ESPN3059318",
+       "n": "Joel Embiid",
+       "t": "PHI",
+       "s": "reb",
+       "line": 8,
+       "p": 0.59,
+       "mu": 8.5,
+       "h": 8,
+       "of": 10
+      },
+      {
+       "pid": "ESPN3059318",
+       "n": "Joel Embiid",
+       "t": "PHI",
+       "s": "pts",
+       "line": 15,
+       "p": 0.69,
+       "mu": 18.9,
+       "h": 6,
+       "of": 10
+      },
+      {
+       "pid": "ESPN1966",
+       "n": "LeBron James",
+       "t": "PHI",
+       "s": "ast",
+       "line": 6,
+       "p": 0.6,
+       "mu": 6.4,
+       "h": 7,
+       "of": 10
+      },
+      {
+       "pid": "ESPN1966",
+       "n": "LeBron James",
+       "t": "PHI",
+       "s": "pts",
+       "line": 15,
+       "p": 0.628,
+       "mu": 17.6,
+       "h": 8,
+       "of": 10
+      }
+     ],
+     "p": 0.0477,
+     "fair": 21.0,
+     "t": "Από το Μιλγουόκι λείπουν Τέρνερ, Κούζμα και Χάκεζ και είναι αμφίβολος ο Ρόλινς. Από τη Φιλαντέλφεια αμφίβολοι Έτζκομπ και Κάλντγουελ-Πόουπ· Εμπίντ και ΛεΜπρόν δεν είναι στη λίστα τραυματιών."
+    },
+    {
+     "k": "duel",
+     "title": "Μονομαχία των σταρ",
+     "win": null,
+     "wn": null,
+     "pw": null,
+     "legs": [
+      {
+       "pid": "ESPN4431678",
+       "n": "Tyrese Maxey",
+       "t": "PHI",
+       "s": "pts",
+       "line": 20,
+       "p": 0.674,
+       "mu": 24.0,
+       "h": 5,
+       "of": 10
+      },
+      {
+       "pid": "ESPN5105623",
+       "n": "Kel'el Ware",
+       "t": "MIL",
+       "s": "reb",
+       "line": 10,
+       "p": 0.482,
+       "mu": 9.6,
+       "h": 5,
+       "of": 10
+      },
+      {
+       "pid": "ESPN3917376",
+       "n": "Jaylen Brown",
+       "t": "PHI",
+       "s": "pts",
+       "line": 20,
+       "p": 0.446,
+       "mu": 19.3,
+       "h": 6,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4395725",
+       "n": "Tyler Herro",
+       "t": "MIL",
+       "s": "fg3",
+       "line": 3,
+       "p": 0.511,
+       "mu": 2.8,
+       "h": 7,
+       "of": 10
+      },
+      {
+       "pid": "ESPN3059318",
+       "n": "Joel Embiid",
+       "t": "PHI",
+       "s": "reb",
+       "line": 8,
+       "p": 0.59,
+       "mu": 8.5,
+       "h": 8,
+       "of": 10
+      }
+     ],
+     "p": 0.0418,
+     "fair": 23.9,
+     "t": "Από το Μιλγουόκι λείπουν Τέρνερ, Κούζμα και Χάκεζ και είναι αμφίβολος ο Ρόλινς. Από τη Φιλαντέλφεια αμφίβολοι Έτζκομπ και Κάλντγουελ-Πόουπ· Εμπίντ και ΛεΜπρόν δεν είναι στη λίστα τραυματιών."
+    }
+   ]
+  },
+  "NBA|2027-01-02|HOU|DAL": {
+   "gc": 401910239,
+   "tm": "03:30",
+   "hn": "Houston Rockets",
+   "an": "Dallas Mavericks",
+   "out": [
+    "P.J. Washington",
+    "Kyrie Irving",
+    "Caleb Martin",
+    "Daniel Gafford",
+    "Cooper Flagg"
+   ],
+   "p2k": {
+    "id": "NBA_401910239",
+    "p": 0.6489,
+    "p0": 0.6583,
+    "h": 113.7,
+    "a": 107.4,
+    "n": 1000000,
+    "tot": [
+     198,
+     245
+    ],
+    "pl": [
+     {
+      "n": "Alperen Sengun",
+      "t": "HOU",
+      "pts": 20.82,
+      "reb": 8.14,
+      "ast": 6.17,
+      "fg3": 0.8
+     },
+     {
+      "n": "Zaccharie Risacher",
+      "t": "DAL",
+      "pts": 18.08,
+      "reb": 5.99,
+      "ast": 1.79,
+      "fg3": 2.1
+     },
+     {
+      "n": "Santi Aldama",
+      "t": "DAL",
+      "pts": 18.05,
+      "reb": 7.02,
+      "ast": 3.28,
+      "fg3": 2.3
+     },
+     {
+      "n": "Naji Marshall",
+      "t": "DAL",
+      "pts": 17.99,
+      "reb": 4.04,
+      "ast": 3.8,
+      "fg3": 1.87
+     },
+     {
+      "n": "Kevin Durant",
+      "t": "HOU",
+      "pts": 17.67,
+      "reb": 3.74,
+      "ast": 3.56,
+      "fg3": 1.3
+     },
+     {
+      "n": "Morez Johnson Jr.",
+      "t": "DAL",
+      "pts": 15.95,
+      "reb": 9.33,
+      "ast": 2.92,
+      "fg3": 0.67
+     },
+     {
+      "n": "Max Christie",
+      "t": "DAL",
+      "pts": 14.53,
+      "reb": 4.59,
+      "ast": 1.89,
+      "fg3": 3.33
+     },
+     {
+      "n": "Amen Thompson",
+      "t": "HOU",
+      "pts": 13.92,
+      "reb": 6.11,
+      "ast": 3.37,
+      "fg3": 0.58
+     },
+     {
+      "n": "Jabari Smith Jr.",
+      "t": "HOU",
+      "pts": 12.69,
+      "reb": 4.76,
+      "ast": 1.71,
+      "fg3": 1.69
+     },
+     {
+      "n": "Fred VanVleet",
+      "t": "HOU",
+      "pts": 11.15,
+      "reb": 2.29,
+      "ast": 5.08,
+      "fg3": 2.31
+     },
+     {
+      "n": "Tari Eason",
+      "t": "HOU",
+      "pts": 10.33,
+      "reb": 5.02,
+      "ast": 1.88,
+      "fg3": 1.21
+     },
+     {
+      "n": "Walter Clayton Jr.",
+      "t": "DAL",
+      "pts": 9.99,
+      "reb": 2.45,
+      "ast": 3.86,
+      "fg3": 1.68
+     },
+     {
+      "n": "Reed Sheppard",
+      "t": "HOU",
+      "pts": 9.39,
+      "reb": 1.69,
+      "ast": 2.4,
+      "fg3": 1.97
+     },
+     {
+      "n": "Sergio de Larrea",
+      "t": "DAL",
+      "pts": 9.3,
+      "reb": 3.88,
+      "ast": 2.98,
+      "fg3": 0.77
+     },
+     {
+      "n": "Marcus Smart",
+      "t": "HOU",
+      "pts": 8.08,
+      "reb": 2.44,
+      "ast": 2.99,
+      "fg3": 1.55
+     },
+     {
+      "n": "Bogdan Bogdanovic",
+      "t": "HOU",
+      "pts": 3.97,
+      "reb": 1.15,
+      "ast": 1.21,
+      "fg3": 0.77
+     },
+     {
+      "n": "Moussa Cisse",
+      "t": "DAL",
+      "pts": 3.56,
+      "reb": 3.22,
+      "ast": 0.79,
+      "fg3": 0.1
+     },
+     {
+      "n": "Steven Adams",
+      "t": "HOU",
+      "pts": 3.01,
+      "reb": 3.46,
+      "ast": 0.92,
+      "fg3": 0.04
+     },
+     {
+      "n": "Clint Capela",
+      "t": "HOU",
+      "pts": 2.65,
+      "reb": 3.18,
+      "ast": 0.85,
+      "fg3": 0.04
+     }
+    ]
+   },
+   "doubt": [
+    "Tari Eason"
+   ],
+   "sc": [
+    {
+     "k": "fav",
+     "title": "Το φαβορί επιβάλλεται",
+     "win": "HOU",
+     "wn": "Houston Rockets",
+     "pw": 0.848,
+     "legs": [
+      {
+       "pid": "ESPN4871144",
+       "n": "Alperen Sengun",
+       "t": "HOU",
+       "s": "pts",
+       "line": 20,
+       "p": 0.633,
+       "mu": 23.1,
+       "h": 7,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4871144",
+       "n": "Alperen Sengun",
+       "t": "HOU",
+       "s": "reb",
+       "line": 8,
+       "p": 0.668,
+       "mu": 9.2,
+       "h": 8,
+       "of": 10
+      },
+      {
+       "pid": "ESPN3202",
+       "n": "Kevin Durant",
+       "t": "HOU",
+       "s": "pts",
+       "line": 20,
+       "p": 0.472,
+       "mu": 19.8,
+       "h": 6,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4684740",
+       "n": "Amen Thompson",
+       "t": "HOU",
+       "s": "reb",
+       "line": 6,
+       "p": 0.641,
+       "mu": 6.8,
+       "h": 7,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4684740",
+       "n": "Amen Thompson",
+       "t": "HOU",
+       "s": "pts",
+       "line": 15,
+       "p": 0.453,
+       "mu": 14.6,
+       "h": 6,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4873153",
+       "n": "Morez Johnson Jr.",
+       "t": "DAL",
+       "s": "reb",
+       "line": 8,
+       "p": 0.499,
+       "mu": 7.8,
+       "h": 5,
+       "of": 10
+      }
+     ],
+     "p": 0.03,
+     "fair": 33.3,
+     "t": "Από το Ντάλας λείπουν Ίρβινγκ, Ουάσινγκτον και Λάιβλι, ενώ Φλαγκ, Γκάφορντ και Κέιλεμπ Μάρτιν μάλλον δεν παίζουν (doubtful). Από το Χιούστον αμφίβολοι Ίσον και Σμαρτ (ασθένεια)."
+    },
+    {
+     "k": "duel",
+     "title": "Μονομαχία των σταρ",
+     "win": null,
+     "wn": null,
+     "pw": null,
+     "legs": [
+      {
+       "pid": "ESPN4871144",
+       "n": "Alperen Sengun",
+       "t": "HOU",
+       "s": "pts",
+       "line": 20,
+       "p": 0.633,
+       "mu": 23.1,
+       "h": 7,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4873153",
+       "n": "Morez Johnson Jr.",
+       "t": "DAL",
+       "s": "reb",
+       "line": 8,
+       "p": 0.499,
+       "mu": 7.8,
+       "h": 5,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4871144",
+       "n": "Alperen Sengun",
+       "t": "HOU",
+       "s": "reb",
+       "line": 8,
+       "p": 0.668,
+       "mu": 9.2,
+       "h": 8,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4432582",
+       "n": "Max Christie",
+       "t": "DAL",
+       "s": "fg3",
+       "line": 2,
+       "p": 0.632,
+       "mu": 2.3,
+       "h": 4,
+       "of": 10
+      },
+      {
+       "pid": "ESPN3202",
+       "n": "Kevin Durant",
+       "t": "HOU",
+       "s": "pts",
+       "line": 20,
+       "p": 0.472,
+       "mu": 19.8,
+       "h": 6,
+       "of": 10
+      },
+      {
+       "pid": "ESPN5211175",
+       "n": "Zaccharie Risacher",
+       "t": "DAL",
+       "s": "pts",
+       "line": 10,
+       "p": 0.698,
+       "mu": 13.4,
+       "h": 7,
+       "of": 10
+      }
+     ],
+     "p": 0.0451,
+     "fair": 22.2,
+     "t": "Από το Ντάλας λείπουν Ίρβινγκ, Ουάσινγκτον και Λάιβλι, ενώ Φλαγκ, Γκάφορντ και Κέιλεμπ Μάρτιν μάλλον δεν παίζουν (doubtful). Από το Χιούστον αμφίβολοι Ίσον και Σμαρτ (ασθένεια)."
+    },
+    {
+     "k": "dog",
+     "title": "Ανατροπή",
+     "win": "DAL",
+     "wn": "Dallas Mavericks",
+     "pw": 0.152,
+     "legs": [
+      {
+       "pid": "ESPN4873153",
+       "n": "Morez Johnson Jr.",
+       "t": "DAL",
+       "s": "reb",
+       "line": 8,
+       "p": 0.499,
+       "mu": 7.8,
+       "h": 5,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4432582",
+       "n": "Max Christie",
+       "t": "DAL",
+       "s": "fg3",
+       "line": 2,
+       "p": 0.632,
+       "mu": 2.3,
+       "h": 4,
+       "of": 10
+      },
+      {
+       "pid": "ESPN5211175",
+       "n": "Zaccharie Risacher",
+       "t": "DAL",
+       "s": "pts",
+       "line": 10,
+       "p": 0.698,
+       "mu": 13.4,
+       "h": 7,
+       "of": 10
+      }
+     ],
+     "p": 0.0436,
+     "fair": 22.9,
+     "t": "Από το Ντάλας λείπουν Ίρβινγκ, Ουάσινγκτον και Λάιβλι, ενώ Φλαγκ, Γκάφορντ και Κέιλεμπ Μάρτιν μάλλον δεν παίζουν (doubtful). Από το Χιούστον αμφίβολοι Ίσον και Σμαρτ (ασθένεια)."
+    }
+   ]
+  },
+  "NBA|2027-01-02|UTAH|BOS": {
+   "gc": 401910240,
+   "tm": "04:30",
+   "hn": "Utah Jazz",
+   "an": "Boston Celtics",
+   "out": [
+    "Josh Green",
+    "Darryn Peterson",
+    "Jusuf Nurkic",
+    "Jaxson Hayes",
+    "Ace Bailey",
+    "Jayson Tatum"
+   ],
+   "p2k": {
+    "id": "NBA_401910240",
+    "p": 0.3719,
+    "p0": 0.355,
+    "h": 106.8,
+    "a": 112.3,
+    "n": 1000000,
+    "tot": [
+     193,
      246
     ],
     "pl": [
      {
-      "n": "LaMelo Ball",
-      "t": "MIN",
-      "pts": 26.6,
-      "reb": 5.75,
-      "ast": 7.43,
-      "fg3": 4.47
-     },
-     {
-      "n": "Jamal Murray",
-      "t": "DEN",
-      "pts": 23.45,
-      "reb": 4.54,
-      "ast": 5.28,
-      "fg3": 2.78
-     },
-     {
-      "n": "Jaden McDaniels",
-      "t": "MIN",
-      "pts": 21.08,
-      "reb": 6.84,
-      "ast": 4.28,
-      "fg3": 1.79
-     },
-     {
-      "n": "Nikola Jokic",
-      "t": "DEN",
-      "pts": 20.62,
-      "reb": 9.02,
-      "ast": 7.61,
-      "fg3": 1.37
-     },
-     {
-      "n": "Ayo Dosunmu",
-      "t": "MIN",
-      "pts": 20.54,
-      "reb": 5.0,
-      "ast": 4.47,
-      "fg3": 2.31
-     },
-     {
-      "n": "Julian Strawther",
-      "t": "DEN",
-      "pts": 12.36,
-      "reb": 3.55,
-      "ast": 2.64,
-      "fg3": 1.86
-     },
-     {
-      "n": "Rudy Gobert",
-      "t": "MIN",
-      "pts": 11.8,
-      "reb": 12.68,
-      "ast": 3.9,
-      "fg3": 0.07
-     },
-     {
-      "n": "Trey Lyles",
-      "t": "MIN",
-      "pts": 11.73,
-      "reb": 7.34,
-      "ast": 2.79,
-      "fg3": 2.11
-     },
-     {
-      "n": "Cameron Johnson",
-      "t": "DEN",
-      "pts": 10.97,
-      "reb": 3.46,
-      "ast": 2.46,
-      "fg3": 1.86
-     },
-     {
-      "n": "Christian Braun",
-      "t": "DEN",
-      "pts": 10.01,
-      "reb": 3.94,
-      "ast": 2.46,
-      "fg3": 1.26
-     },
-     {
-      "n": "Zyon Pullin",
-      "t": "MIN",
-      "pts": 8.44,
-      "reb": 2.79,
-      "ast": 4.2,
-      "fg3": 0.44
-     },
-     {
-      "n": "DeMar DeRozan",
-      "t": "DEN",
-      "pts": 7.89,
-      "reb": 2.41,
-      "ast": 2.14,
-      "fg3": 0.28
-     },
-     {
-      "n": "Marvin Bagley III",
-      "t": "DEN",
-      "pts": 6.96,
-      "reb": 4.16,
-      "ast": 0.91,
-      "fg3": 0.38
-     },
-     {
-      "n": "Kris Dunn",
-      "t": "DEN",
-      "pts": 6.35,
-      "reb": 3.86,
-      "ast": 4.12,
-      "fg3": 0.86
-     },
-     {
-      "n": "Cody Williams",
-      "t": "MIN",
-      "pts": 4.4,
-      "reb": 2.21,
-      "ast": 0.88,
-      "fg3": 0.5
-     },
-     {
-      "n": "Bryce Hopkins",
-      "t": "DEN",
-      "pts": 3.99,
-      "reb": 3.09,
-      "ast": 0.6,
-      "fg3": 0.2
-     },
-     {
-      "n": "Johni Broome",
-      "t": "MIN",
-      "pts": 3.98,
-      "reb": 2.46,
-      "ast": 0.94,
-      "fg3": 0.23
-     },
-     {
-      "n": "Isaiah Evans",
-      "t": "MIN",
-      "pts": 3.83,
-      "reb": 1.45,
-      "ast": 1.25,
-      "fg3": 0.66
-     },
-     {
-      "n": "Ryan Nembhard",
-      "t": "DEN",
-      "pts": 3.29,
-      "reb": 0.99,
-      "ast": 1.99,
-      "fg3": 0.39
-     },
-     {
-      "n": "Cam Whitmore",
-      "t": "DEN",
-      "pts": 2.88,
-      "reb": 1.12,
-      "ast": 0.7,
-      "fg3": 0.29
-     }
-    ]
-   },
-   "doubt": [],
-   "sc": [
-    {
-     "k": "fav",
-     "title": "Το φαβορί επιβάλλεται",
-     "win": "DEN",
-     "wn": "Denver Nuggets",
-     "pw": 0.543,
-     "legs": [
-      {
-       "pid": "ESPN3936299",
-       "n": "Jamal Murray",
-       "t": "DEN",
-       "s": "pts",
-       "line": 25,
-       "p": 0.564,
-       "mu": 26.8,
-       "h": 6,
-       "of": 10
-      },
-      {
-       "pid": "ESPN3112335",
-       "n": "Nikola Jokic",
-       "t": "DEN",
-       "s": "ast",
-       "line": 8,
-       "p": 0.675,
-       "mu": 9.2,
-       "h": 6,
-       "of": 10
-      },
-      {
-       "pid": "ESPN3112335",
-       "n": "Nikola Jokic",
-       "t": "DEN",
-       "s": "pts",
-       "line": 20,
-       "p": 0.603,
-       "mu": 22.4,
-       "h": 5,
-       "of": 10
-      },
-      {
-       "pid": "ESPN3936299",
-       "n": "Jamal Murray",
-       "t": "DEN",
-       "s": "ast",
-       "line": 6,
-       "p": 0.54,
-       "mu": 6.0,
-       "h": 6,
-       "of": 10
-      },
-      {
-       "pid": "ESPN3032976",
-       "n": "Rudy Gobert",
-       "t": "MIN",
-       "s": "reb",
-       "line": 12,
-       "p": 0.638,
-       "mu": 13.2,
-       "h": 7,
-       "of": 10
-      },
-      {
-       "pid": "ESPN4432816",
-       "n": "LaMelo Ball",
-       "t": "MIN",
-       "s": "fg3",
-       "line": 3,
-       "p": 0.643,
-       "mu": 3.4,
-       "h": 5,
-       "of": 10
-      }
-     ],
-     "p": 0.0369,
-     "fair": 27.1,
-     "t": "Από τη Μινεσότα λείπουν Έντουαρντς, Κουμίνγκα, Χάιλαντ, Σάνον, Μπέρινγκερ και Κλαρκ. Από το Ντένβερ λείπουν Χατσιμούρα, Ντέρικ Τζόουνς, Μπραζίλ και Σπένσερ Τζόουνς."
-    },
-    {
-     "k": "duel",
-     "title": "Μονομαχία των σταρ",
-     "win": null,
-     "wn": null,
-     "pw": null,
-     "legs": [
-      {
-       "pid": "ESPN3936299",
-       "n": "Jamal Murray",
-       "t": "DEN",
-       "s": "pts",
-       "line": 25,
-       "p": 0.564,
-       "mu": 26.8,
-       "h": 6,
-       "of": 10
-      },
-      {
-       "pid": "ESPN3032976",
-       "n": "Rudy Gobert",
-       "t": "MIN",
-       "s": "reb",
-       "line": 12,
-       "p": 0.638,
-       "mu": 13.2,
-       "h": 7,
-       "of": 10
-      },
-      {
-       "pid": "ESPN3112335",
-       "n": "Nikola Jokic",
-       "t": "DEN",
-       "s": "ast",
-       "line": 8,
-       "p": 0.675,
-       "mu": 9.2,
-       "h": 6,
-       "of": 10
-      },
-      {
-       "pid": "ESPN4432816",
-       "n": "LaMelo Ball",
-       "t": "MIN",
-       "s": "fg3",
-       "line": 3,
-       "p": 0.643,
-       "mu": 3.4,
-       "h": 5,
-       "of": 10
-      },
-      {
-       "pid": "ESPN3112335",
-       "n": "Nikola Jokic",
-       "t": "DEN",
-       "s": "pts",
-       "line": 20,
-       "p": 0.603,
-       "mu": 22.4,
-       "h": 5,
-       "of": 10
-      },
-      {
-       "pid": "ESPN4432816",
-       "n": "LaMelo Ball",
-       "t": "MIN",
-       "s": "ast",
-       "line": 6,
-       "p": 0.685,
-       "mu": 7.1,
-       "h": 8,
-       "of": 10
-      },
-      {
-       "pid": "ESPN4431671",
-       "n": "Jaden McDaniels",
-       "t": "MIN",
-       "s": "pts",
-       "line": 15,
-       "p": 0.671,
-       "mu": 18.5,
-       "h": 6,
-       "of": 10
-      }
-     ],
-     "p": 0.0453,
-     "fair": 22.1,
-     "t": "Από τη Μινεσότα λείπουν Έντουαρντς, Κουμίνγκα, Χάιλαντ, Σάνον, Μπέρινγκερ και Κλαρκ. Από το Ντένβερ λείπουν Χατσιμούρα, Ντέρικ Τζόουνς, Μπραζίλ και Σπένσερ Τζόουνς."
-    },
-    {
-     "k": "dog",
-     "title": "Ανατροπή",
-     "win": "MIN",
-     "wn": "Minnesota Timberwolves",
-     "pw": 0.457,
-     "legs": [
-      {
-       "pid": "ESPN3032976",
-       "n": "Rudy Gobert",
-       "t": "MIN",
-       "s": "reb",
-       "line": 12,
-       "p": 0.638,
-       "mu": 13.2,
-       "h": 7,
-       "of": 10
-      },
-      {
-       "pid": "ESPN4432816",
-       "n": "LaMelo Ball",
-       "t": "MIN",
-       "s": "fg3",
-       "line": 3,
-       "p": 0.643,
-       "mu": 3.4,
-       "h": 5,
-       "of": 10
-      },
-      {
-       "pid": "ESPN4432816",
-       "n": "LaMelo Ball",
-       "t": "MIN",
-       "s": "ast",
-       "line": 6,
-       "p": 0.685,
-       "mu": 7.1,
-       "h": 8,
-       "of": 10
-      },
-      {
-       "pid": "ESPN4431671",
-       "n": "Jaden McDaniels",
-       "t": "MIN",
-       "s": "pts",
-       "line": 15,
-       "p": 0.671,
-       "mu": 18.5,
-       "h": 6,
-       "of": 10
-      },
-      {
-       "pid": "ESPN3936299",
-       "n": "Jamal Murray",
-       "t": "DEN",
-       "s": "pts",
-       "line": 25,
-       "p": 0.564,
-       "mu": 26.8,
-       "h": 6,
-       "of": 10
-      },
-      {
-       "pid": "ESPN3112335",
-       "n": "Nikola Jokic",
-       "t": "DEN",
-       "s": "ast",
-       "line": 8,
-       "p": 0.675,
-       "mu": 9.2,
-       "h": 6,
-       "of": 10
-      }
-     ],
-     "p": 0.0363,
-     "fair": 27.5,
-     "t": "Από τη Μινεσότα λείπουν Έντουαρντς, Κουμίνγκα, Χάιλαντ, Σάνον, Μπέρινγκερ και Κλαρκ. Από το Ντένβερ λείπουν Χατσιμούρα, Ντέρικ Τζόουνς, Μπραζίλ και Σπένσερ Τζόουνς."
-    }
-   ]
-  },
-  "NBA|2027-01-01|SAC|BKN": {
-   "gc": 401910231,
-   "tm": "01:00",
-   "hn": "Sacramento Kings",
-   "an": "Brooklyn Nets",
-   "out": [
-    "Leaky Black",
-    "De'Andre Hunter",
-    "Nolan Traore"
-   ],
-   "p2k": {
-    "id": "NBA_401910231",
-    "p": 0.5093,
-    "p0": 0.4969,
-    "h": 111.3,
-    "a": 110.9,
-    "n": 1000000,
-    "tot": [
-     197,
-     248
-    ],
-    "pl": [
-     {
-      "n": "Darius Acuff Jr.",
-      "t": "SAC",
-      "pts": 25.47,
-      "reb": 3.65,
-      "ast": 6.24,
-      "fg3": 3.03
-     },
-     {
-      "n": "Julius Randle",
-      "t": "BKN",
-      "pts": 21.61,
-      "reb": 6.66,
-      "ast": 3.18,
-      "fg3": 1.78
-     },
-     {
-      "n": "Mikel Brown Jr.",
-      "t": "BKN",
-      "pts": 17.61,
-      "reb": 3.06,
+      "n": "Paul George",
+      "t": "BOS",
+      "pts": 21.94,
+      "reb": 5.89,
       "ast": 3.63,
-      "fg3": 2.93
+      "fg3": 3.59
      },
      {
-      "n": "Zach LaVine",
-      "t": "SAC",
-      "pts": 16.14,
-      "reb": 3.82,
-      "ast": 2.54,
-      "fg3": 2.18
+      "n": "Keyonte George",
+      "t": "UTAH",
+      "pts": 19.48,
+      "reb": 4.28,
+      "ast": 7.03,
+      "fg3": 2.38
      },
      {
-      "n": "Trey Murphy III",
-      "t": "BKN",
-      "pts": 15.33,
-      "reb": 4.52,
-      "ast": 2.14,
-      "fg3": 2.41
-     },
-     {
-      "n": "Keegan Murray",
-      "t": "SAC",
-      "pts": 13.31,
-      "reb": 5.09,
-      "ast": 1.97,
-      "fg3": 1.62
-     },
-     {
-      "n": "Domantas Sabonis",
-      "t": "SAC",
-      "pts": 12.8,
-      "reb": 11.25,
-      "ast": 4.1,
-      "fg3": 0.2
-     },
-     {
-      "n": "Precious Achiuwa",
-      "t": "SAC",
-      "pts": 12.01,
-      "reb": 6.67,
-      "ast": 1.76,
-      "fg3": 0.41
-     },
-     {
-      "n": "Egor Demin",
-      "t": "BKN",
-      "pts": 11.26,
-      "reb": 2.14,
-      "ast": 2.5,
-      "fg3": 2.1
-     },
-     {
-      "n": "Malik Monk",
-      "t": "SAC",
-      "pts": 9.27,
-      "reb": 1.87,
-      "ast": 3.56,
-      "fg3": 1.28
-     },
-     {
-      "n": "Day'Ron Sharpe",
-      "t": "BKN",
-      "pts": 9.07,
-      "reb": 7.99,
-      "ast": 4.0,
-      "fg3": 0.37
-     },
-     {
-      "n": "Danny Wolf",
-      "t": "BKN",
-      "pts": 9.04,
-      "reb": 5.3,
-      "ast": 2.27,
-      "fg3": 1.76
-     },
-     {
-      "n": "Maxime Raynaud",
-      "t": "SAC",
-      "pts": 8.06,
-      "reb": 4.14,
-      "ast": 2.97,
-      "fg3": 0.16
-     },
-     {
-      "n": "Tyler Bilodeau",
-      "t": "BKN",
-      "pts": 6.9,
-      "reb": 3.38,
-      "ast": 1.06,
-      "fg3": 1.38
-     },
-     {
-      "n": "Jordan Poole",
-      "t": "BKN",
-      "pts": 6.5,
-      "reb": 1.18,
-      "ast": 1.4,
-      "fg3": 1.0
-     },
-     {
-      "n": "Noah Clowney",
-      "t": "BKN",
-      "pts": 5.86,
-      "reb": 2.74,
-      "ast": 1.09,
-      "fg3": 0.99
-     },
-     {
-      "n": "Emanuel Sharp",
-      "t": "SAC",
-      "pts": 5.65,
-      "reb": 1.61,
-      "ast": 1.05,
-      "fg3": 1.08
-     },
-     {
-      "n": "Keon Ellis",
-      "t": "BKN",
-      "pts": 4.58,
-      "reb": 1.62,
-      "ast": 1.2,
-      "fg3": 0.83
-     },
-     {
-      "n": "Daeqwon Plowden",
-      "t": "SAC",
-      "pts": 3.77,
-      "reb": 1.65,
-      "ast": 0.82,
-      "fg3": 0.68
-     },
-     {
-      "n": "Grant Nelson",
-      "t": "BKN",
-      "pts": 3.19,
-      "reb": 2.78,
-      "ast": 2.48,
-      "fg3": 0.09
-     },
-     {
-      "n": "Dylan Cardwell",
-      "t": "SAC",
-      "pts": 2.81,
-      "reb": 3.11,
-      "ast": 0.62,
-      "fg3": 0.04
-     },
-     {
-      "n": "Alex Karaban",
-      "t": "SAC",
-      "pts": 2.06,
-      "reb": 1.35,
-      "ast": 0.59,
-      "fg3": 0.41
-     }
-    ]
-   },
-   "doubt": [],
-   "sc": [
-    {
-     "k": "fav",
-     "title": "Το φαβορί επιβάλλεται",
-     "win": "BKN",
-     "wn": "Brooklyn Nets",
-     "pw": 0.637,
-     "legs": [
-      {
-       "pid": "ESPN3064514",
-       "n": "Julius Randle",
-       "t": "BKN",
-       "s": "pts",
-       "line": 20,
-       "p": 0.546,
-       "mu": 21.3,
-       "h": 7,
-       "of": 10
-      },
-      {
-       "pid": "ESPN5101761",
-       "n": "Mikel Brown Jr.",
-       "t": "BKN",
-       "s": "fg3",
-       "line": 3,
-       "p": 0.525,
-       "mu": 2.8,
-       "h": 8,
-       "of": 10
-      },
-      {
-       "pid": "ESPN4397688",
-       "n": "Trey Murphy III",
-       "t": "BKN",
-       "s": "fg3",
-       "line": 3,
-       "p": 0.464,
-       "mu": 2.6,
-       "h": 6,
-       "of": 10
-      },
-      {
-       "pid": "ESPN4432194",
-       "n": "Day'Ron Sharpe",
-       "t": "BKN",
-       "s": "reb",
-       "line": 8,
-       "p": 0.487,
-       "mu": 7.7,
-       "h": 8,
-       "of": 10
-      }
-     ],
-     "p": 0.0471,
-     "fair": 21.2,
-     "t": "Από το Σακραμέντο λείπουν Ντε'Άντρε Χάντερ (ισχίο) και Λίκι Μπλακ, ενώ ο Κίγκαν Μάρεϊ επιστρέφει μετά από έξι ματς. Από το Μπρούκλιν λείπει ο Τραορέ."
-    },
-    {
-     "k": "duel",
-     "title": "Μονομαχία των σταρ",
-     "win": null,
-     "wn": null,
-     "pw": null,
-     "legs": [
-      {
-       "pid": "ESPN3064514",
-       "n": "Julius Randle",
-       "t": "BKN",
-       "s": "pts",
-       "line": 20,
-       "p": 0.546,
-       "mu": 21.3,
-       "h": 7,
-       "of": 10
-      },
-      {
-       "pid": "ESPN3155942",
-       "n": "Domantas Sabonis",
-       "t": "SAC",
-       "s": "reb",
-       "line": 12,
-       "p": 0.509,
-       "mu": 11.9,
-       "h": 5,
-       "of": 10
-      },
-      {
-       "pid": "ESPN5101761",
-       "n": "Mikel Brown Jr.",
-       "t": "BKN",
-       "s": "fg3",
-       "line": 3,
-       "p": 0.525,
-       "mu": 2.8,
-       "h": 8,
-       "of": 10
-      },
-      {
-       "pid": "ESPN5142620",
-       "n": "Darius Acuff Jr.",
-       "t": "SAC",
-       "s": "pts",
-       "line": 25,
-       "p": 0.465,
-       "mu": 24.6,
-       "h": 5,
-       "of": 10
-      },
-      {
-       "pid": "ESPN4397688",
-       "n": "Trey Murphy III",
-       "t": "BKN",
-       "s": "fg3",
-       "line": 3,
-       "p": 0.464,
-       "mu": 2.6,
-       "h": 6,
-       "of": 10
-      }
-     ],
-     "p": 0.0294,
-     "fair": 34.0,
-     "t": "Από το Σακραμέντο λείπουν Ντε'Άντρε Χάντερ (ισχίο) και Λίκι Μπλακ, ενώ ο Κίγκαν Μάρεϊ επιστρέφει μετά από έξι ματς. Από το Μπρούκλιν λείπει ο Τραορέ."
-    },
-    {
-     "k": "dog",
-     "title": "Ανατροπή",
-     "win": "SAC",
-     "wn": "Sacramento Kings",
-     "pw": 0.363,
-     "legs": [
-      {
-       "pid": "ESPN3155942",
-       "n": "Domantas Sabonis",
-       "t": "SAC",
-       "s": "reb",
-       "line": 12,
-       "p": 0.509,
-       "mu": 11.9,
-       "h": 5,
-       "of": 10
-      },
-      {
-       "pid": "ESPN5142620",
-       "n": "Darius Acuff Jr.",
-       "t": "SAC",
-       "s": "pts",
-       "line": 25,
-       "p": 0.465,
-       "mu": 24.6,
-       "h": 5,
-       "of": 10
-      },
-      {
-       "pid": "ESPN5142620",
-       "n": "Darius Acuff Jr.",
-       "t": "SAC",
-       "s": "ast",
-       "line": 8,
-       "p": 0.478,
-       "mu": 7.6,
-       "h": 3,
-       "of": 10
-      },
-      {
-       "pid": "ESPN3064440",
-       "n": "Zach LaVine",
-       "t": "SAC",
-       "s": "pts",
-       "line": 15,
-       "p": 0.631,
-       "mu": 17.7,
-       "h": 6,
-       "of": 10
-      }
-     ],
-     "p": 0.0393,
-     "fair": 25.5,
-     "t": "Από το Σακραμέντο λείπουν Ντε'Άντρε Χάντερ (ισχίο) και Λίκι Μπλακ, ενώ ο Κίγκαν Μάρεϊ επιστρέφει μετά από έξι ματς. Από το Μπρούκλιν λείπει ο Τραορέ."
-    }
-   ]
-  },
-  "NBA|2027-01-01|NO|LAL": {
-   "gc": 401910232,
-   "tm": "03:00",
-   "hn": "New Orleans Pelicans",
-   "an": "Los Angeles Lakers",
-   "out": [
-    "Zion Williamson"
-   ],
-   "p2k": {
-    "id": "NBA_401910232",
-    "p": 0.3833,
-    "p0": 0.3558,
-    "h": 110.7,
-    "a": 115.7,
-    "n": 1000000,
-    "tot": [
-     201,
-     252
-    ],
-    "pl": [
-     {
-      "n": "Luka Doncic",
-      "t": "LAL",
-      "pts": 30.65,
-      "reb": 5.85,
-      "ast": 5.97,
-      "fg3": 4.15
-     },
-     {
-      "n": "Austin Reaves",
-      "t": "LAL",
-      "pts": 22.27,
-      "reb": 4.23,
-      "ast": 4.98,
-      "fg3": 2.08
-     },
-     {
-      "n": "Michael Porter Jr.",
-      "t": "NO",
-      "pts": 18.76,
-      "reb": 6.3,
+      "n": "Lauri Markkanen",
+      "t": "UTAH",
+      "pts": 19.08,
+      "reb": 7.56,
       "ast": 2.04,
-      "fg3": 2.93
+      "fg3": 3.67
      },
      {
-      "n": "Jeremiah Fears",
-      "t": "NO",
-      "pts": 17.78,
-      "reb": 4.61,
-      "ast": 4.85,
-      "fg3": 1.38
+      "n": "Payton Pritchard",
+      "t": "BOS",
+      "pts": 18.87,
+      "reb": 3.63,
+      "ast": 4.36,
+      "fg3": 3.18
      },
      {
-      "n": "Jalen Green",
-      "t": "NO",
-      "pts": 17.64,
-      "reb": 3.41,
-      "ast": 2.85,
-      "fg3": 1.95
+      "n": "Derrick White",
+      "t": "BOS",
+      "pts": 16.9,
+      "reb": 4.67,
+      "ast": 5.12,
+      "fg3": 2.62
      },
      {
-      "n": "Saddiq Bey",
-      "t": "NO",
-      "pts": 13.71,
-      "reb": 4.0,
-      "ast": 2.07,
-      "fg3": 2.06
+      "n": "Jaren Jackson Jr.",
+      "t": "UTAH",
+      "pts": 13.49,
+      "reb": 5.44,
+      "ast": 2.18,
+      "fg3": 1.04
      },
      {
-      "n": "Quentin Grimes",
-      "t": "LAL",
-      "pts": 11.83,
-      "reb": 3.41,
-      "ast": 3.43,
-      "fg3": 1.81
+      "n": "Brice Sensabaugh",
+      "t": "UTAH",
+      "pts": 12.97,
+      "reb": 4.62,
+      "ast": 1.79,
+      "fg3": 2.15
      },
      {
-      "n": "Derik Queen",
-      "t": "NO",
-      "pts": 10.36,
-      "reb": 6.34,
-      "ast": 2.53,
-      "fg3": 0.39
-     },
-     {
-      "n": "Walker Kessler",
-      "t": "LAL",
-      "pts": 9.63,
-      "reb": 10.71,
-      "ast": 2.34,
-      "fg3": 0.05
-     },
-     {
-      "n": "Collin Sexton",
-      "t": "LAL",
-      "pts": 9.05,
-      "reb": 1.76,
-      "ast": 2.19,
-      "fg3": 0.98
-     },
-     {
-      "n": "Jake LaRavia",
-      "t": "LAL",
-      "pts": 7.41,
-      "reb": 4.18,
-      "ast": 2.08,
-      "fg3": 0.98
-     },
-     {
-      "n": "Bennedict Mathurin",
-      "t": "NO",
-      "pts": 7.17,
-      "reb": 1.85,
-      "ast": 1.19,
-      "fg3": 0.84
-     },
-     {
-      "n": "Ziaire Williams",
-      "t": "LAL",
-      "pts": 6.67,
-      "reb": 2.59,
-      "ast": 1.29,
-      "fg3": 1.18
-     },
-     {
-      "n": "Bryce McGowens",
-      "t": "NO",
-      "pts": 6.59,
-      "reb": 2.12,
-      "ast": 1.41,
-      "fg3": 0.7
-     },
-     {
-      "n": "Sandro Mamukelashvili",
-      "t": "LAL",
-      "pts": 6.38,
-      "reb": 3.09,
-      "ast": 1.34,
-      "fg3": 0.86
-     },
-     {
-      "n": "Matisse Thybulle",
-      "t": "LAL",
-      "pts": 6.05,
-      "reb": 2.65,
-      "ast": 1.38,
-      "fg3": 1.29
-     },
-     {
-      "n": "Herbert Jones",
-      "t": "NO",
-      "pts": 6.02,
-      "reb": 2.13,
-      "ast": 1.3,
-      "fg3": 0.93
-     },
-     {
-      "n": "Yves Missi",
-      "t": "NO",
-      "pts": 5.32,
-      "reb": 5.29,
-      "ast": 1.2,
-      "fg3": 0.04
-     },
-     {
-      "n": "Trendon Watford",
-      "t": "NO",
-      "pts": 4.52,
-      "reb": 3.17,
-      "ast": 1.34,
-      "fg3": 0.43
-     },
-     {
-      "n": "Adou Thiero",
-      "t": "LAL",
-      "pts": 3.11,
-      "reb": 1.9,
-      "ast": 0.84,
-      "fg3": 0.23
-     },
-     {
-      "n": "DeAndre Jordan",
-      "t": "NO",
-      "pts": 2.86,
-      "reb": 3.78,
-      "ast": 1.06,
-      "fg3": 0.05
-     },
-     {
-      "n": "Carson Cooper",
-      "t": "LAL",
-      "pts": 2.62,
-      "reb": 2.52,
-      "ast": 1.55,
-      "fg3": 0.08
-     }
-    ]
-   },
-   "doubt": [
-    "Michael Porter Jr.",
-    "Saddiq Bey",
-    "Herbert Jones",
-    "Walker Kessler"
-   ],
-   "sc": [
-    {
-     "k": "fav",
-     "title": "Το φαβορί επιβάλλεται",
-     "win": "LAL",
-     "wn": "Los Angeles Lakers",
-     "pw": 0.81,
-     "legs": [
-      {
-       "pid": "ESPN3945274",
-       "n": "Luka Doncic",
-       "t": "LAL",
-       "s": "pts",
-       "line": 30,
-       "p": 0.649,
-       "mu": 34.1,
-       "h": 7,
-       "of": 10
-      },
-      {
-       "pid": "ESPN4066457",
-       "n": "Austin Reaves",
-       "t": "LAL",
-       "s": "pts",
-       "line": 20,
-       "p": 0.684,
-       "mu": 24.2,
-       "h": 7,
-       "of": 10
-      },
-      {
-       "pid": "ESPN3945274",
-       "n": "Luka Doncic",
-       "t": "LAL",
-       "s": "ast",
-       "line": 8,
-       "p": 0.474,
-       "mu": 7.6,
-       "h": 7,
-       "of": 10
-      },
-      {
-       "pid": "ESPN4066457",
-       "n": "Austin Reaves",
-       "t": "LAL",
-       "s": "ast",
-       "line": 6,
-       "p": 0.501,
-       "mu": 5.8,
-       "h": 8,
-       "of": 10
-      },
-      {
-       "pid": "ESPN4397014",
-       "n": "Quentin Grimes",
-       "t": "LAL",
-       "s": "fg3",
-       "line": 2,
-       "p": 0.64,
-       "mu": 2.3,
-       "h": 8,
-       "of": 10
-      },
-      {
-       "pid": "ESPN4869780",
-       "n": "Derik Queen",
-       "t": "NO",
-       "s": "reb",
-       "line": 6,
-       "p": 0.644,
-       "mu": 6.8,
-       "h": 6,
-       "of": 10
-      }
-     ],
-     "p": 0.0457,
-     "fair": 21.9,
-     "t": "Από τη Νέα Ορλεάνη λείπει ο Ζάιον Γουίλιαμσον (μέση) και είναι αμφίβολοι Πόρτερ και Μπέι (ασθένεια). Από τους Λέικερς αμφίβολος ο Κέσλερ (ασθένεια). Ο Ντόντσιτς αναμένεται να παίξει."
-    },
-    {
-     "k": "duel",
-     "title": "Μονομαχία των σταρ",
-     "win": null,
-     "wn": null,
-     "pw": null,
-     "legs": [
-      {
-       "pid": "ESPN3945274",
-       "n": "Luka Doncic",
-       "t": "LAL",
-       "s": "pts",
-       "line": 30,
-       "p": 0.649,
-       "mu": 34.1,
-       "h": 7,
-       "of": 10
-      },
-      {
-       "pid": "ESPN4869780",
-       "n": "Derik Queen",
-       "t": "NO",
-       "s": "reb",
-       "line": 6,
-       "p": 0.644,
-       "mu": 6.8,
-       "h": 6,
-       "of": 10
-      },
-      {
-       "pid": "ESPN4437244",
-       "n": "Jalen Green",
-       "t": "NO",
-       "s": "pts",
-       "line": 15,
-       "p": 0.476,
-       "mu": 15.0,
-       "h": 7,
-       "of": 10
-      },
-      {
-       "pid": "ESPN4066457",
-       "n": "Austin Reaves",
-       "t": "LAL",
-       "s": "pts",
-       "line": 20,
-       "p": 0.684,
-       "mu": 24.2,
-       "h": 7,
-       "of": 10
-      },
-      {
-       "pid": "ESPN5144091",
-       "n": "Jeremiah Fears",
-       "t": "NO",
-       "s": "pts",
-       "line": 15,
-       "p": 0.447,
-       "mu": 14.5,
-       "h": 3,
-       "of": 10
-      },
-      {
-       "pid": "ESPN3945274",
-       "n": "Luka Doncic",
-       "t": "LAL",
-       "s": "ast",
-       "line": 8,
-       "p": 0.474,
-       "mu": 7.6,
-       "h": 7,
-       "of": 10
-      }
-     ],
-     "p": 0.0303,
-     "fair": 33.0,
-     "t": "Από τη Νέα Ορλεάνη λείπει ο Ζάιον Γουίλιαμσον (μέση) και είναι αμφίβολοι Πόρτερ και Μπέι (ασθένεια). Από τους Λέικερς αμφίβολος ο Κέσλερ (ασθένεια). Ο Ντόντσιτς αναμένεται να παίξει."
-    },
-    {
-     "k": "dog",
-     "title": "Ανατροπή",
-     "win": "NO",
-     "wn": "New Orleans Pelicans",
-     "pw": 0.19,
-     "legs": [
-      {
-       "pid": "ESPN4869780",
-       "n": "Derik Queen",
-       "t": "NO",
-       "s": "reb",
-       "line": 6,
-       "p": 0.644,
-       "mu": 6.8,
-       "h": 6,
-       "of": 10
-      },
-      {
-       "pid": "ESPN4437244",
-       "n": "Jalen Green",
-       "t": "NO",
-       "s": "pts",
-       "line": 15,
-       "p": 0.476,
-       "mu": 15.0,
-       "h": 7,
-       "of": 10
-      },
-      {
-       "pid": "ESPN5144091",
-       "n": "Jeremiah Fears",
-       "t": "NO",
-       "s": "pts",
-       "line": 15,
-       "p": 0.447,
-       "mu": 14.5,
-       "h": 3,
-       "of": 10
-      }
-     ],
-     "p": 0.0369,
-     "fair": 27.1,
-     "t": "Από τη Νέα Ορλεάνη λείπει ο Ζάιον Γουίλιαμσον (μέση) και είναι αμφίβολοι Πόρτερ και Μπέι (ασθένεια). Από τους Λέικερς αμφίβολος ο Κέσλερ (ασθένεια). Ο Ντόντσιτς αναμένεται να παίξει."
-    }
-   ]
-  },
-  "NBA|2027-01-01|OKC|MIA": {
-   "gc": 401910233,
-   "tm": "03:00",
-   "hn": "Oklahoma City Thunder",
-   "an": "Miami Heat",
-   "out": [
-    "Ajay Mitchell"
-   ],
-   "p2k": {
-    "id": "NBA_401910233",
-    "p": 0.6349,
-    "p0": 0.6226,
-    "h": 115.2,
-    "a": 109.5,
-    "n": 1000000,
-    "tot": [
-     200,
-     250
-    ],
-    "pl": [
-     {
-      "n": "Shai Gilgeous-Alexander",
-      "t": "OKC",
-      "pts": 27.74,
-      "reb": 3.86,
-      "ast": 4.53,
-      "fg3": 1.93
-     },
-     {
-      "n": "Giannis Antetokounmpo",
-      "t": "MIA",
-      "pts": 21.64,
-      "reb": 10.82,
-      "ast": 3.94,
-      "fg3": 0.76
-     },
-     {
-      "n": "Jared McCain",
-      "t": "OKC",
-      "pts": 17.42,
-      "reb": 3.01,
-      "ast": 2.12,
-      "fg3": 2.88
-     },
-     {
-      "n": "Bam Adebayo",
-      "t": "MIA",
-      "pts": 16.76,
-      "reb": 8.07,
-      "ast": 3.17,
-      "fg3": 1.09
-     },
-     {
-      "n": "Klay Thompson",
-      "t": "MIA",
-      "pts": 13.58,
-      "reb": 2.25,
-      "ast": 1.93,
-      "fg3": 3.22
-     },
-     {
-      "n": "Davion Mitchell",
-      "t": "MIA",
-      "pts": 12.67,
+      "n": "Cam Thomas",
+      "t": "UTAH",
+      "pts": 11.76,
       "reb": 2.9,
-      "ast": 7.18,
-      "fg3": 1.64
-     },
-     {
-      "n": "Aday Mara",
-      "t": "OKC",
-      "pts": 12.43,
-      "reb": 7.69,
-      "ast": 2.72,
-      "fg3": 0.12
-     },
-     {
-      "n": "Bennett Stirtz",
-      "t": "OKC",
-      "pts": 10.36,
-      "reb": 2.66,
-      "ast": 2.63,
-      "fg3": 2.18
-     },
-     {
-      "n": "Isaiah Hartenstein",
-      "t": "OKC",
-      "pts": 9.49,
-      "reb": 10.08,
-      "ast": 3.81,
-      "fg3": 0.39
-     },
-     {
-      "n": "Kenrich Williams",
-      "t": "OKC",
-      "pts": 9.45,
-      "reb": 3.95,
-      "ast": 2.06,
-      "fg3": 1.55
-     },
-     {
-      "n": "Pelle Larsson",
-      "t": "MIA",
-      "pts": 9.24,
-      "reb": 3.11,
-      "ast": 2.48,
-      "fg3": 1.06
-     },
-     {
-      "n": "Alex Caruso",
-      "t": "OKC",
-      "pts": 9.02,
-      "reb": 3.54,
-      "ast": 3.56,
-      "fg3": 1.41
-     },
-     {
-      "n": "Ryan Conwell",
-      "t": "MIA",
-      "pts": 7.35,
-      "reb": 1.62,
-      "ast": 1.52,
-      "fg3": 1.71
-     },
-     {
-      "n": "Bobby Portis",
-      "t": "MIA",
-      "pts": 6.93,
-      "reb": 3.82,
-      "ast": 1.02,
-      "fg3": 1.36
-     },
-     {
-      "n": "Nikola Topic",
-      "t": "OKC",
-      "pts": 6.4,
-      "reb": 2.01,
-      "ast": 2.05,
-      "fg3": 0.61
-     },
-     {
-      "n": "Andrew Wiggins",
-      "t": "MIA",
-      "pts": 6.4,
-      "reb": 2.11,
-      "ast": 1.19,
-      "fg3": 1.0
-     },
-     {
-      "n": "Nikola Jovic",
-      "t": "MIA",
-      "pts": 6.22,
-      "reb": 2.93,
-      "ast": 2.85,
-      "fg3": 1.16
-     },
-     {
-      "n": "Jaylin Williams",
-      "t": "OKC",
-      "pts": 4.67,
-      "reb": 3.23,
-      "ast": 1.56,
-      "fg3": 1.05
-     },
-     {
-      "n": "Myron Gardner",
-      "t": "MIA",
-      "pts": 4.63,
-      "reb": 2.65,
-      "ast": 0.96,
-      "fg3": 0.97
-     },
-     {
-      "n": "Nique Clifford",
-      "t": "OKC",
-      "pts": 4.45,
-      "reb": 2.29,
-      "ast": 0.89,
-      "fg3": 0.4
-     },
-     {
-      "n": "Dru Smith",
-      "t": "MIA",
-      "pts": 4.05,
-      "reb": 1.99,
-      "ast": 2.68,
-      "fg3": 0.59
-     },
-     {
-      "n": "Micah Peavy",
-      "t": "OKC",
-      "pts": 3.79,
-      "reb": 2.68,
-      "ast": 0.8,
-      "fg3": 0.55
-     }
-    ]
-   },
-   "doubt": [],
-   "sc": [
-    {
-     "k": "fav",
-     "title": "Το φαβορί επιβάλλεται",
-     "win": "OKC",
-     "wn": "Oklahoma City Thunder",
-     "pw": 0.543,
-     "legs": [
-      {
-       "pid": "ESPN4278073",
-       "n": "Shai Gilgeous-Alexander",
-       "t": "OKC",
-       "s": "pts",
-       "line": 30,
-       "p": 0.465,
-       "mu": 29.5,
-       "h": 5,
-       "of": 10
-      },
-      {
-       "pid": "ESPN4222252",
-       "n": "Isaiah Hartenstein",
-       "t": "OKC",
-       "s": "reb",
-       "line": 10,
-       "p": 0.57,
-       "mu": 10.4,
-       "h": 7,
-       "of": 10
-      },
-      {
-       "pid": "ESPN4683778",
-       "n": "Jared McCain",
-       "t": "OKC",
-       "s": "fg3",
-       "line": 3,
-       "p": 0.573,
-       "mu": 3.1,
-       "h": 7,
-       "of": 10
-      },
-      {
-       "pid": "ESPN5174983",
-       "n": "Aday Mara",
-       "t": "OKC",
-       "s": "reb",
-       "line": 8,
-       "p": 0.484,
-       "mu": 7.7,
-       "h": 5,
-       "of": 10
-      }
-     ],
-     "p": 0.047,
-     "fair": 21.3,
-     "t": "Από την Οκλαχόμα λείπουν Χόλμγκρεν, Τζέιλεν Γουίλιαμς, Μίτσελ, Γουάλας και Σόρμπερ."
-    },
-    {
-     "k": "duel",
-     "title": "Μονομαχία των σταρ",
-     "win": null,
-     "wn": null,
-     "pw": null,
-     "legs": [
-      {
-       "pid": "ESPN4278073",
-       "n": "Shai Gilgeous-Alexander",
-       "t": "OKC",
-       "s": "pts",
-       "line": 30,
-       "p": 0.465,
-       "mu": 29.5,
-       "h": 5,
-       "of": 10
-      },
-      {
-       "pid": "ESPN3032977",
-       "n": "Giannis Antetokounmpo",
-       "t": "MIA",
-       "s": "pts",
-       "line": 20,
-       "p": 0.643,
-       "mu": 23.3,
-       "h": 8,
-       "of": 10
-      },
-      {
-       "pid": "ESPN4222252",
-       "n": "Isaiah Hartenstein",
-       "t": "OKC",
-       "s": "reb",
-       "line": 10,
-       "p": 0.57,
-       "mu": 10.4,
-       "h": 7,
-       "of": 10
-      },
-      {
-       "pid": "ESPN3032977",
-       "n": "Giannis Antetokounmpo",
-       "t": "MIA",
-       "s": "reb",
-       "line": 10,
-       "p": 0.573,
-       "mu": 10.5,
-       "h": 6,
-       "of": 10
-      },
-      {
-       "pid": "ESPN4683778",
-       "n": "Jared McCain",
-       "t": "OKC",
-       "s": "fg3",
-       "line": 3,
-       "p": 0.573,
-       "mu": 3.1,
-       "h": 7,
-       "of": 10
-      },
-      {
-       "pid": "ESPN6475",
-       "n": "Klay Thompson",
-       "t": "MIA",
-       "s": "fg3",
-       "line": 3,
-       "p": 0.557,
-       "mu": 3.0,
-       "h": 9,
-       "of": 10
-      }
-     ],
-     "p": 0.0324,
-     "fair": 30.9,
-     "t": "Από την Οκλαχόμα λείπουν Χόλμγκρεν, Τζέιλεν Γουίλιαμς, Μίτσελ, Γουάλας και Σόρμπερ."
-    },
-    {
-     "k": "dog",
-     "title": "Ανατροπή",
-     "win": "MIA",
-     "wn": "Miami Heat",
-     "pw": 0.457,
-     "legs": [
-      {
-       "pid": "ESPN3032977",
-       "n": "Giannis Antetokounmpo",
-       "t": "MIA",
-       "s": "pts",
-       "line": 20,
-       "p": 0.643,
-       "mu": 23.3,
-       "h": 8,
-       "of": 10
-      },
-      {
-       "pid": "ESPN3032977",
-       "n": "Giannis Antetokounmpo",
-       "t": "MIA",
-       "s": "reb",
-       "line": 10,
-       "p": 0.573,
-       "mu": 10.5,
-       "h": 6,
-       "of": 10
-      },
-      {
-       "pid": "ESPN4278053",
-       "n": "Davion Mitchell",
-       "t": "MIA",
-       "s": "ast",
-       "line": 8,
-       "p": 0.476,
-       "mu": 7.6,
-       "h": 6,
-       "of": 10
-      },
-      {
-       "pid": "ESPN6475",
-       "n": "Klay Thompson",
-       "t": "MIA",
-       "s": "fg3",
-       "line": 3,
-       "p": 0.557,
-       "mu": 3.0,
-       "h": 9,
-       "of": 10
-      },
-      {
-       "pid": "ESPN4066261",
-       "n": "Bam Adebayo",
-       "t": "MIA",
-       "s": "pts",
-       "line": 15,
-       "p": 0.63,
-       "mu": 17.7,
-       "h": 7,
-       "of": 10
-      }
-     ],
-     "p": 0.0423,
-     "fair": 23.7,
-     "t": "Από την Οκλαχόμα λείπουν Χόλμγκρεν, Τζέιλεν Γουίλιαμς, Μίτσελ, Γουάλας και Σόρμπερ."
-    }
-   ]
-  },
-  "NBA|2027-01-01|PHX|NY": {
-   "gc": 401910234,
-   "tm": "04:00",
-   "hn": "Phoenix Suns",
-   "an": "New York Knicks",
-   "out": [
-    "Dillon Brooks",
-    "Miles McBride",
-    "OG Anunoby",
-    "Landry Shamet"
-   ],
-   "p2k": {
-    "id": "NBA_401910234",
-    "p": 0.4627,
-    "p0": 0.4914,
-    "h": 104.6,
-    "a": 106.1,
-    "n": 1000000,
-    "tot": [
-     186,
-     236
-    ],
-    "pl": [
-     {
-      "n": "Jalen Brunson",
-      "t": "NY",
-      "pts": 25.5,
-      "reb": 3.16,
-      "ast": 5.44,
-      "fg3": 2.26
-     },
-     {
-      "n": "Devin Booker",
-      "t": "PHX",
-      "pts": 24.78,
-      "reb": 3.19,
-      "ast": 3.71,
-      "fg3": 2.32
-     },
-     {
-      "n": "Karl-Anthony Towns",
-      "t": "NY",
-      "pts": 19.87,
-      "reb": 12.96,
-      "ast": 4.48,
-      "fg3": 1.54
-     },
-     {
-      "n": "Mikal Bridges",
-      "t": "NY",
-      "pts": 17.21,
-      "reb": 3.93,
-      "ast": 3.53,
-      "fg3": 2.83
-     },
-     {
-      "n": "Miles Bridges",
-      "t": "PHX",
-      "pts": 16.61,
-      "reb": 6.38,
-      "ast": 2.62,
-      "fg3": 1.93
-     },
-     {
-      "n": "Collin Gillespie",
-      "t": "PHX",
-      "pts": 11.6,
-      "reb": 3.22,
-      "ast": 3.56,
-      "fg3": 2.45
-     },
-     {
-      "n": "Dejounte Murray",
-      "t": "PHX",
-      "pts": 11.44,
-      "reb": 3.03,
-      "ast": 2.91,
-      "fg3": 1.09
-     },
-     {
-      "n": "Josh Hart",
-      "t": "NY",
-      "pts": 11.19,
-      "reb": 7.19,
-      "ast": 6.09,
-      "fg3": 2.01
-     },
-     {
-      "n": "Jordan Goodwin",
-      "t": "PHX",
-      "pts": 8.6,
-      "reb": 4.49,
-      "ast": 2.57,
-      "fg3": 1.78
-     },
-     {
-      "n": "Jose Alvarado",
-      "t": "NY",
-      "pts": 7.15,
-      "reb": 2.03,
-      "ast": 2.98,
-      "fg3": 1.41
-     },
-     {
-      "n": "Khaman Maluach",
-      "t": "PHX",
-      "pts": 6.41,
-      "reb": 6.22,
-      "ast": 0.91,
-      "fg3": 0.11
-     },
-     {
-      "n": "Luke Kennard",
-      "t": "PHX",
-      "pts": 6.36,
-      "reb": 1.76,
-      "ast": 1.27,
+      "ast": 3.08,
       "fg3": 1.29
      },
      {
-      "n": "Ryan Dunn",
-      "t": "PHX",
-      "pts": 5.61,
-      "reb": 4.55,
-      "ast": 1.58,
-      "fg3": 0.73
-     },
-     {
-      "n": "Jordan Clarkson",
-      "t": "NY",
-      "pts": 5.37,
-      "reb": 1.92,
-      "ast": 0.81,
-      "fg3": 0.51
-     },
-     {
-      "n": "Jamaree Bouyea",
-      "t": "PHX",
-      "pts": 5.34,
-      "reb": 1.73,
-      "ast": 2.2,
+      "n": "Neemias Queta",
+      "t": "BOS",
+      "pts": 10.92,
+      "reb": 7.93,
+      "ast": 2.4,
       "fg3": 0.32
      },
      {
-      "n": "Oso Ighodaro",
-      "t": "PHX",
-      "pts": 4.82,
-      "reb": 4.13,
-      "ast": 2.34,
-      "fg3": 0.03
+      "n": "Svi Mykhailiuk",
+      "t": "UTAH",
+      "pts": 9.99,
+      "reb": 3.52,
+      "ast": 2.4,
+      "fg3": 2.27
      },
      {
-      "n": "Tyler Kolek",
-      "t": "NY",
-      "pts": 4.49,
-      "reb": 1.53,
-      "ast": 3.03,
-      "fg3": 0.67
+      "n": "Baylor Scheierman",
+      "t": "BOS",
+      "pts": 9.2,
+      "reb": 6.07,
+      "ast": 2.19,
+      "fg3": 1.75
      },
      {
-      "n": "Pacome Dadiet",
-      "t": "NY",
-      "pts": 4.37,
-      "reb": 1.11,
-      "ast": 0.85,
-      "fg3": 0.7
+      "n": "Sam Hauser",
+      "t": "BOS",
+      "pts": 7.74,
+      "reb": 2.78,
+      "ast": 1.47,
+      "fg3": 1.98
      },
      {
-      "n": "Dalton Knecht",
-      "t": "NY",
-      "pts": 4.04,
-      "reb": 1.62,
-      "ast": 0.63,
-      "fg3": 0.77
+      "n": "Jordan Walsh",
+      "t": "BOS",
+      "pts": 6.79,
+      "reb": 3.75,
+      "ast": 0.86,
+      "fg3": 1.24
      },
      {
-      "n": "James Wiseman",
-      "t": "NY",
-      "pts": 3.46,
-      "reb": 3.32,
-      "ast": 0.57,
+      "n": "Kyle Filipowski",
+      "t": "UTAH",
+      "pts": 5.33,
+      "reb": 3.76,
+      "ast": 1.23,
+      "fg3": 0.53
+     },
+     {
+      "n": "Isaiah Collier",
+      "t": "UTAH",
+      "pts": 5.31,
+      "reb": 2.88,
+      "ast": 3.83,
+      "fg3": 0.35
+     },
+     {
+      "n": "Luka Garza",
+      "t": "BOS",
+      "pts": 5.28,
+      "reb": 2.38,
+      "ast": 1.28,
+      "fg3": 0.82
+     },
+     {
+      "n": "Mike Conley",
+      "t": "BOS",
+      "pts": 5.22,
+      "reb": 2.07,
+      "ast": 3.28,
+      "fg3": 0.9
+     },
+     {
+      "n": "Mitchell Robinson",
+      "t": "BOS",
+      "pts": 5.2,
+      "reb": 7.66,
+      "ast": 1.22,
       "fg3": 0.04
      },
      {
-      "n": "Andre Drummond",
-      "t": "NY",
-      "pts": 3.43,
-      "reb": 4.59,
-      "ast": 0.88,
-      "fg3": 0.13
+      "n": "Mo Bamba",
+      "t": "UTAH",
+      "pts": 4.81,
+      "reb": 5.12,
+      "ast": 0.99,
+      "fg3": 0.26
      },
      {
-      "n": "Rasheer Fleming",
-      "t": "PHX",
-      "pts": 2.98,
-      "reb": 1.88,
-      "ast": 0.4,
-      "fg3": 0.39
+      "n": "Josh Okogie",
+      "t": "UTAH",
+      "pts": 4.53,
+      "reb": 2.94,
+      "ast": 1.17,
+      "fg3": 0.81
+     },
+     {
+      "n": "Ron Harper Jr.",
+      "t": "BOS",
+      "pts": 4.29,
+      "reb": 1.41,
+      "ast": 0.79,
+      "fg3": 0.92
      }
     ]
    },
    "doubt": [
-    "Jalen Brunson"
+    "Mitchell Robinson"
    ],
    "sc": [
     {
      "k": "fav",
      "title": "Το φαβορί επιβάλλεται",
-     "win": "NY",
-     "wn": "New York Knicks",
-     "pw": 0.551,
+     "win": "BOS",
+     "wn": "Boston Celtics",
+     "pw": 0.756,
      "legs": [
       {
-       "pid": "ESPN3136195",
-       "n": "Karl-Anthony Towns",
-       "t": "NY",
-       "s": "reb",
-       "line": 14,
-       "p": 0.495,
-       "mu": 13.7,
-       "h": 4,
-       "of": 10
-      },
-      {
-       "pid": "ESPN3136195",
-       "n": "Karl-Anthony Towns",
-       "t": "NY",
-       "s": "pts",
-       "line": 20,
-       "p": 0.55,
-       "mu": 21.4,
+       "pid": "ESPN4251",
+       "n": "Paul George",
+       "t": "BOS",
+       "s": "fg3",
+       "line": 3,
+       "p": 0.613,
+       "mu": 3.3,
        "h": 6,
        "of": 10
       },
       {
-       "pid": "ESPN3147657",
-       "n": "Mikal Bridges",
-       "t": "NY",
+       "pid": "ESPN4066354",
+       "n": "Payton Pritchard",
+       "t": "BOS",
        "s": "fg3",
-       "line": 2,
-       "p": 0.675,
-       "mu": 2.4,
-       "h": 7,
-       "of": 10
-      },
-      {
-       "pid": "ESPN3062679",
-       "n": "Josh Hart",
-       "t": "NY",
-       "s": "reb",
-       "line": 8,
-       "p": 0.442,
-       "mu": 7.3,
+       "line": 3,
+       "p": 0.504,
+       "mu": 2.8,
        "h": 3,
        "of": 10
       },
       {
-       "pid": "ESPN3062679",
-       "n": "Josh Hart",
-       "t": "NY",
-       "s": "ast",
-       "line": 6,
-       "p": 0.428,
-       "mu": 5.3,
-       "h": 5,
+       "pid": "ESPN4397424",
+       "n": "Neemias Queta",
+       "t": "BOS",
+       "s": "reb",
+       "line": 8,
+       "p": 0.481,
+       "mu": 7.6,
+       "h": 3,
+       "of": 10
+      },
+      {
+       "pid": "ESPN3078576",
+       "n": "Derrick White",
+       "t": "BOS",
+       "s": "pts",
+       "line": 15,
+       "p": 0.432,
+       "mu": 14.2,
+       "h": 7,
        "of": 10
       }
      ],
-     "p": 0.0332,
-     "fair": 30.2,
-     "t": "Από τη Νέα Υόρκη λείπουν Ανουνόμπι, Σάμετ, ΜακΜπράιντ και Ντιαγουάρα, και ο Μπράνσον είναι αμφίβολος (αυχένας). Από το Φοίνιξ λείπουν Μπρουκς, Πιτ και Μαρκ Γουίλιαμς."
+     "p": 0.0517,
+     "fair": 19.3,
+     "t": "Από τη Βοστώνη λείπει ο Τέιτουμ (ξεκούραση) και είναι αμφίβολος ο Μίτσελ Ρόμπινσον. Από τη Γιούτα λείπουν Μπέιλι, Πίτερσον, Τζος Γκριν, Χέιζ και Νούρκιτς."
     },
     {
      "k": "duel",
@@ -1917,142 +2178,120 @@
      "pw": null,
      "legs": [
       {
-       "pid": "ESPN3136195",
-       "n": "Karl-Anthony Towns",
-       "t": "NY",
-       "s": "reb",
-       "line": 14,
-       "p": 0.495,
-       "mu": 13.7,
-       "h": 4,
-       "of": 10
-      },
-      {
-       "pid": "ESPN3136193",
-       "n": "Devin Booker",
-       "t": "PHX",
-       "s": "pts",
-       "line": 25,
-       "p": 0.651,
-       "mu": 28.9,
-       "h": 9,
-       "of": 10
-      },
-      {
-       "pid": "ESPN3136195",
-       "n": "Karl-Anthony Towns",
-       "t": "NY",
-       "s": "pts",
-       "line": 20,
-       "p": 0.55,
-       "mu": 21.4,
+       "pid": "ESPN4251",
+       "n": "Paul George",
+       "t": "BOS",
+       "s": "fg3",
+       "line": 3,
+       "p": 0.613,
+       "mu": 3.3,
        "h": 6,
        "of": 10
       },
       {
-       "pid": "ESPN3147657",
-       "n": "Mikal Bridges",
-       "t": "NY",
-       "s": "fg3",
-       "line": 2,
-       "p": 0.675,
-       "mu": 2.4,
-       "h": 7,
-       "of": 10
-      },
-      {
-       "pid": "ESPN4278585",
-       "n": "Collin Gillespie",
-       "t": "PHX",
-       "s": "fg3",
-       "line": 3,
-       "p": 0.485,
-       "mu": 2.7,
+       "pid": "ESPN4433627",
+       "n": "Keyonte George",
+       "t": "UTAH",
+       "s": "ast",
+       "line": 10,
+       "p": 0.547,
+       "mu": 10.2,
        "h": 5,
        "of": 10
       },
       {
-       "pid": "ESPN4066383",
-       "n": "Miles Bridges",
-       "t": "PHX",
-       "s": "pts",
-       "line": 15,
-       "p": 0.616,
-       "mu": 17.4,
-       "h": 8,
+       "pid": "ESPN4066336",
+       "n": "Lauri Markkanen",
+       "t": "UTAH",
+       "s": "fg3",
+       "line": 4,
+       "p": 0.598,
+       "mu": 4.3,
+       "h": 4,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4066354",
+       "n": "Payton Pritchard",
+       "t": "BOS",
+       "s": "fg3",
+       "line": 3,
+       "p": 0.504,
+       "mu": 2.8,
+       "h": 3,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4397424",
+       "n": "Neemias Queta",
+       "t": "BOS",
+       "s": "reb",
+       "line": 8,
+       "p": 0.481,
+       "mu": 7.6,
+       "h": 3,
        "of": 10
       }
      ],
-     "p": 0.0392,
-     "fair": 25.5,
-     "t": "Από τη Νέα Υόρκη λείπουν Ανουνόμπι, Σάμετ, ΜακΜπράιντ και Ντιαγουάρα, και ο Μπράνσον είναι αμφίβολος (αυχένας). Από το Φοίνιξ λείπουν Μπρουκς, Πιτ και Μαρκ Γουίλιαμς."
+     "p": 0.048,
+     "fair": 20.8,
+     "t": "Από τη Βοστώνη λείπει ο Τέιτουμ (ξεκούραση) και είναι αμφίβολος ο Μίτσελ Ρόμπινσον. Από τη Γιούτα λείπουν Μπέιλι, Πίτερσον, Τζος Γκριν, Χέιζ και Νούρκιτς."
     },
     {
      "k": "dog",
      "title": "Ανατροπή",
-     "win": "PHX",
-     "wn": "Phoenix Suns",
-     "pw": 0.449,
+     "win": "UTAH",
+     "wn": "Utah Jazz",
+     "pw": 0.244,
      "legs": [
       {
-       "pid": "ESPN3136193",
-       "n": "Devin Booker",
-       "t": "PHX",
-       "s": "pts",
-       "line": 25,
-       "p": 0.651,
-       "mu": 28.9,
-       "h": 9,
-       "of": 10
-      },
-      {
-       "pid": "ESPN4278585",
-       "n": "Collin Gillespie",
-       "t": "PHX",
-       "s": "fg3",
-       "line": 3,
-       "p": 0.485,
-       "mu": 2.7,
+       "pid": "ESPN4433627",
+       "n": "Keyonte George",
+       "t": "UTAH",
+       "s": "ast",
+       "line": 10,
+       "p": 0.547,
+       "mu": 10.2,
        "h": 5,
        "of": 10
       },
       {
-       "pid": "ESPN4066383",
-       "n": "Miles Bridges",
-       "t": "PHX",
-       "s": "pts",
-       "line": 15,
-       "p": 0.616,
-       "mu": 17.4,
-       "h": 8,
-       "of": 10
-      },
-      {
-       "pid": "ESPN5203685",
-       "n": "Khaman Maluach",
-       "t": "PHX",
-       "s": "reb",
-       "line": 6,
-       "p": 0.595,
-       "mu": 6.5,
-       "h": 8,
-       "of": 10
-      },
-      {
-       "pid": "ESPN3136195",
-       "n": "Karl-Anthony Towns",
-       "t": "NY",
-       "s": "reb",
-       "line": 14,
-       "p": 0.495,
-       "mu": 13.7,
+       "pid": "ESPN4066336",
+       "n": "Lauri Markkanen",
+       "t": "UTAH",
+       "s": "fg3",
+       "line": 4,
+       "p": 0.598,
+       "mu": 4.3,
        "h": 4,
+       "of": 10
+      },
+      {
+       "pid": "ESPN4433627",
+       "n": "Keyonte George",
+       "t": "UTAH",
+       "s": "pts",
+       "line": 20,
+       "p": 0.532,
+       "mu": 21.0,
+       "h": 4,
+       "of": 10
+      },
+      {
+       "pid": "ESPN3133602",
+       "n": "Svi Mykhailiuk",
+       "t": "UTAH",
+       "s": "fg3",
+       "line": 2,
+       "p": 0.67,
+       "mu": 2.4,
+       "h": 7,
        "of": 10
       }
      ],
-     "p": 0.0295,
-     "fair": 33.9,
-     "t": "Από τη Νέα Υόρκη λείπουν Ανουνόμπι, Σάμετ, ΜακΜπράιντ και Ντιαγουάρα, και ο Μπράνσον είναι αμφίβολος (αυχένας). Από το Φοίνιξ λείπουν Μπρουκς, Πιτ και Μαρκ Γουίλιαμς."
+     "p": 0.0435,
+     "fair": 23.0,
+     "t": "Από τη Βοστώνη λείπει ο Τέιτουμ (ξεκούραση) και είναι αμφίβολος ο Μίτσελ Ρόμπινσον. Από τη Γιούτα λείπουν Μπέιλι, Πίτερσον, Τζος Γκριν, Χέιζ και Νούρκιτς."
     }
    ]
   }
@@ -2060,23 +2299,23 @@
  "combo": {
   "legs": [
    [
-    "NBA|2027-01-01|SAC|BKN",
+    "NBA|2027-01-02|MIL|PHI",
     0
    ],
    [
-    "NBA|2027-01-01|OKC|MIA",
-    1
+    "NBA|2027-01-02|HOU|DAL",
+    0
    ]
   ],
-  "fair": 655
+  "fair": 699
  },
  "record": {
-  "n": 88,
-  "won": 4,
-  "exp": 3.76,
-  "legs": 442,
-  "legs_won": 276,
-  "legs_exp": 253.7
+  "n": 103,
+  "won": 5,
+  "exp": 4.33,
+  "legs": 520,
+  "legs_won": 330,
+  "legs_exp": 298.2
  },
  "no_odds": []
 }
