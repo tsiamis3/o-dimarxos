@@ -1,97 +1,62 @@
 {
-"NBA|2027-01-02|WSH|SA": {
-"hash": "8e7de746c59d",
-"t": "Washington Wizards (25η, 12-22, εντός 7-9) – San Antonio Spurs (1η, 30-7, εκτός 17-3). Φόρμα στα τελευταία 5: Washington Wizards 2 νίκες, San Antonio Spurs 5 νίκες — όλες. Εκτός Washington Wizards: Kyshawn George, Justin Champagnie. Εκτός San Antonio Spurs: De'Aaron Fox, Keldon Johnson. Το μοντέλο προτιμά San Antonio Spurs (87%, σκορ περίπου 103-116), όσο περίπου και η αγορά. Στους tipsters, 3 από 5 tipsters του OLBG επιλέγουν SA Spurs. Επιλογή με αξία κατά το μοντέλο: over 217.5 πόντων σε απόδοση 1.91.",
-"src": "template"
-},
-"NBA|2027-01-02|TOR|LAC": {
-"hash": "36a038c9fe49",
-"t": "Toronto Raptors (21η, 14-19, εντός 9-8) – LA Clippers (28η, 6-27, εκτός 1-16). Φόρμα στα τελευταία 5: Toronto Raptors 2 νίκες, LA Clippers μόνο μία νίκη. Στο πρώτο φετινό ματς: LA Clippers – Toronto Raptors 118-125. Εκτός Toronto Raptors: Scottie Barnes. Το μοντέλο προτιμά Toronto Raptors (75%, σκορ περίπου 113-105), όσο περίπου και η αγορά. Στους tipsters, 3 από 4 tipsters του OLBG επιλέγουν TOR Raptors.",
-"src": "template"
-},
-"NBA|2027-01-02|DET|ORL": {
-"hash": "ab5f790c4454",
-"t": "Detroit Pistons (9η, 20-13, εντός 9-7) – Orlando Magic (15η, 18-15, εκτός 13-6). Φόρμα στα τελευταία 5: Detroit Pistons 4 νίκες, Orlando Magic 3 νίκες. Στο πρώτο φετινό ματς: Detroit Pistons – Orlando Magic 101-108. Εκτός Detroit Pistons: Cade Cunningham, John Collins. Εκτός Orlando Magic: Franz Wagner, Goga Bitadze. Το μοντέλο προτιμά Detroit Pistons (69%, σκορ περίπου 110-103), όσο περίπου και η αγορά. Στους tipsters, 3 από 4 tipsters του OLBG επιλέγουν DET Pistons. Επιλογή με αξία κατά το μοντέλο: over 210.5 πόντων σε απόδοση 1.91.",
-"src": "template"
-},
-"NBA|2027-01-02|MIL|PHI": {
-"hash": "7a9a9cbcc5c3",
-"t": "Milwaukee Bucks (29η, 5-30, εντός 4-13) – Philadelphia 76ers (5η, 22-12, εκτός 11-6). Φόρμα στα τελευταία 5: Milwaukee Bucks καμία νίκη, Philadelphia 76ers 3 νίκες. Στο πρώτο φετινό ματς: Philadelphia 76ers – Milwaukee Bucks 132-129. Εκτός Milwaukee Bucks: Jaime Jaquez Jr., Kyle Kuzma, Myles Turner. Το μοντέλο προτιμά Philadelphia 76ers (84%, σκορ περίπου 107-119), όσο περίπου και η αγορά. Στους tipsters, 4 από 5 tipsters του OLBG επιλέγουν PHI 76ers.",
-"src": "template"
-},
-"NBA|2027-01-02|HOU|DAL": {
-"hash": "33b8c735c591",
-"t": "Houston Rockets (4η, 22-11, εντός 14-3) – Dallas Mavericks (6η, 20-11, εκτός 8-6). Φόρμα στα τελευταία 5: Houston Rockets μόνο μία νίκη, Dallas Mavericks 5 νίκες — όλες. Στο πρώτο φετινό ματς: Dallas Mavericks – Houston Rockets 116-111. Εκτός Dallas Mavericks: Kyrie Irving, P.J. Washington. Το μοντέλο προτιμά Houston Rockets (86%, σκορ περίπου 117-103), όσο περίπου και η αγορά. Στους tipsters, 3 από 4 tipsters του OLBG επιλέγουν HOU Rockets.",
-"src": "template"
-},
-"NBA|2027-01-02|UTAH|BOS": {
-"hash": "1b4f0dabbde4",
-"t": "Utah Jazz (26η, 9-25, εντός 3-14) – Boston Celtics (2η, 26-8, εκτός 11-6). Φόρμα στα τελευταία 5: Utah Jazz 2 νίκες, Boston Celtics 5 νίκες — όλες. Στο πρώτο φετινό ματς: Boston Celtics – Utah Jazz 144-129. Εκτός Utah Jazz: Darryn Peterson, Ace Bailey, Jaxson Hayes. Το μοντέλο προτιμά Boston Celtics (77%, σκορ περίπου 109-118), όσο περίπου και η αγορά. Στους tipsters, 4 από 4 tipsters του OLBG επιλέγουν BOS Celtics. Επιλογή με αξία κατά το μοντέλο: χάντικαπ Boston Celtics σε απόδοση 1.94.",
-"src": "template"
-},
 "NBA|2027-01-02|CHA|CLE": {
-"hash": "174bd573a5d1",
-"t": "Charlotte Hornets (22η, 14-19, εντός 9-10) – Cleveland Cavaliers (19η, 16-18, εκτός 5-10). Φόρμα στα τελευταία 5: Charlotte Hornets 4 νίκες, Cleveland Cavaliers 4 νίκες. Στο πρώτο φετινό ματς: Charlotte Hornets – Cleveland Cavaliers 124-112. Εκτός Charlotte Hornets: Coby White. Το μοντέλο προτιμά Cleveland Cavaliers (50%, σκορ περίπου 112-112).",
-"src": "template"
-},
-"E0|2027-01-01|Leeds|Everton": {
-"hash": "9e3389f6721d",
-"t": "Leeds (5η, 30 βαθμοί) – Everton (14η, 19 βαθμοί). Φόρμα στα τελευταία 5: Leeds 3 νίκες, Everton καμία νίκη. Το μοντέλο προτιμά Leeds (56%, σκορ περίπου 1.8-0.9), πιο σίγουρο από την αγορά (52%). Στα γκολ διαφωνεί με την αγορά: over 2.5 52% έναντι 47%. Στους tipsters, 95 από 117 tipsters του OLBG επιλέγουν Leeds. Επιλογή με αξία κατά το μοντέλο: over 2.5 γκολ σε απόδοση 2.01.",
+"hash": "e9eadefe70e1",
+"t": "Charlotte Hornets (22η, 14-19, εντός 9-10) – Cleveland Cavaliers (19η, 16-18, εκτός 5-10). Φόρμα στα τελευταία 5: Charlotte Hornets 4 νίκες, Cleveland Cavaliers 4 νίκες. Στο πρώτο φετινό ματς: Charlotte Hornets – Cleveland Cavaliers 124-112. Εκτός Charlotte Hornets: Coby White. Το μοντέλο προτιμά Cleveland Cavaliers (59%, σκορ περίπου 107-110), όσο περίπου και η αγορά. Στους tipsters, 1 από 1 tipsters του OLBG επιλέγουν CHA Hornets.",
 "src": "template"
 },
 "I1|2027-01-02|Cagliari|Genoa": {
-"hash": "2ba1b3673c06",
-"t": "Cagliari (13η, 17 βαθμοί) – Genoa (14η, 17 βαθμοί). Φόρμα στα τελευταία 5: Cagliari καμία νίκη, Genoa μόνο μία νίκη. Το μοντέλο προτιμά Cagliari (37%, σκορ περίπου 1.3-1.2), όσο περίπου και η αγορά. Στα γκολ διαφωνεί με την αγορά: over 2.5 45% έναντι 38%. Στους tipsters, 2 από 2 tipsters του OLBG επιλέγουν ισοπαλία. Επιλογή με αξία κατά το μοντέλο: over 2.5 γκολ σε απόδοση 2.48.",
+"hash": "fb173eb5e3b7",
+"t": "Cagliari (13η, 17 βαθμοί) – Genoa (14η, 17 βαθμοί). Φόρμα στα τελευταία 5: Cagliari καμία νίκη, Genoa μόνο μία νίκη. Το μοντέλο προτιμά Cagliari (37%, σκορ περίπου 1.3-1.2), όσο περίπου και η αγορά. Στα γκολ διαφωνεί με την αγορά: over 2.5 45% έναντι 38%. Στους tipsters, 16 από 24 tipsters του OLBG επιλέγουν ισοπαλία. Επιλογή με αξία κατά το μοντέλο: over 2.5 γκολ σε απόδοση 2.48.",
 "src": "template"
 },
 "E0|2027-01-02|Brighton|Man United": {
-"hash": "2593c52940ec",
-"t": "Brighton (3η, 34 βαθμοί) – Man United (15η, 17 βαθμοί). Φόρμα στα τελευταία 5: Brighton 3 νίκες, Man United 3 νίκες. Το μοντέλο προτιμά Brighton (57%, σκορ περίπου 2.0-1.1), πιο σίγουρο από την αγορά (52%). Στους tipsters, 29 από 56 tipsters του OLBG επιλέγουν Brighton. Επιλογή με αξία κατά το μοντέλο: 1Χ2: Brighton σε απόδοση 1.80.",
+"hash": "979cc98e244b",
+"t": "Brighton (3η, 34 βαθμοί) – Man United (15η, 17 βαθμοί). Φόρμα στα τελευταία 5: Brighton 3 νίκες, Man United 3 νίκες. Το μοντέλο προτιμά Brighton (57%, σκορ περίπου 2.0-1.1), πιο σίγουρο από την αγορά (52%). Στους tipsters, 99 από 175 tipsters του OLBG επιλέγουν Brighton. Το Betarades προτείνει «Over 3 ασιατικό (1.90)». Επιλογή με αξία κατά το μοντέλο: 1Χ2: Brighton σε απόδοση 1.80.",
 "src": "template"
 },
 "SP1|2027-01-02|Vallecano|Ath Madrid": {
-"hash": "742bcfe52f0c",
-"t": "Vallecano (11η, 21 βαθμοί) – Ath Madrid (3η, 38 βαθμοί). Φόρμα στα τελευταία 5: Vallecano 3 νίκες, Ath Madrid 2 νίκες. Το μοντέλο προτιμά Ath Madrid (49%, σκορ περίπου 1.3-1.8), λιγότερο σίγουρο από την αγορά (56%). Στα γκολ διαφωνεί με την αγορά: over 2.5 61% έναντι 56%. Στους tipsters, 3 από 3 tipsters του OLBG επιλέγουν Atletico Madrid. Επιλογή με αξία κατά το μοντέλο: over 2.5 γκολ σε απόδοση 1.68.",
+"hash": "537158924b87",
+"t": "Vallecano (11η, 21 βαθμοί) – Ath Madrid (3η, 38 βαθμοί). Φόρμα στα τελευταία 5: Vallecano 3 νίκες, Ath Madrid 2 νίκες. Το μοντέλο προτιμά Ath Madrid (49%, σκορ περίπου 1.3-1.8), λιγότερο σίγουρο από την αγορά (56%). Στα γκολ διαφωνεί με την αγορά: over 2.5 61% έναντι 56%. Στους tipsters, 38 από 44 tipsters του OLBG επιλέγουν Atletico Madrid. Επιλογή με αξία κατά το μοντέλο: over 2.5 γκολ σε απόδοση 1.68.",
 "src": "template"
 },
 "I1|2027-01-02|Fiorentina|Lazio": {
-"hash": "9634362f9f75",
-"t": "Fiorentina (17η, 12 βαθμοί) – Lazio (1η, 42 βαθμοί). Φόρμα στα τελευταία 5: Fiorentina μόνο μία νίκη, Lazio 4 νίκες. Το μοντέλο προτιμά Lazio (51%, σκορ περίπου 1.2-1.8), όσο περίπου και η αγορά. Επιλογή με αξία κατά το μοντέλο: under 2.5 γκολ σε απόδοση 2.35.",
+"hash": "f86dea5fdcb9",
+"t": "Fiorentina (17η, 12 βαθμοί) – Lazio (1η, 42 βαθμοί). Φόρμα στα τελευταία 5: Fiorentina μόνο μία νίκη, Lazio 4 νίκες. Το μοντέλο προτιμά Lazio (51%, σκορ περίπου 1.2-1.8), όσο περίπου και η αγορά. Στους tipsters, 38 από 41 tipsters του OLBG επιλέγουν Lazio. Επιλογή με αξία κατά το μοντέλο: under 2.5 γκολ σε απόδοση 2.35.",
 "src": "template"
 },
 "I1|2027-01-02|Torino|Venezia": {
-"hash": "14ee978f94a5",
-"t": "Torino (11η, 19 βαθμοί) – Venezia (19η, 11 βαθμοί). Φόρμα στα τελευταία 5: Torino μόνο μία νίκη, Venezia μόνο μία νίκη. Το μοντέλο προτιμά Torino (46%, σκορ περίπου 1.6-1.2), πιο σίγουρο από την αγορά (42%). Επιλογή με αξία κατά το μοντέλο: 1Χ2: Torino σε απόδοση 2.25.",
+"hash": "ac2c99105e7c",
+"t": "Torino (11η, 19 βαθμοί) – Venezia (19η, 11 βαθμοί). Φόρμα στα τελευταία 5: Torino μόνο μία νίκη, Venezia μόνο μία νίκη. Το μοντέλο προτιμά Torino (46%, σκορ περίπου 1.6-1.2), πιο σίγουρο από την αγορά (42%). Στους tipsters, 24 από 26 tipsters του OLBG επιλέγουν Torino. Επιλογή με αξία κατά το μοντέλο: 1Χ2: Torino σε απόδοση 2.25.",
 "src": "template"
 },
 "E0|2027-01-02|Arsenal|Ipswich": {
-"hash": "e21546028660",
-"t": "Arsenal (1η, 41 βαθμοί) – Ipswich (20η, 13 βαθμοί). Φόρμα στα τελευταία 5: Arsenal 3 νίκες, Ipswich καμία νίκη. Το μοντέλο προτιμά Arsenal (84%, σκορ περίπου 2.7-0.6), όσο περίπου και η αγορά. Στους tipsters, 47 από 50 tipsters του OLBG επιλέγουν Arsenal.",
+"hash": "2a32e87761d9",
+"t": "Arsenal (1η, 41 βαθμοί) – Ipswich (20η, 13 βαθμοί). Φόρμα στα τελευταία 5: Arsenal 3 νίκες, Ipswich καμία νίκη. Το μοντέλο προτιμά Arsenal (84%, σκορ περίπου 2.7-0.6), όσο περίπου και η αγορά. Στους tipsters, 108 από 117 tipsters του OLBG επιλέγουν Arsenal.",
 "src": "template"
 },
 "E0|2027-01-02|Brentford|Crystal Palace": {
-"hash": "29844f51ef38",
-"t": "Brentford (6η, 29 βαθμοί) – Crystal Palace (19η, 13 βαθμοί). Φόρμα στα τελευταία 5: Brentford 2 νίκες, Crystal Palace μόνο μία νίκη. Το μοντέλο προτιμά Brentford (61%, σκορ περίπου 2.0-1.0), όσο περίπου και η αγορά. Στους tipsters, 10 από 20 tipsters του OLBG επιλέγουν ισοπαλία. Επιλογή με αξία κατά το μοντέλο: under 2.5 γκολ σε απόδοση 2.36.",
+"hash": "37067f3ecd44",
+"t": "Brentford (6η, 29 βαθμοί) – Crystal Palace (19η, 13 βαθμοί). Φόρμα στα τελευταία 5: Brentford 2 νίκες, Crystal Palace μόνο μία νίκη. Το μοντέλο προτιμά Brentford (61%, σκορ περίπου 2.0-1.0), όσο περίπου και η αγορά. Στους tipsters, 51 από 87 tipsters του OLBG επιλέγουν Brentford. Επιλογή με αξία κατά το μοντέλο: under 2.5 γκολ σε απόδοση 2.36.",
 "src": "template"
 },
 "E0|2027-01-02|Liverpool|Coventry": {
-"hash": "f963bbaadeaa",
-"t": "Liverpool (4η, 33 βαθμοί) – Coventry (17η, 16 βαθμοί). Φόρμα στα τελευταία 5: Liverpool 2 νίκες, Coventry καμία νίκη. Το μοντέλο προτιμά Liverpool (74%, σκορ περίπου 2.4-0.8), όσο περίπου και η αγορά. Στα γκολ διαφωνεί με την αγορά: over 2.5 64% έναντι 71%. Στους tipsters, 40 από 42 tipsters του OLBG επιλέγουν Liverpool. Επιλογή με αξία κατά το μοντέλο: under 2.5 γκολ σε απόδοση 3.21.",
+"hash": "2cbf69d77aeb",
+"t": "Liverpool (4η, 33 βαθμοί) – Coventry (17η, 16 βαθμοί). Φόρμα στα τελευταία 5: Liverpool 2 νίκες, Coventry καμία νίκη. Το μοντέλο προτιμά Liverpool (74%, σκορ περίπου 2.4-0.8), όσο περίπου και η αγορά. Στα γκολ διαφωνεί με την αγορά: over 2.5 64% έναντι 71%. Στους tipsters, 97 από 106 tipsters του OLBG επιλέγουν Liverpool. Επιλογή με αξία κατά το μοντέλο: under 2.5 γκολ σε απόδοση 3.21.",
 "src": "template"
 },
 "E0|2027-01-02|Nott'm Forest|Fulham": {
-"hash": "48d037249335",
-"t": "Nott'm Forest (13η, 19 βαθμοί) – Fulham (18η, 13 βαθμοί). Φόρμα στα τελευταία 5: Nott'm Forest μόνο μία νίκη, Fulham καμία νίκη. Το μοντέλο προτιμά Nott'm Forest (50%, σκορ περίπου 1.6-1.0), όσο περίπου και η αγορά. Στους tipsters, 12 από 25 tipsters του OLBG επιλέγουν ισοπαλία.",
+"hash": "96c32955d471",
+"t": "Nott'm Forest (13η, 19 βαθμοί) – Fulham (18η, 13 βαθμοί). Φόρμα στα τελευταία 5: Nott'm Forest μόνο μία νίκη, Fulham καμία νίκη. Το μοντέλο προτιμά Nott'm Forest (50%, σκορ περίπου 1.6-1.0), όσο περίπου και η αγορά. Στους tipsters, 53 από 90 tipsters του OLBG επιλέγουν Nottm Forest. Το Betarades προτείνει «Άσσος (νίκη γηπεδούχου) (1.93)».",
 "src": "template"
 },
 "E0|2027-01-02|Sunderland|Hull": {
-"hash": "4aef7c828dc8",
-"t": "Sunderland (16η, 17 βαθμοί) – Hull (11η, 25 βαθμοί). Φόρμα στα τελευταία 5: Sunderland 2 νίκες, Hull 2 νίκες. Το μοντέλο προτιμά Sunderland (49%, σκορ περίπου 1.5-1.0), όσο περίπου και η αγορά. Στους tipsters, 10 από 26 tipsters του OLBG επιλέγουν Hull. Επιλογή με αξία κατά το μοντέλο: over 2.5 γκολ σε απόδοση 2.18.",
+"hash": "6404c64fb657",
+"t": "Sunderland (16η, 17 βαθμοί) – Hull (11η, 25 βαθμοί). Φόρμα στα τελευταία 5: Sunderland 2 νίκες, Hull 2 νίκες. Το μοντέλο προτιμά Sunderland (49%, σκορ περίπου 1.5-1.0), όσο περίπου και η αγορά. Στους tipsters, 33 από 83 tipsters του OLBG επιλέγουν ισοπαλία. Επιλογή με αξία κατά το μοντέλο: over 2.5 γκολ σε απόδοση 2.18.",
 "src": "template"
 },
 "SP1|2027-01-02|Levante|Valencia": {
-"hash": "d31c32a6214b",
-"t": "Levante (18η, 13 βαθμοί) – Valencia (15η, 17 βαθμοί). Φόρμα στα τελευταία 5: Levante καμία νίκη, Valencia 2 νίκες. Το μοντέλο προτιμά Levante (44%, σκορ περίπου 1.4-1.1), πιο σίγουρο από την αγορά (37%). Επιλογή με αξία κατά το μοντέλο: 1Χ2: Levante σε απόδοση 2.57.",
+"hash": "a6b5eccdcc35",
+"t": "Levante (18η, 13 βαθμοί) – Valencia (15η, 17 βαθμοί). Φόρμα στα τελευταία 5: Levante καμία νίκη, Valencia 2 νίκες. Το μοντέλο προτιμά Levante (44%, σκορ περίπου 1.4-1.1), πιο σίγουρο από την αγορά (37%). Το Betarades προτείνει «Over 5.5 κάρτες (1.78)». Επιλογή με αξία κατά το μοντέλο: 1Χ2: Levante σε απόδοση 2.57.",
 "src": "template"
 },
 "F1|2027-01-02|Brest|Marseille": {
@@ -100,23 +65,23 @@
 "src": "template"
 },
 "I1|2027-01-02|Roma|Frosinone": {
-"hash": "df0b89eab7d7",
-"t": "Roma (4η, 33 βαθμοί) – Frosinone (7η, 27 βαθμοί). Φόρμα στα τελευταία 5: Roma 2 νίκες, Frosinone 2 νίκες. Το μοντέλο προτιμά Roma (67%, σκορ περίπου 2.5-1.2), όσο περίπου και η αγορά. Στα γκολ διαφωνεί με την αγορά: over 2.5 73% έναντι 78%. Στους tipsters, 7 από 8 tipsters του OLBG επιλέγουν Roma. Επιλογή με αξία κατά το μοντέλο: under 2.5 γκολ σε απόδοση 4.30.",
+"hash": "d7066e4b24aa",
+"t": "Roma (4η, 33 βαθμοί) – Frosinone (7η, 27 βαθμοί). Φόρμα στα τελευταία 5: Roma 2 νίκες, Frosinone 2 νίκες. Το μοντέλο προτιμά Roma (67%, σκορ περίπου 2.5-1.2), όσο περίπου και η αγορά. Στα γκολ διαφωνεί με την αγορά: over 2.5 73% έναντι 78%. Στους tipsters, 23 από 27 tipsters του OLBG επιλέγουν Roma. Επιλογή με αξία κατά το μοντέλο: under 2.5 γκολ σε απόδοση 4.30.",
 "src": "template"
 },
 "E0|2027-01-02|Bournemouth|Aston Villa": {
-"hash": "60c75175e0ac",
-"t": "Bournemouth (10η, 26 βαθμοί) – Aston Villa (8η, 28 βαθμοί). Φόρμα στα τελευταία 5: Bournemouth μόνο μία νίκη, Aston Villa 3 νίκες. Το μοντέλο προτιμά Bournemouth (46%, σκορ περίπου 1.6-1.2), πιο σίγουρο από την αγορά (42%). Στους tipsters, 10 από 21 tipsters του OLBG επιλέγουν Aston Villa. Επιλογή με αξία κατά το μοντέλο: 1Χ2: Bournemouth σε απόδοση 2.26.",
+"hash": "ed4bc9a1a603",
+"t": "Bournemouth (10η, 26 βαθμοί) – Aston Villa (8η, 28 βαθμοί). Φόρμα στα τελευταία 5: Bournemouth μόνο μία νίκη, Aston Villa 3 νίκες. Το μοντέλο προτιμά Bournemouth (46%, σκορ περίπου 1.6-1.2), πιο σίγουρο από την αγορά (42%). Στους tipsters, 30 από 62 tipsters του OLBG επιλέγουν Aston Villa. Επιλογή με αξία κατά το μοντέλο: 1Χ2: Bournemouth σε απόδοση 2.26.",
 "src": "template"
 },
 "SP1|2027-01-02|Sociedad|Osasuna": {
-"hash": "02b1c88c0945",
-"t": "Sociedad (8η, 25 βαθμοί) – Osasuna (14η, 19 βαθμοί). Φόρμα στα τελευταία 5: Sociedad μόνο μία νίκη, Osasuna 2 νίκες. Το μοντέλο προτιμά Sociedad (49%, σκορ περίπου 1.7-1.2), λιγότερο σίγουρο από την αγορά (58%). Επιλογή με αξία κατά το μοντέλο: 1Χ2: ισοπαλία σε απόδοση 4.13.",
+"hash": "e52a1e3efe66",
+"t": "Sociedad (8η, 25 βαθμοί) – Osasuna (14η, 19 βαθμοί). Φόρμα στα τελευταία 5: Sociedad μόνο μία νίκη, Osasuna 2 νίκες. Το μοντέλο προτιμά Sociedad (49%, σκορ περίπου 1.7-1.2), λιγότερο σίγουρο από την αγορά (58%). Στους tipsters, 15 από 16 tipsters του OLBG επιλέγουν Real Sociedad. Το Betarades προτείνει «1 & Over 1.5 (1.91)». Επιλογή με αξία κατά το μοντέλο: 1Χ2: ισοπαλία σε απόδοση 4.13.",
 "src": "template"
 },
 "I1|2027-01-02|Monza|Milan": {
-"hash": "dbd2a0612bbb",
-"t": "Monza (12η, 19 βαθμοί) – Milan (3η, 35 βαθμοί). Φόρμα στα τελευταία 5: Monza 4 νίκες, Milan 3 νίκες. Το μοντέλο προτιμά Milan (54%, σκορ περίπου 1.1-1.8), όσο περίπου και η αγορά. Στους tipsters, 5 από 5 tipsters του OLBG επιλέγουν AC Milan.",
+"hash": "103c5202ea8a",
+"t": "Monza (12η, 19 βαθμοί) – Milan (3η, 35 βαθμοί). Φόρμα στα τελευταία 5: Monza 4 νίκες, Milan 3 νίκες. Το μοντέλο προτιμά Milan (54%, σκορ περίπου 1.1-1.8), όσο περίπου και η αγορά. Στους tipsters, 20 από 23 tipsters του OLBG επιλέγουν AC Milan. Το Betarades προτείνει «Μορέιρα over 1.5 σουτ (1.77)».",
 "src": "template"
 },
 "F1|2027-01-02|Lorient|Auxerre": {
@@ -125,8 +90,8 @@
 "src": "template"
 },
 "F1|2027-01-02|Monaco|Nice": {
-"hash": "4a21b4197559",
-"t": "Monaco (5η, 23 βαθμοί) – Nice (11η, 20 βαθμοί). Φόρμα στα τελευταία 5: Monaco 2 νίκες, Nice 2 νίκες. Το μοντέλο προτιμά Monaco (49%, σκορ περίπου 1.7-1.2), όσο περίπου και η αγορά. Στους tipsters, 2 από 2 tipsters του OLBG επιλέγουν Monaco. Επιλογή με αξία κατά το μοντέλο: 1Χ2: ισοπαλία σε απόδοση 3.70.",
+"hash": "538feeaf00af",
+"t": "Monaco (5η, 23 βαθμοί) – Nice (11η, 20 βαθμοί). Φόρμα στα τελευταία 5: Monaco 2 νίκες, Nice 2 νίκες. Το μοντέλο προτιμά Monaco (49%, σκορ περίπου 1.7-1.2), όσο περίπου και η αγορά. Στους tipsters, 2 από 2 tipsters του OLBG επιλέγουν Monaco. Το Betarades προτείνει «Over 3 ασιατικό (2.08)». Επιλογή με αξία κατά το μοντέλο: 1Χ2: ισοπαλία σε απόδοση 3.70.",
 "src": "template"
 },
 "F1|2027-01-02|Toulouse|Angers": {
@@ -140,53 +105,53 @@
 "src": "template"
 },
 "SP1|2027-01-02|Espanol|Barcelona": {
-"hash": "e8cb8945e27a",
-"t": "Espanol (10η, 21 βαθμοί) – Barcelona (1η, 51 βαθμοί). Φόρμα στα τελευταία 5: Espanol 2 νίκες, Barcelona 5 νίκες — όλες. Το μοντέλο προτιμά Barcelona (75%, σκορ περίπου 0.8-2.4), λιγότερο σίγουρο από την αγορά (81%). Στα γκολ διαφωνεί με την αγορά: over 2.5 63% έναντι 74%. Επιλογή με αξία κατά το μοντέλο: under 2.5 γκολ σε απόδοση 3.67.",
+"hash": "9b1e60a004fa",
+"t": "Espanol (10η, 21 βαθμοί) – Barcelona (1η, 51 βαθμοί). Φόρμα στα τελευταία 5: Espanol 2 νίκες, Barcelona 5 νίκες — όλες. Το μοντέλο προτιμά Barcelona (75%, σκορ περίπου 0.8-2.4), λιγότερο σίγουρο από την αγορά (81%). Στα γκολ διαφωνεί με την αγορά: over 2.5 63% έναντι 74%. Στους tipsters, 18 από 19 tipsters του OLBG επιλέγουν Barcelona. Επιλογή με αξία κατά το μοντέλο: under 2.5 γκολ σε απόδοση 3.67.",
 "src": "template"
 },
 "NBA|2027-01-03|DEN|NY": {
-"hash": "7ae4238b8e5d",
-"t": "Denver Nuggets (11η, 19-13, εντός 6-7) – New York Knicks (17η, 17-17, εκτός 9-9). Φόρμα στα τελευταία 5: Denver Nuggets 4 νίκες, New York Knicks 2 νίκες. Εκτός Denver Nuggets: Rui Hachimura. Εκτός New York Knicks: Miles McBride. Το μοντέλο προτιμά Denver Nuggets (56%, σκορ περίπου 112-110).",
+"hash": "404cd27c8dbd",
+"t": "Denver Nuggets (11η, 19-13, εντός 6-7) – New York Knicks (17η, 17-17, εκτός 9-9). Φόρμα στα τελευταία 5: Denver Nuggets 4 νίκες, New York Knicks 2 νίκες. Εκτός Denver Nuggets: Rui Hachimura, Derrick Jones Jr.. Εκτός New York Knicks: Miles McBride. Το μοντέλο προτιμά Denver Nuggets (62%, σκορ περίπου 116-112), όσο περίπου και η αγορά. Επιλογή με αξία κατά το μοντέλο: over 225.5 πόντων σε απόδοση 1.89.",
 "src": "template"
 },
 "NBA|2027-01-03|NO|MIA": {
-"hash": "c8b76eed2ffe",
-"t": "New Orleans Pelicans (27η, 8-28, εντός 4-16) – Miami Heat (13η, 20-14, εκτός 7-9). Φόρμα στα τελευταία 5: New Orleans Pelicans καμία νίκη, Miami Heat καμία νίκη. Το μοντέλο προτιμά Miami Heat (63%, σκορ περίπου 114-119).",
+"hash": "8f5afe7c1920",
+"t": "New Orleans Pelicans (27η, 8-28, εντός 4-16) – Miami Heat (13η, 20-14, εκτός 7-9). Φόρμα στα τελευταία 5: New Orleans Pelicans καμία νίκη, Miami Heat καμία νίκη. Το μοντέλο προτιμά Miami Heat (72%, σκορ περίπου 112-119), πιο σίγουρο από την αγορά (68%). Επιλογή με αξία κατά το μοντέλο: νίκη Miami Heat σε απόδοση 1.42.",
 "src": "template"
 },
 "NBA|2027-01-03|IND|MIN": {
-"hash": "5c242aac9219",
-"t": "Indiana Pacers (20η, 15-19, εντός 7-9) – Minnesota Timberwolves (7η, 22-13, εκτός 12-4). Φόρμα στα τελευταία 5: Indiana Pacers 3 νίκες, Minnesota Timberwolves 2 νίκες. Εκτός Indiana Pacers: Tyrese Haliburton, Quenton Jackson. Εκτός Minnesota Timberwolves: Anthony Edwards, Jonathan Kuminga, Terrence Shannon Jr., Bones Hyland. Το μοντέλο προτιμά Minnesota Timberwolves (57%, σκορ περίπου 111-113).",
+"hash": "7acd697e239d",
+"t": "Indiana Pacers (21η, 15-19, εντός 7-9) – Minnesota Timberwolves (7η, 22-13, εκτός 12-4). Φόρμα στα τελευταία 5: Indiana Pacers 3 νίκες, Minnesota Timberwolves 2 νίκες. Εκτός Indiana Pacers: Tyrese Haliburton, Quenton Jackson. Εκτός Minnesota Timberwolves: Anthony Edwards, Jonathan Kuminga, Terrence Shannon Jr., Bones Hyland. Το μοντέλο προτιμά Minnesota Timberwolves (59%, σκορ περίπου 112-116), όσο περίπου και η αγορά. Στους tipsters, 1 από 1 tipsters του OLBG επιλέγουν MIN Timberwolves. Επιλογή με αξία κατά το μοντέλο: χάντικαπ Minnesota Timberwolves σε απόδοση 1.85.",
 "src": "template"
 },
 "NBA|2027-01-03|ATL|DAL": {
-"hash": "00b243493a88",
-"t": "Atlanta Hawks (10η, 20-13, εντός 10-7) – Dallas Mavericks (6η, 20-11, εκτός 8-6). Φόρμα στα τελευταία 5: Atlanta Hawks 3 νίκες, Dallas Mavericks 5 νίκες — όλες. Εκτός Atlanta Hawks: Jalen Johnson, Aaron Wiggins. Εκτός Dallas Mavericks: Kyrie Irving, P.J. Washington. Το μοντέλο προτιμά Atlanta Hawks (61%, σκορ περίπου 115-111).",
+"hash": "39bc9eb3c213",
+"t": "Atlanta Hawks (10η, 20-13, εντός 10-7) – Dallas Mavericks (5η, 21-11, εκτός 9-6). Φόρμα στα τελευταία 5: Atlanta Hawks 3 νίκες, Dallas Mavericks 5 νίκες — όλες. Εκτός Atlanta Hawks: Jalen Johnson, Aaron Wiggins. Εκτός Dallas Mavericks: Kyrie Irving, P.J. Washington. Το μοντέλο προτιμά Atlanta Hawks (67%, σκορ περίπου 115-109), όσο περίπου και η αγορά. Επιλογή με αξία κατά το μοντέλο: χάντικαπ Dallas Mavericks σε απόδοση 1.95.",
 "src": "template"
 },
 "NBA|2027-01-03|CHI|LAL": {
-"hash": "665f2c1db4c7",
-"t": "Chicago Bulls (23η, 13-20, εντός 6-11) – Los Angeles Lakers (3η, 26-8, εκτός 14-3). Φόρμα στα τελευταία 5: Chicago Bulls μόνο μία νίκη, Los Angeles Lakers 3 νίκες. Εκτός Chicago Bulls: Jalen Smith. Εκτός Los Angeles Lakers: Walker Kessler. Το μοντέλο προτιμά Los Angeles Lakers (53%, σκορ περίπου 115-116).",
+"hash": "3339cfa8d991",
+"t": "Chicago Bulls (23η, 13-20, εντός 6-11) – Los Angeles Lakers (3η, 26-8, εκτός 14-3). Φόρμα στα τελευταία 5: Chicago Bulls μόνο μία νίκη, Los Angeles Lakers 3 νίκες. Εκτός Chicago Bulls: Jalen Smith. Το μοντέλο προτιμά Los Angeles Lakers (73%, σκορ περίπου 113-120), όσο περίπου και η αγορά. Στους tipsters, 1 από 2 tipsters του OLBG επιλέγουν CHI Bulls. Επιλογή με αξία κατά το μοντέλο: χάντικαπ Los Angeles Lakers σε απόδοση 1.95.",
 "src": "template"
 },
 "NBA|2027-01-03|OKC|UTAH": {
-"hash": "17394ae50bc0",
-"t": "Oklahoma City Thunder (12η, 20-14, εντός 10-5) – Utah Jazz (26η, 9-25, εκτός 6-11). Φόρμα στα τελευταία 5: Oklahoma City Thunder 5 νίκες — όλες, Utah Jazz 2 νίκες. Εκτός Oklahoma City Thunder: Ajay Mitchell, Jalen Williams, Chet Holmgren. Εκτός Utah Jazz: Darryn Peterson, Ace Bailey, Jaxson Hayes. Το μοντέλο προτιμά Oklahoma City Thunder (84%, σκορ περίπου 120-107).",
+"hash": "ec867c95862c",
+"t": "Oklahoma City Thunder (12η, 20-14, εντός 10-5) – Utah Jazz (26η, 9-26, εκτός 6-11). Φόρμα στα τελευταία 5: Oklahoma City Thunder 5 νίκες — όλες, Utah Jazz 2 νίκες. Εκτός Oklahoma City Thunder: Ajay Mitchell, Jalen Williams, Chet Holmgren. Εκτός Utah Jazz: Darryn Peterson. Το μοντέλο προτιμά Oklahoma City Thunder (83%, σκορ περίπου 121-110), όσο περίπου και η αγορά. Στους tipsters, 1 από 1 tipsters του OLBG επιλέγουν OKC Thunder.",
 "src": "template"
 },
 "NBA|2027-01-03|GS|BKN": {
-"hash": "9482f6204074",
-"t": "Golden State Warriors (18η, 17-17, εντός 12-4) – Brooklyn Nets (24η, 13-21, εκτός 8-10). Φόρμα στα τελευταία 5: Golden State Warriors 2 νίκες, Brooklyn Nets 2 νίκες. Εκτός Golden State Warriors: Brandin Podziemski, De'Anthony Melton. Εκτός Brooklyn Nets: Nolan Traore. Το μοντέλο προτιμά Golden State Warriors (54%, σκορ περίπου 112-111).",
+"hash": "2d79bf4f0118",
+"t": "Golden State Warriors (18η, 17-17, εντός 12-4) – Brooklyn Nets (24η, 13-21, εκτός 8-10). Φόρμα στα τελευταία 5: Golden State Warriors 2 νίκες, Brooklyn Nets 2 νίκες. Εκτός Golden State Warriors: Brandin Podziemski, De'Anthony Melton. Εκτός Brooklyn Nets: Nolan Traore. Το μοντέλο προτιμά Golden State Warriors (73%, σκορ περίπου 117-110), όσο περίπου και η αγορά. Επιλογή με αξία κατά το μοντέλο: χάντικαπ Brooklyn Nets σε απόδοση 1.89.",
 "src": "template"
 },
 "NBA|2027-01-03|PHX|SAC": {
-"hash": "51cf9e248ed3",
-"t": "Phoenix Suns (16η, 18-16, εντός 10-9) – Sacramento Kings (30η, 4-28, εκτός 2-11). Φόρμα στα τελευταία 5: Phoenix Suns 3 νίκες, Sacramento Kings καμία νίκη. Στο πρώτο φετινό ματς: Phoenix Suns – Sacramento Kings 116-101. Εκτός Phoenix Suns: Dillon Brooks. Το μοντέλο προτιμά Phoenix Suns (81%, σκορ περίπου 118-107).",
+"hash": "263dfe1c3868",
+"t": "Phoenix Suns (16η, 18-16, εντός 10-9) – Sacramento Kings (30η, 4-28, εκτός 2-11). Φόρμα στα τελευταία 5: Phoenix Suns 3 νίκες, Sacramento Kings καμία νίκη. Στο πρώτο φετινό ματς: Phoenix Suns – Sacramento Kings 116-101. Εκτός Phoenix Suns: Dillon Brooks. Το μοντέλο προτιμά Phoenix Suns (84%, σκορ περίπου 120-106), όσο περίπου και η αγορά. Στους tipsters, 1 από 1 tipsters του OLBG επιλέγουν PHX Suns.",
 "src": "template"
 },
 "NBA|2027-01-03|POR|BOS": {
-"hash": "6f59cf6fb002",
-"t": "Portland Trail Blazers (14η, 18-15, εντός 8-6) – Boston Celtics (2η, 26-8, εκτός 11-6). Φόρμα στα τελευταία 5: Portland Trail Blazers μόνο μία νίκη, Boston Celtics 5 νίκες — όλες. Στο πρώτο φετινό ματς: Boston Celtics – Portland Trail Blazers 107-104. Το μοντέλο προτιμά Boston Celtics (64%, σκορ περίπου 106-111).",
+"hash": "3e86a4ad5313",
+"t": "Portland Trail Blazers (14η, 18-15, εντός 8-6) – Boston Celtics (2η, 27-8, εκτός 12-6). Φόρμα στα τελευταία 5: Portland Trail Blazers μόνο μία νίκη, Boston Celtics 5 νίκες — όλες. Στο πρώτο φετινό ματς: Boston Celtics – Portland Trail Blazers 107-104. Το μοντέλο προτιμά Boston Celtics (55%, σκορ περίπου 111-113), όσο περίπου και η αγορά. Στους tipsters, 1 από 1 tipsters του OLBG επιλέγουν BOS Celtics. Επιλογή με αξία κατά το μοντέλο: over 220.5 πόντων σε απόδοση 1.89.",
 "src": "template"
 },
 "GBL|2027-01-03|00000010|B742845D": {
@@ -210,8 +175,8 @@
 "src": "template"
 },
 "E0|2027-01-03|Chelsea|Newcastle": {
-"hash": "bf87a4645a59",
-"t": "Chelsea (7η, 29 βαθμοί) – Newcastle (9η, 26 βαθμοί). Φόρμα στα τελευταία 5: Chelsea 3 νίκες, Newcastle 2 νίκες. Το μοντέλο προτιμά Chelsea (56%, σκορ περίπου 1.9-1.1), όσο περίπου και η αγορά. Στους tipsters, 9 από 15 tipsters του OLBG επιλέγουν Chelsea.",
+"hash": "32b80879409c",
+"t": "Chelsea (7η, 29 βαθμοί) – Newcastle (9η, 26 βαθμοί). Φόρμα στα τελευταία 5: Chelsea 3 νίκες, Newcastle 2 νίκες. Το μοντέλο προτιμά Chelsea (56%, σκορ περίπου 1.9-1.1), όσο περίπου και η αγορά. Στους tipsters, 15 από 25 tipsters του OLBG επιλέγουν Chelsea.",
 "src": "template"
 },
 "F1|2027-01-03|Le Mans|Lyon": {
@@ -230,8 +195,8 @@
 "src": "template"
 },
 "I1|2027-01-03|Como|Lecce": {
-"hash": "f656869e6249",
-"t": "Como (5η, 33 βαθμοί) – Lecce (16η, 13 βαθμοί). Φόρμα στα τελευταία 5: Como 3 νίκες, Lecce μόνο μία νίκη. Το μοντέλο προτιμά Como (70%, σκορ περίπου 2.2-0.8), λιγότερο σίγουρο από την αγορά (75%). Στα γκολ διαφωνεί με την αγορά: over 2.5 58% έναντι 64%. Στους tipsters, 3 από 3 tipsters του OLBG επιλέγουν Como. Επιλογή με αξία κατά το μοντέλο: under 2.5 γκολ σε απόδοση 2.61.",
+"hash": "a5bc8b6092bc",
+"t": "Como (5η, 33 βαθμοί) – Lecce (16η, 13 βαθμοί). Φόρμα στα τελευταία 5: Como 3 νίκες, Lecce μόνο μία νίκη. Το μοντέλο προτιμά Como (70%, σκορ περίπου 2.2-0.8), λιγότερο σίγουρο από την αγορά (75%). Στα γκολ διαφωνεί με την αγορά: over 2.5 58% έναντι 64%. Στους tipsters, 10 από 10 tipsters του OLBG επιλέγουν Como. Επιλογή με αξία κατά το μοντέλο: under 2.5 γκολ σε απόδοση 2.61.",
 "src": "template"
 },
 "I1|2027-01-03|Udinese|Atalanta": {
@@ -245,8 +210,8 @@
 "src": "template"
 },
 "SP1|2027-01-03|Real Madrid|Getafe": {
-"hash": "ef5d5ba4ad11",
-"t": "Real Madrid (2η, 43 βαθμοί) – Getafe (16η, 16 βαθμοί). Φόρμα στα τελευταία 5: Real Madrid 3 νίκες, Getafe μόνο μία νίκη. Το μοντέλο προτιμά Real Madrid (82%, σκορ περίπου 2.7-0.7), λιγότερο σίγουρο από την αγορά (87%). Στα γκολ διαφωνεί με την αγορά: over 2.5 67% έναντι 72%. Στους tipsters, 4 από 4 tipsters του OLBG επιλέγουν Real Madrid. Επιλογή με αξία κατά το μοντέλο: under 2.5 γκολ σε απόδοση 3.36.",
+"hash": "69002c747c89",
+"t": "Real Madrid (2η, 43 βαθμοί) – Getafe (16η, 16 βαθμοί). Φόρμα στα τελευταία 5: Real Madrid 3 νίκες, Getafe μόνο μία νίκη. Το μοντέλο προτιμά Real Madrid (82%, σκορ περίπου 2.7-0.7), λιγότερο σίγουρο από την αγορά (87%). Στα γκολ διαφωνεί με την αγορά: over 2.5 67% έναντι 72%. Στους tipsters, 8 από 8 tipsters του OLBG επιλέγουν Real Madrid. Επιλογή με αξία κατά το μοντέλο: under 2.5 γκολ σε απόδοση 3.36.",
 "src": "template"
 },
 "GBL|2027-01-03|00000005|00000011": {
@@ -265,8 +230,8 @@
 "src": "template"
 },
 "E0|2027-01-03|Man City|Tottenham": {
-"hash": "08e141d982f2",
-"t": "Man City (2η, 35 βαθμοί) – Tottenham (12η, 24 βαθμοί). Φόρμα στα τελευταία 5: Man City 2 νίκες, Tottenham μόνο μία νίκη. Το μοντέλο προτιμά Man City (64%, σκορ περίπου 2.0-0.9), πιο σίγουρο από την αγορά (57%). Στους tipsters, 14 από 17 tipsters του OLBG επιλέγουν Man City. Επιλογή με αξία κατά το μοντέλο: 1Χ2: Man City σε απόδοση 1.65.",
+"hash": "2dde56298d2e",
+"t": "Man City (2η, 35 βαθμοί) – Tottenham (12η, 24 βαθμοί). Φόρμα στα τελευταία 5: Man City 2 νίκες, Tottenham μόνο μία νίκη. Το μοντέλο προτιμά Man City (64%, σκορ περίπου 2.0-0.9), πιο σίγουρο από την αγορά (57%). Στους tipsters, 19 από 23 tipsters του OLBG επιλέγουν Man City. Επιλογή με αξία κατά το μοντέλο: 1Χ2: Man City σε απόδοση 1.65.",
 "src": "template"
 },
 "I1|2027-01-03|Parma|Napoli": {
@@ -302,6 +267,51 @@
 "SP1|2027-01-03|Celta|La Coruna": {
 "hash": "179af325f321",
 "t": "Celta (17η, 14 βαθμοί) – La Coruna (13η, 19 βαθμοί). Φόρμα στα τελευταία 5: Celta καμία νίκη, La Coruna μόνο μία νίκη. Το μοντέλο προτιμά Celta (48%, σκορ περίπου 1.5-1.0), όσο περίπου και η αγορά.",
+"src": "template"
+},
+"NBA|2027-01-04|DEN|DET": {
+"hash": "ca115a8a6b85",
+"t": "Denver Nuggets (11η, 19-13, εντός 6-7) – Detroit Pistons (9η, 21-13, εκτός 11-6). Φόρμα στα τελευταία 5: Denver Nuggets 4 νίκες, Detroit Pistons 4 νίκες. Στο πρώτο φετινό ματς: Detroit Pistons – Denver Nuggets 112-99. Εκτός Denver Nuggets: Rui Hachimura, Derrick Jones Jr.. Εκτός Detroit Pistons: Cade Cunningham, John Collins. Το μοντέλο προτιμά Detroit Pistons (51%, σκορ περίπου 112-112).",
+"src": "template"
+},
+"NBA|2027-01-04|MIL|CHA": {
+"hash": "f1f36d6a563c",
+"t": "Milwaukee Bucks (29η, 5-31, εντός 4-14) – Charlotte Hornets (22η, 14-19, εκτός 5-9). Φόρμα στα τελευταία 5: Milwaukee Bucks καμία νίκη, Charlotte Hornets 4 νίκες. Εκτός Milwaukee Bucks: Jaime Jaquez Jr., Kyle Kuzma, Ryan Rollins, Myles Turner. Εκτός Charlotte Hornets: Coby White. Το μοντέλο προτιμά Charlotte Hornets (69%, σκορ περίπου 107-113).",
+"src": "template"
+},
+"NBA|2027-01-04|ORL|MEM": {
+"hash": "d7ac1539f732",
+"t": "Orlando Magic (15η, 18-16, εντός 5-9) – Memphis Grizzlies (8η, 22-13, εκτός 13-4). Φόρμα στα τελευταία 5: Orlando Magic 3 νίκες, Memphis Grizzlies 3 νίκες. Εκτός Orlando Magic: Franz Wagner. Εκτός Memphis Grizzlies: Ty Jerome. Το μοντέλο προτιμά Memphis Grizzlies (50%, σκορ περίπου 109-109).",
+"src": "template"
+},
+"NBA|2027-01-04|TOR|LAL": {
+"hash": "3d90e5e20893",
+"t": "Toronto Raptors (20η, 15-19, εντός 10-8) – Los Angeles Lakers (3η, 26-8, εκτός 14-3). Φόρμα στα τελευταία 5: Toronto Raptors 3 νίκες, Los Angeles Lakers 3 νίκες. Στο πρώτο φετινό ματς: Los Angeles Lakers – Toronto Raptors 131-125. Εκτός Toronto Raptors: Scottie Barnes. Το μοντέλο προτιμά Los Angeles Lakers (52%, σκορ περίπου 111-112).",
+"src": "template"
+},
+"NBA|2027-01-04|WSH|LAC": {
+"hash": "b7b28b85f5d0",
+"t": "Washington Wizards (25η, 12-23, εντός 7-10) – LA Clippers (28η, 6-28, εκτός 1-17). Φόρμα στα τελευταία 5: Washington Wizards μόνο μία νίκη, LA Clippers καμία νίκη. Εκτός Washington Wizards: Kyshawn George, Justin Champagnie. Εκτός LA Clippers: Darius Garland. Το μοντέλο προτιμά Washington Wizards (57%, σκορ περίπου 114-112).",
+"src": "template"
+},
+"NBA|2027-01-04|HOU|CLE": {
+"hash": "c54934980946",
+"t": "Houston Rockets (6η, 22-12, εντός 14-4) – Cleveland Cavaliers (19η, 16-18, εκτός 5-10). Φόρμα στα τελευταία 5: Houston Rockets μόνο μία νίκη, Cleveland Cavaliers 4 νίκες. Το μοντέλο προτιμά Houston Rockets (71%, σκορ περίπου 119-112).",
+"src": "template"
+},
+"NBA|2027-01-04|MIN|SA": {
+"hash": "2468f560dd85",
+"t": "Minnesota Timberwolves (7η, 22-13, εντός 10-9) – San Antonio Spurs (1η, 31-7, εκτός 18-3). Φόρμα στα τελευταία 5: Minnesota Timberwolves 2 νίκες, San Antonio Spurs 5 νίκες — όλες. Στο πρώτο φετινό ματς: San Antonio Spurs – Minnesota Timberwolves 121-111. Εκτός Minnesota Timberwolves: Anthony Edwards, Jonathan Kuminga, Terrence Shannon Jr., Bones Hyland. Εκτός San Antonio Spurs: De'Aaron Fox, Keldon Johnson. Το μοντέλο προτιμά San Antonio Spurs (63%, σκορ περίπου 107-111).",
+"src": "template"
+},
+"NBA|2027-01-04|OKC|SAC": {
+"hash": "df32078b5ba4",
+"t": "Oklahoma City Thunder (12η, 20-14, εντός 10-5) – Sacramento Kings (30η, 4-28, εκτός 2-11). Φόρμα στα τελευταία 5: Oklahoma City Thunder 5 νίκες — όλες, Sacramento Kings καμία νίκη. Στο πρώτο φετινό ματς: Oklahoma City Thunder – Sacramento Kings 113-102. Εκτός Oklahoma City Thunder: Ajay Mitchell, Jalen Williams, Chet Holmgren. Το μοντέλο προτιμά Oklahoma City Thunder (88%, σκορ περίπου 120-104).",
+"src": "template"
+},
+"SP1|2027-01-04|Betis|Alaves": {
+"hash": "ceb8caea94d0",
+"t": "Betis (4η, 31 βαθμοί) – Alaves (9η, 24 βαθμοί). Φόρμα στα τελευταία 5: Betis μόνο μία νίκη, Alaves 3 νίκες. Το μοντέλο προτιμά Betis (53%, σκορ περίπου 1.9-1.2), όσο περίπου και η αγορά.",
 "src": "template"
 }
 }
