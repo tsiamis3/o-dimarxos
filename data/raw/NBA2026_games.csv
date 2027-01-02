@@ -506,12 +506,12 @@ gameCode,Round,date,time,homecode,hometeam,awaycode,awayteam,homescore,awayscore
 401910232,11,2026-12-31,20:00,NO,New Orleans Pelicans,LAL,Los Angeles Lakers,111.0,116.0,True
 401910233,11,2026-12-31,20:00,OKC,Oklahoma City Thunder,MIA,Miami Heat,114.0,109.0,True
 401910234,11,2026-12-31,21:00,PHX,Phoenix Suns,NY,New York Knicks,121.0,102.0,True
-401910235,11,2027-01-01,17:00,WSH,Washington Wizards,SA,San Antonio Spurs,,,False
-401910236,11,2027-01-01,19:30,DET,Detroit Pistons,ORL,Orlando Magic,,,False
-401910237,11,2027-01-01,19:30,TOR,Toronto Raptors,LAC,LA Clippers,,,False
-401910238,11,2027-01-01,20:00,MIL,Milwaukee Bucks,PHI,Philadelphia 76ers,,,False
-401910239,11,2027-01-01,20:30,HOU,Houston Rockets,DAL,Dallas Mavericks,,,False
-401910240,11,2027-01-01,21:30,UTAH,Utah Jazz,BOS,Boston Celtics,,,False
+401910235,11,2027-01-01,17:00,WSH,Washington Wizards,SA,San Antonio Spurs,101.0,120.0,True
+401910236,11,2027-01-01,19:30,DET,Detroit Pistons,ORL,Orlando Magic,119.0,104.0,True
+401910237,11,2027-01-01,19:30,TOR,Toronto Raptors,LAC,LA Clippers,130.0,95.0,True
+401910238,11,2027-01-01,20:00,MIL,Milwaukee Bucks,PHI,Philadelphia 76ers,101.0,113.0,True
+401910239,11,2027-01-01,20:30,HOU,Houston Rockets,DAL,Dallas Mavericks,104.0,114.0,True
+401910240,11,2027-01-01,21:30,UTAH,Utah Jazz,BOS,Boston Celtics,107.0,121.0,True
 401910241,11,2027-01-02,13:00,CHA,Charlotte Hornets,CLE,Cleveland Cavaliers,,,False
 401910242,11,2027-01-02,17:00,DEN,Denver Nuggets,NY,New York Knicks,,,False
 401910243,11,2027-01-02,19:00,IND,Indiana Pacers,MIN,Minnesota Timberwolves,,,False
@@ -622,3 +622,9 @@ gameCode,Round,date,time,homecode,hometeam,awaycode,awayteam,homescore,awayscore
 401910348,13,2027-01-15,20:30,HOU,Houston Rockets,WSH,Washington Wizards,,,False
 401910349,13,2027-01-15,22:00,POR,Portland Trail Blazers,SAC,Sacramento Kings,,,False
 401910350,13,2027-01-15,22:30,LAC,LA Clippers,ORL,Orlando Magic,,,False
+401910351,13,2027-01-16,12:30,PHI,Philadelphia 76ers,MIN,Minnesota Timberwolves,,,False
+401910352,13,2027-01-16,19:00,BOS,Boston Celtics,BKN,Brooklyn Nets,,,False
+401910353,13,2027-01-16,19:30,NY,New York Knicks,DAL,Dallas Mavericks,,,False
+401910354,13,2027-01-16,20:00,MEM,Memphis Grizzlies,CLE,Cleveland Cavaliers,,,False
+401910355,13,2027-01-16,20:30,HOU,Houston Rockets,DET,Detroit Pistons,,,False
+401910356,13,2027-01-16,21:00,DEN,Denver Nuggets,CHA,Charlotte Hornets,,,False
